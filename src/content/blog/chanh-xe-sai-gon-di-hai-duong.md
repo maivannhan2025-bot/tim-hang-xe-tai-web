@@ -147,6 +147,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Hải Dương (nay thuộc Hải Phòng). Ghi số thùng, tổng cân nặng, số khối, ngày cần đi. Hàng nặng thì ghi rõ để nhà xe biết có cần xe nâng không.
 
-Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn. Chuyển cả nhà về quê thì đọc bài [xe ghép chuyển nhà TPHCM đi Hải Dương](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hai-duong/). Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn. Chuyển cả nhà về quê thì đọc bài [xe ghép chuyển nhà TPHCM đi Hải Dương](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hai-duong/).
 
 Trước chuyến chành xe Sài Gòn đi Hải Dương tới, anh chị hãy kẻ sẵn tờ phiếu năm cột, in hai bản, rồi mới gọi chành tới lấy hàng.

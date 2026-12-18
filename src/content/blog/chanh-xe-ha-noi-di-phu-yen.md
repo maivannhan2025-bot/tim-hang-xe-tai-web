@@ -134,6 +134,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Hà Nội, điểm trả ở Tuy Hòa hoặc nơi cần giao. Ghi số thùng, số cân, số khối và ngày cần đi. Nhà xe và chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi phải gọi từng chỗ.
 
-Muốn biết chành nào hợp hàng của mình, đọc thêm bài [danh sách chành xe, chọn chành nào](https://timhangxetai.com/blog/danh-sach-chanh-xe-chon-chanh-nao/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Muốn biết chành nào hợp hàng của mình, đọc thêm bài [danh sách chành xe, chọn chành nào](https://timhangxetai.com/blog/danh-sach-chanh-xe-chon-chanh-nao/).
 
 Lần tới đóng hàng gửi chành xe Hà Nội đi Phú Yên, anh chị lấy bút lông ký lên băng keo và đặt thùng lên cân trước đã. Hai việc đó tốn mười phút, nhưng giữ được cả thùng hàng.

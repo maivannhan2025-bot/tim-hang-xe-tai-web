@@ -145,6 +145,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Quảng Nam. Ghi số thùng, số khối, ngày cần đi, ghi chú "trứng, dễ vỡ, cần giao nhanh". Chành và nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi luôn giờ xe chạy khi họ gọi.
 
-Cách chành tính cước và loại hàng hay bị từ chối có trong bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Cách chành tính cước và loại hàng hay bị từ chối có trong bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/).
 
 Lô trứng tới gửi qua chành xe Đồng Nai đi Quảng Nam, anh chị hỏi chành đúng một câu: "Chuyến tới chạy mấy giờ?". Giao hàng sát giờ đó là đã bớt được nửa phần hư hỏng.

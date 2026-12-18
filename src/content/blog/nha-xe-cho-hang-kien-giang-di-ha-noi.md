@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Rạch Giá hoặc Hà Tiên, điểm trả ở Hà Nội. Ghi số kiện, tổng cân, ngày cần đi, và ghi rõ "nước mắm chai, đã niêm phong". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Trước lần gửi hàng tới, anh chị đặt một cái cân ngay cửa kho. Mỗi thùng đi qua nhà xe chở hàng Kiên Giang đi Hà Nội đều phải lên cân, có số, có ảnh.

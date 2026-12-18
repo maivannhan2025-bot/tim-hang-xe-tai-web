@@ -140,6 +140,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở công trình bên Đồng Nai. Ghi số kiện, số khối, ngày giờ cần giao, và ghi thêm món dài nhất bao nhiêu mét. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá, có xe đúng loại cho hàng của anh chị.
 
-Lần đầu thuê xe chở hàng thì đọc trước bài [thuê xe tải chở hàng đi tỉnh cần lưu ý gì](https://timhangxetai.com/blog/thue-xe-tai-cho-hang-di-tinh-can-luu-y-gi/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Lần đầu thuê xe chở hàng thì đọc trước bài [thuê xe tải chở hàng đi tỉnh cần lưu ý gì](https://timhangxetai.com/blog/thue-xe-tai-cho-hang-di-tinh-can-luu-y-gi/).
 
 Hôm nay, trước khi chuyển hàng Sài Gòn đi Đồng Nai chuyến tới, anh chị cầm thước đo món dài nhất và ghi ba con số ra giấy. Gọi nhà xe nào cũng đọc ba con số đó trước tiên.

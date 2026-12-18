@@ -136,6 +136,6 @@ Nhờ người nhà ký nhận, gửi trước tên và số điện thoại ng�
 
 ## Cần xe ghép về Lai Châu? Đăng nhu cầu lên sàn
 
-Tìm Hàng Xe Tải là sàn: anh chị đăng đồ cần chở, nhà xe đang chạy tuyến Tây Bắc thấy tin thì tự báo giá. Cần xe ghép chuyển nhà TPHCM đi Lai Châu, anh chị tải app hoặc đăng tin trên timhangxetai.com với năm dòng ở mục trên, so vài báo giá rồi chọn nhà xe hợp ngày, hợp túi tiền. Vướng chỗ nào khi đăng thì hỏi qua Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn: anh chị đăng đồ cần chở, nhà xe đang chạy tuyến Tây Bắc thấy tin thì tự báo giá. Cần xe ghép chuyển nhà TPHCM đi Lai Châu, anh chị tải app hoặc đăng tin trên timhangxetai.com với năm dòng ở mục trên, so vài báo giá rồi chọn nhà xe hợp ngày, hợp túi tiền.
 
 Bạn cùng lớp nào sắp về quê Lai Châu đi dạy thì gửi họ bài này. Nhớ nhất chuyện hỏi xe đi đường nào trước khi giao đồ.

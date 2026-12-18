@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Cần Thơ, điểm trả Ninh Thuận (tỉnh Khánh Hòa mới). Ghi số thùng, tổng cân, ngày cần đi, và nhiệt độ cần giữ. Thêm dòng "hàng đông lạnh, cần xe lạnh".
 
-Nhà xe chở hàng Cần Thơ đi Ninh Thuận có xe lạnh thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi họ bốn câu trong phần cẩm nang rồi mới chọn. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chở hàng Cần Thơ đi Ninh Thuận có xe lạnh thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi họ bốn câu trong phần cẩm nang rồi mới chọn.
 
 Việc làm ngay: ra tiệm mua một cây nhiệt kế que. Lô hàng tới, đo một thùng mẫu và chụp ảnh. Chỉ một tấm ảnh đó đã đủ để không bao giờ phải chịu oan cả lô hàng.

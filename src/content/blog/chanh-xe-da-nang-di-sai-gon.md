@@ -126,6 +126,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đà Nẵng, điểm trả Sài Gòn. Ghi số thùng, số khối, cân nặng, ghi rõ có hàng có mùi hay hàng lỏng, và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Đợt hàng tới, anh chị hãy mua sẵn một cuộn màng co và túi nilon dày. Quấn kín nắp từng can nước mắm, lót thùng, rồi mới gọi chành xe Đà Nẵng đi Sài Gòn tới lấy hàng.

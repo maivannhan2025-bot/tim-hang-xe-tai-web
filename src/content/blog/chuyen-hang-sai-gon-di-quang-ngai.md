@@ -163,6 +163,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Quảng Ngãi. Ghi số kiện, số khối, cân nặng và ngày cần đi. Ghi thêm "hàng giấy, cần thùng kín" nếu có. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Lần tới chuyển hàng Sài Gòn đi Quảng Ngãi, anh chị chụp đủ sáu tấm theo cẩm nang trên, gửi ngay cho khách. Mất năm phút, nhưng nếu có chuyện, năm phút đó giữ lại cả lô hàng.

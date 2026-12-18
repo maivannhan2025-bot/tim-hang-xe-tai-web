@@ -127,6 +127,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Hải Phòng. Ghi số kiện, kích thước kiện, tổng cân, ghi chú "hàng giá trị cao, cần bao xe". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi luôn họ có bảo hiểm hàng hoá không.
 
-Hàng đi Hải Phòng từ phía Nam, xem thêm bài [gửi hàng Sài Gòn đi Hải Phòng](https://timhangxetai.com/blog/gui-hang-sai-gon-di-hai-phong/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Hàng đi Hải Phòng từ phía Nam, xem thêm bài [gửi hàng Sài Gòn đi Hải Phòng](https://timhangxetai.com/blog/gui-hang-sai-gon-di-hai-phong/).
 
 Trước khi gọi nhà xe chở hàng Đà Nẵng đi Hải Phòng, anh chị lấy hoá đơn lô hàng ra, cộng tổng giá trị. Có con số đó rồi mới hỏi chuyện bảo hiểm cho đúng.

@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả Thái Bình. Ghi từng món, số khối, ngày cần đi, và ghi chú "đồ điện máy, để đứng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước ngày gửi hàng Sài Gòn đi Thái Bình, tối hôm trước anh chị rút điện tủ lạnh và quay sẵn video từng món còn chạy tốt. Sáng hôm sau chỉ còn việc gói và giao.

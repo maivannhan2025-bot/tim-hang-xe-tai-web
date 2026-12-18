@@ -140,6 +140,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Kon Tum. Ghi số khay, số khối, ghi rõ "cây giống, cần xếp đứng" và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi họ đúng năm bước ở phần cẩm nang trước khi chốt.
 
-Chuyển cả nhà lên Kon Tum thì xem bài [xe ghép chuyển nhà TPHCM đi Kon Tum](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kon-tum/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà lên Kon Tum thì xem bài [xe ghép chuyển nhà TPHCM đi Kon Tum](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kon-tum/).
 
 Trước lô cây tới, anh chị gọi cho chành xe Sài Gòn đi Kon Tum định gửi và hỏi đúng một câu: "Xe chạy mấy giờ?". Mang cây tới sát giờ đó là đã cứu được phần lớn số cây khỏi héo.

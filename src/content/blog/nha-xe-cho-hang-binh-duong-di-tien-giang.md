@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Tiền Giang. Ghi số kiện, số khối, cân nặng, số điểm trả, và ghi rõ "cần chạy định kỳ hằng tuần". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị chọn một nơi, chạy thử hai tuần rồi mới chốt lâu dài.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Ngay hôm nay, anh chị nhắn cho tất cả đại lý một lịch giao cố định và một hạn chót báo đơn. Có lịch đó trong tay, việc tìm nhà xe chở hàng Bình Dương đi Tiền Giang chạy đều chỉ còn là một cuộc gọi.

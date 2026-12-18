@@ -172,6 +172,6 @@ Tùy lúc nhà xe gom đủ hàng và nhà anh chị nằm đâu trên lộ trì
 
 ## Đăng nhu cầu chuyển đồ về Tiền Giang trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Anh chị tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Tiền Giang với đủ thông tin như trên. Nhà xe chạy tuyến thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn. Cần hỏi cách đăng, nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Anh chị tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Tiền Giang với đủ thông tin như trên. Nhà xe chạy tuyến thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn.
 
 Có người quen sắp về Mỹ Tho, Cai Lậy hay Gò Công, gửi bài này cho họ. Lưu lại danh sách gói đồ để tới ngày dọn khỏi sót.

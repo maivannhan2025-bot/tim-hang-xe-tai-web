@@ -163,6 +163,6 @@ Có nhà xe nhận, có nhà xe không. Thường phải hẹn nhận ở điể
 
 ## Đăng cuốc tìm xe ghép về Nghệ An trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và địa chỉ hai đầu như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Nghệ An thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và địa chỉ hai đầu như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Nghệ An thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi.
 
 Có bạn cùng quê sắp về thì gửi bài này cho họ. Lưu lại danh sách gói đồ, tới ngày đóng thùng khỏi quên.

@@ -152,6 +152,6 @@ Nhận được nếu chủ hàng đồng ý nhận ở bờ thành phố. Theo 
 
 Anh chạy tuyến này đều thì đăng tuyến lên [Tìm Hàng Xe Tải](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Lưu tuyến hay chạy, có đơn khớp một trong hai đầu tuyến là báo về máy.
 
-Hỏi thêm thì nhắn Zalo 0707707115.
+
 
 Anh em nào hay xếp nhầm hàng Bình Minh với hàng Trà Ôn, gửi bài này cho họ. Lưu lại bảng xã, lúc gom hàng mở ra tra.

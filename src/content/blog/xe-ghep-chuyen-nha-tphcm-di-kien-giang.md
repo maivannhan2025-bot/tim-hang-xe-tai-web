@@ -161,6 +161,6 @@ Tùy nhà xe. Báo trước để họ chừa chỗ dựng đứng, xả bớt x
 
 ## Đăng nhu cầu chuyển đồ về Kiên Giang trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Anh chị tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Kiên Giang với đủ thông tin như trên. Nhà xe chạy tuyến thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn. Cần hỏi cách đăng, nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Anh chị tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Kiên Giang với đủ thông tin như trên. Nhà xe chạy tuyến thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn.
 
 Có người quen sắp về Rạch Giá, Hà Tiên hay ra Phú Quốc, gửi bài này cho họ. Lưu lại danh sách chuẩn bị đồ để tới ngày gửi khỏi sót.

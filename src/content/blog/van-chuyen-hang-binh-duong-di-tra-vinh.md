@@ -148,6 +148,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Trà Vinh. Ghi số bao, cân mỗi bao, tổng cân nặng, ngày cần đi. Thêm ghi chú "hàng bao, cần bạt phủ kín". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Chuyến vận chuyển hàng Bình Dương đi Trà Vinh tới, anh chị đứng xem lớp bao đầu tiên được xếp. Lớp đầu so le và có lót sàn thì cả chồng hàng gần như chắc chắn tới nơi nguyên vẹn.

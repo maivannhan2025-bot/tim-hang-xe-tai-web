@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hải Phòng, điểm trả Rạch Giá. Ghi số kiện, tổng cân, cân nặng kiện lớn nhất, ngày cần đi, và ghi chú "hàng nặng, cần xe nâng". Nhà xe nhận gửi hàng Hải Phòng đi Kiên Giang thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi kỹ chuyện qua kho và xe nâng rồi mới chọn.
 
-Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Rạch Giá](https://timhangxetai.com/blog/nha-xe-tuyen-rach-gia/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Rạch Giá](https://timhangxetai.com/blog/nha-xe-tuyen-rach-gia/).
 
 Lô tới, anh chị đóng thêm hai thanh gỗ kê dưới đáy mỗi kiện nặng. Chỉ hai thanh gỗ đó đã đủ để kiện hàng được nâng lên đặt xuống tử tế suốt chặng dài nhất nước.

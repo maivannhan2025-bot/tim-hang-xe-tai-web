@@ -145,6 +145,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Quảng Ngãi. Ghi số thùng, cân nặng, ngày cần đi, và ghi chú "có thu hộ" nếu cần. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi luôn họ có nhận thu hộ không rồi mới chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước lần gửi hàng Hà Nội đi Quảng Ngãi tới, anh chị mở một cuốn sổ, kẻ bốn cột: ngày gửi, khách, số tiền, ngày tiền về. Ghi dòng đầu tiên ngay hôm gửi.

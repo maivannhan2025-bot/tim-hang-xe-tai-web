@@ -148,6 +148,6 @@ Tuỳ lúc xe gom đủ đơn và vị trí nhà trên lộ trình. Hỏi nhà x
 
 ## Cần xe ghép về Hậu Giang cũ, đăng cuốc trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc vào timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Hậu Giang với đủ thông tin như trên. Nhà xe chạy tuyến miền Tây thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn. Cần hỏi thêm, nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc vào timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Hậu Giang với đủ thông tin như trên. Nhà xe chạy tuyến miền Tây thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn.
 
 Người quen nào sắp về Vị Thanh, Ngã Bảy, Long Mỹ, gửi bài này cho họ. Lưu lại danh sách chuẩn bị máy giặt, tới ngày dọn khỏi quên.

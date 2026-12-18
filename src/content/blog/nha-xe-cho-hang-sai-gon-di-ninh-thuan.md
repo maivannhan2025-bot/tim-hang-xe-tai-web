@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Ninh Thuận. Ghi số bó, chiều dài hàng, số khối và ngày cần đi. Ghi rõ "hàng dài 6 m" ngay trong mô tả. Nhà xe có thùng phù hợp sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà về Ninh Thuận thì đọc bài [xe ghép chuyển nhà TPHCM đi Ninh Thuận](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ninh-thuan/). Phân vân gửi qua nhà xe hay chành thì xem bài [gửi hàng qua nhà xe hay chành xe](https://timhangxetai.com/blog/gui-hang-qua-nha-xe-hay-chanh-xe/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà về Ninh Thuận thì đọc bài [xe ghép chuyển nhà TPHCM đi Ninh Thuận](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ninh-thuan/). Phân vân gửi qua nhà xe hay chành thì xem bài [gửi hàng qua nhà xe hay chành xe](https://timhangxetai.com/blog/gui-hang-qua-nha-xe-hay-chanh-xe/).
 
 Việc nên làm ngay: lấy thước đo cây hàng dài nhất của anh chị. Có con số đó trong tay, gọi nhà xe nào cũng biết ngay xe họ chở được hay không.

@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Hà Nội. Ghi số pallet, số khối, cân nặng, ngày cần đi. Đơn lớn thì đăng từng lô một, ghi rõ ngày của từng lô. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước đơn chuyển hàng Đồng Nai đi Hà Nội tới, anh chị gọi khách hỏi một câu: "Mã nào anh cần bán trước?". Câu trả lời đó là lô 1 của anh chị.

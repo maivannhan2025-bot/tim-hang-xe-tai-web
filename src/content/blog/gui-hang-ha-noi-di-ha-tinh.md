@@ -141,6 +141,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Hà Tĩnh. Ghi số bao, số khối, ngày cần đi. Thêm ghi chú "cần nhận cả hàng chiều về". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị chọn nhà xe nào nhận được cả hai chiều.
 
-Chuyển hàng từ phía Nam ra Hà Tĩnh thì đọc bài [chuyển hàng Sài Gòn đi Hà Tĩnh](https://timhangxetai.com/blog/chuyen-hang-sai-gon-di-ha-tinh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển hàng từ phía Nam ra Hà Tĩnh thì đọc bài [chuyển hàng Sài Gòn đi Hà Tĩnh](https://timhangxetai.com/blog/chuyen-hang-sai-gon-di-ha-tinh/).
 
 Lô gửi hàng Hà Nội đi Hà Tĩnh tuần này, anh chị bỏ vào mỗi bao một tờ phiếu trả hàng in sẵn. Chỉ một tờ giấy, nhưng cuối tháng anh chị sẽ biết chính xác bao nào của ai.

@@ -152,6 +152,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Gia Lai. Ghi số kiện, cân nặng, số khối, ngày cần đi, và ghi chú "hàng máy, cần chằng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Chuyển cả gia đình lên Gia Lai thì đọc bài [xe ghép chuyển nhà TPHCM đi Gia Lai](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-gia-lai/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả gia đình lên Gia Lai thì đọc bài [xe ghép chuyển nhà TPHCM đi Gia Lai](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-gia-lai/).
 
 Trước lần chuyển hàng Sài Gòn đi Gia Lai tới, anh chị ra xưởng mộc gần nhà đặt sẵn vài tấm pallet vừa cỡ máy. Có pallet rồi, năm bước còn lại làm trong một buổi sáng.

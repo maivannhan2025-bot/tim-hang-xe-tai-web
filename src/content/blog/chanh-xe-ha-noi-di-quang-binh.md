@@ -151,6 +151,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Quảng Bình. Ghi số kiện, số khối, ngày cần đi, và ghi rõ có mấy điểm trả. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Có hàng từ Sài Gòn ra Quảng Bình thì đọc bài [chành xe Sài Gòn đi Quảng Bình](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-quang-binh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có hàng từ Sài Gòn ra Quảng Bình thì đọc bài [chành xe Sài Gòn đi Quảng Bình](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-quang-binh/).
 
 Việc nên làm ngay: mua ba cuộn băng keo màu khác nhau. Lô hàng tới chia cho nhiều điểm, anh chị dán màu là xong nửa việc.

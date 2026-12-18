@@ -156,6 +156,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Hà Tĩnh. Ghi số thùng, số khối, ngày cần đi, và ghi thêm "có hàng chiều về". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà về Hà Tĩnh thì đọc bài [xe ghép chuyển nhà TPHCM đi Hà Tĩnh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ha-tinh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà về Hà Tĩnh thì đọc bài [xe ghép chuyển nhà TPHCM đi Hà Tĩnh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ha-tinh/).
 
 Việc nên làm ngay: soạn một tin nhắn luật đổi trả, gửi cho tất cả shop ở Hà Tĩnh. Có luật chung rồi, hàng trả về sẽ gọn từ tháng sau.

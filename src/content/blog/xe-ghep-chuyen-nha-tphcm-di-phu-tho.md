@@ -136,6 +136,6 @@ Không có con số chung. Tuỳ ngày xe chạy, có qua kho Hà Nội không, 
 
 ## Đăng cuốc lên sàn, để xe tuyến phía Bắc báo giá
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Phú Thọ, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi địa chỉ đủ tên mới lẫn cũ, danh sách đồ, ảnh các kiện. Nhà xe chạy tuyến ra Bắc thấy cuốc sẽ liên hệ báo giá. Anh chị so vài nơi, hỏi kỹ điểm trả rồi mới chốt. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Phú Thọ, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi địa chỉ đủ tên mới lẫn cũ, danh sách đồ, ảnh các kiện. Nhà xe chạy tuyến ra Bắc thấy cuốc sẽ liên hệ báo giá. Anh chị so vài nơi, hỏi kỹ điểm trả rồi mới chốt.
 
 Ai quen đang tính về Thanh Ba, Hạ Hòa hay Phù Ninh mở quán thì gửi họ bài này.

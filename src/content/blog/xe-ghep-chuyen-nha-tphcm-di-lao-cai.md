@@ -132,6 +132,6 @@ Kiểm từng kiện trước khi ký nhận, đối chiếu số thứ tự v�
 
 ## Cần xe ghép lên Lào Cai? Đăng nhu cầu lên sàn
 
-Trên Tìm Hàng Xe Tải, người có đồ cần chở đăng nhu cầu, nhà xe đang chạy tuyến đó vào xem và tự báo giá. Muốn tìm xe ghép chuyển nhà TPHCM đi Lào Cai, anh chị tải app hoặc đăng tin ngay trên timhangxetai.com với năm dòng ở mục trên, rồi chọn nhà xe hợp giá, hợp ngày. Chưa rõ cách đăng thì hỏi qua Zalo 0707707115.
+Trên Tìm Hàng Xe Tải, người có đồ cần chở đăng nhu cầu, nhà xe đang chạy tuyến đó vào xem và tự báo giá. Muốn tìm xe ghép chuyển nhà TPHCM đi Lào Cai, anh chị tải app hoặc đăng tin ngay trên timhangxetai.com với năm dòng ở mục trên, rồi chọn nhà xe hợp giá, hợp ngày.
 
 Bạn bè nào sắp lên Sa Pa làm mùa du lịch thì gửi họ bài này. Nhớ nhất mục chặng cuối: hỏi xe có lên tận Sa Pa không.

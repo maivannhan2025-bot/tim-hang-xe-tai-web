@@ -137,6 +137,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Hà Nội, điểm trả ở Quảng Trị. Ghi số thùng, tổng cân, ngày cần đi, và ghi rõ "lô trả ba điểm: Đồng Hới, Đông Hà, Lao Bảo". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá cho cả lô.
 
-Có hàng từ Sài Gòn ra Quảng Trị thì đọc bài [gửi hàng Sài Gòn đi Quảng Trị](https://timhangxetai.com/blog/gui-hang-sai-gon-di-quang-tri/). Hàng đi Đồng Hới từ phía Nam có bài [chành xe Sài Gòn đi Quảng Bình](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-quang-binh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có hàng từ Sài Gòn ra Quảng Trị thì đọc bài [gửi hàng Sài Gòn đi Quảng Trị](https://timhangxetai.com/blog/gui-hang-sai-gon-di-quang-tri/). Hàng đi Đồng Hới từ phía Nam có bài [chành xe Sài Gòn đi Quảng Bình](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-quang-binh/).
 
 Trước lô tới, anh chị mua ba cuộn băng keo ba màu và lập bảng kê theo từng điểm. Có bảng đó trong tay rồi hãy gọi chành xe Hà Nội đi Quảng Trị.

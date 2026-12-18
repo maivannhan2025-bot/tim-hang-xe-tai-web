@@ -150,6 +150,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Đà Nẵng. Ghi số sọt, cân nặng, ngày cần đi, ghi rõ "trái cây tươi, cần chỗ thoáng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Có hàng đi từ Sài Gòn ra Đà Nẵng thì đọc thêm bài [chành xe Sài Gòn đi Đà Nẵng](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-da-nang/). Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Có hàng đi từ Sài Gòn ra Đà Nẵng thì đọc thêm bài [chành xe Sài Gòn đi Đà Nẵng](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-da-nang/).
 
 Mùa tới, trước khi gửi chành xe Đồng Nai đi Đà Nẵng, anh chị hỏi sạp ở Đà Nẵng muốn trái chín tới đâu, rồi hái sớm hơn một nấc và hẹn chành nhận hàng lúc chiều mát.

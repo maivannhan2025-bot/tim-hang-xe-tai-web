@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Bến Tre. Ghi số bó, số khối, ngày cần đi, và ghi chú "có hàng trả chiều về" nếu có. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so rồi chọn.
 
-Chuyển cả nhà về quê dừa thì xem bài [xe ghép chuyển nhà TPHCM đi Bến Tre](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ben-tre/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà về quê dừa thì xem bài [xe ghép chuyển nhà TPHCM đi Bến Tre](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ben-tre/).
 
 Trước chuyến gửi hàng Bình Dương đi Bến Tre tuần này, anh chị in sẵn một xấp phiếu hàng trả, gửi kèm tài xế. Lần sau có hàng lỗi, khách chỉ việc điền và ký.

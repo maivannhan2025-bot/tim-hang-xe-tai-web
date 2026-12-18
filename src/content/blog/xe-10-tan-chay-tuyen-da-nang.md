@@ -158,6 +158,6 @@ Nói thật số trên giấy. Đề xuất tách lô, phần dư đi ghép ho�
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe, không cắt phần trăm cước. Nhà xe lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Với xe cỡ lớn, nên lưu tuyến từ lúc xe còn đang chạy ra để có thêm cơ hội tìm cuốc về đúng tải giấy xe.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang tính cho xe 10 tấn chạy tuyến Đà Nẵng. Biết trước ba cái ranh, đỡ mất cả chuyến lời.

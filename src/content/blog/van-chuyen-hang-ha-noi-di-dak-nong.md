@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Đắk Nông. Ghi số khối, số tấn, loại thùng cần và ngày cần đi. Nhà xe chạy tuyến Tây Nguyên thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển nhà lên Đắk Nông thì xem bài [xe ghép chuyển nhà TPHCM đi Đắk Nông](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dak-nong/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển nhà lên Đắk Nông thì xem bài [xe ghép chuyển nhà TPHCM đi Đắk Nông](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dak-nong/).
 
 Việc nên làm ngay: lấy giấy chia lô hàng sắp gửi thành bốn nhóm như phần cẩm nang. Nhìn nhóm khó nhất là biết ngay cần loại thùng nào.

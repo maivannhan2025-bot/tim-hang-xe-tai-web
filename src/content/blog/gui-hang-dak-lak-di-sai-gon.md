@@ -147,6 +147,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đắk Lắk, điểm trả Sài Gòn. Ghi số thùng, số ký, ngày cần đi, và ghi chú "gửi định kỳ hai lần mỗi tuần". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị chọn một xe chính và một xe dự phòng.
 
-Chuyển nhà từ Sài Gòn lên Đắk Lắk thì xem bài [xe ghép chuyển nhà TPHCM đi Đắk Lắk](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dak-lak/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển nhà từ Sài Gòn lên Đắk Lắk thì xem bài [xe ghép chuyển nhà TPHCM đi Đắk Lắk](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dak-lak/).
 
 Việc nên làm ngay: nhắn cho tất cả đại lý một tin, báo hai ngày gửi hàng cố định trong tuần. Từ tuần sau, anh chị chỉ cần lo hai chuyến.

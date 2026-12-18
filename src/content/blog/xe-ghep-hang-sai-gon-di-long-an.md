@@ -137,6 +137,6 @@ Khách quen giữ chuyến chính, sàn lấp chỗ trống và hàng chiều v�
 
 Nếu anh em đang chạy xe ghép hàng Sài Gòn đi Long An, hoặc có xe muốn lấp chỗ trống trên trục Đức Hòa, Bến Lức, Cần Giuộc hay Đồng Tháp Mười, đăng ký nhà xe tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
-Sàn không cắt phần trăm cước. Lưu tuyến hay chạy, đơn nào khớp một trong hai đầu tuyến sẽ báo về máy. Cần hỏi thêm, nhắn Zalo 0707707115.
+Sàn không cắt phần trăm cước. Lưu tuyến hay chạy, đơn nào khớp một trong hai đầu tuyến sẽ báo về máy.
 
 Thấy bài dùng được, gửi cho anh em cùng chạy tuyến miền Tây.

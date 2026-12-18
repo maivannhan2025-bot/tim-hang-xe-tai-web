@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Cần Thơ. Ghi số thùng, tổng cân, số khối, ngày đi, và ghi thêm "hàng sơn, chồng tối đa ... lớp". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá, anh chị hỏi luôn chuyện đền bù trước khi chốt.
 
-Gửi hàng lẻ từ Sài Gòn xuống thì xem bài [xe ghép hàng Sài Gòn đi Cần Thơ](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-can-tho/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Gửi hàng lẻ từ Sài Gòn xuống thì xem bài [xe ghép hàng Sài Gòn đi Cần Thơ](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-can-tho/).
 
 Ngay hôm nay, anh chị lật một thùng hàng trong kho, tìm con số chồng tối đa trên bao bì. Ghi con số đó lên mọi phiếu gửi, rồi hãy giao cho nhà xe chở hàng Đồng Nai đi Cần Thơ.

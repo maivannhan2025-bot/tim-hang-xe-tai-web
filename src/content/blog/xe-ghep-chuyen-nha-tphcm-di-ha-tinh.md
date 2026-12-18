@@ -160,6 +160,6 @@ Nói rõ trách nhiệm trước khi giao. Hỏi nhà xe có bảo hiểm hàng 
 
 ## Đăng nhu cầu chuyển đồ ra Hà Tĩnh trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Hà Tĩnh, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Hà Tĩnh thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Hà Tĩnh, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Hà Tĩnh thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi.
 
 Có bạn bè sắp ra Vũng Áng đi làm thì gửi bài này cho họ. Lưu lại mục chuẩn bị đồ, tới ngày đóng thùng khỏi quên.

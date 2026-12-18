@@ -126,6 +126,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả ở Đồng Nai. Ghi tên hàng, kích thước, cân nặng, số kiện, ngày cần đi, và có cần xe nâng hay cẩu không. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Chuyển cả nhà vào Đồng Nai thì đọc bài [xe ghép chuyển nhà TPHCM đi Đồng Nai](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dong-nai/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà vào Đồng Nai thì đọc bài [xe ghép chuyển nhà TPHCM đi Đồng Nai](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dong-nai/).
 
 Trước chuyến vận chuyển hàng Hà Nội đi Đồng Nai tới, anh chị hãy gọi nhà máy nhận hàng hỏi đủ ba câu ở bước 3. Ba câu đó tiết kiệm cho anh chị cả buổi chờ ở cổng.

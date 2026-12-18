@@ -141,6 +141,6 @@ Không đủ. Tỉnh mới gồm cả Hà Giang cũ, phải ghi tên xã mới, 
 
 ## Cần xe ghép về Tuyên Quang? Đăng nhu cầu lên sàn
 
-Trên Tìm Hàng Xe Tải, người có đồ cần chở đăng nhu cầu, nhà xe đang chạy tuyến đó vào xem và báo giá. Anh chị tải app hoặc đăng tin ngay trên timhangxetai.com với năm dòng ở mục trên, rồi chọn nhà xe hợp giá, hợp ngày. Chưa rõ cách đăng thì hỏi qua Zalo 0707707115.
+Trên Tìm Hàng Xe Tải, người có đồ cần chở đăng nhu cầu, nhà xe đang chạy tuyến đó vào xem và báo giá. Anh chị tải app hoặc đăng tin ngay trên timhangxetai.com với năm dòng ở mục trên, rồi chọn nhà xe hợp giá, hợp ngày.
 
 Có bạn thợ nào sắp về quê mở tiệm thì gửi họ bài này, nhất là mục gói đồ dính dầu.

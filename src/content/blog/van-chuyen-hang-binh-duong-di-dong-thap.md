@@ -127,6 +127,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Cao Lãnh, Sa Đéc hay Mỹ Tho. Ghi số kiện, tổng cân, ngày cần đi, và ghi rõ "giao ba điểm, có hàng sơn". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà về miền Tây thì xem bài [xe ghép chuyển nhà TPHCM đi Đồng Tháp](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dong-thap/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Chuyển cả nhà về miền Tây thì xem bài [xe ghép chuyển nhà TPHCM đi Đồng Tháp](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dong-thap/).
 
 Trước chuyến vận chuyển hàng Bình Dương đi Đồng Tháp tới, anh chị in năm bước xếp hàng ở phần cẩm nang, dán ngay cửa kho. Anh em bốc xếp đọc một lần là làm đúng.

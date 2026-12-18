@@ -152,6 +152,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Nha Trang. Ghi số thùng, số khối, ngày đi, và ghi rõ "hàng nhẹ, không chồng hàng nặng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Muốn so nhiều chành trước khi chọn, đọc bài [danh sách chành xe, chọn chành nào](https://timhangxetai.com/blog/danh-sach-chanh-xe-chon-chanh-nao/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Muốn so nhiều chành trước khi chọn, đọc bài [danh sách chành xe, chọn chành nào](https://timhangxetai.com/blog/danh-sach-chanh-xe-chon-chanh-nao/).
 
 Lô tới, anh chị hãy thử đổi sang thùng 5 lớp và ghi rõ "chồng tối đa 3 thùng". Chỉ vậy thôi, hàng gửi chành xe Đồng Nai đi Nha Trang đã ít bẹp hơn hẳn.

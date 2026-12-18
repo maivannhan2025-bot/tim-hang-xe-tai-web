@@ -140,6 +140,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Quảng Ninh. Ghi số bó, chiều dài dài nhất, số khối, ngày cần đi. Thêm ghi chú "hàng dài, cần thùng xe đủ dài". Chành và nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi luôn chiều dài thùng xe khi họ gọi.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước khi gọi chành xe Bình Dương đi Quảng Ninh lần tới, anh chị lấy thước đo bó ống dài nhất, ghi con số ra giấy. Hỏi chành con số thùng xe của họ, hai số khớp nhau thì hãy gửi.

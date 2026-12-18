@@ -132,6 +132,6 @@ Mốc 40 km/h áp cho xe có khối lượng chuyên chở trên giấy lớn h�
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng cuốc, nhà xe xem tuyến và cỡ xe rồi báo giá, sàn không cắt phần trăm cước. Nhà xe có xe 2.5 tấn chạy Hà Nội Đà Nẵng lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Lưu tuyến từ lúc xe còn đang chạy để có thêm cơ hội tìm hàng chiều về.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang tính đưa xe 2,5 tấn ra tuyến Bắc - Trung.

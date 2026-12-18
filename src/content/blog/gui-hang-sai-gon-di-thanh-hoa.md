@@ -165,6 +165,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe đang chạy
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Thanh Hóa. Ghi số thùng, số khối hoặc số cân, và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Chưa quen cách đăng thì nhắn Zalo 0707707115, sẽ có người chỉ từng bước.
+
 
 Lô gửi hàng Sài Gòn đi Thanh Hóa tới đây, anh chị in sẵn một tờ bảng kê theo mẫu ở trên. Đóng thùng nào, ghi thùng đó. Chỉ mất thêm mười lăm phút mà không bao giờ phải cãi nhau vì thiếu một túi bạc đạn nữa.

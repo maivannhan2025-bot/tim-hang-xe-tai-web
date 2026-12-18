@@ -147,6 +147,6 @@ Không có con số chung. Nó phụ thuộc lúc nhà xe gom đủ chuyến và
 
 ## Tìm xe ghép về Lục Yên, Yên Bái cũ trên sàn
 
-Trên Tìm Hàng Xe Tải, anh chị không phải gọi hỏi từng chỗ. Đăng một tin có đủ các dòng ở mục đăng tin phía trên, nhà xe đang có chuyến ra Bắc sẽ xem và tự báo giá. Cần xe ghép chuyển nhà TPHCM đi Yên Bái thì tải app hoặc đăng ngay trên timhangxetai.com, so vài báo giá, ưu tiên nhà xe trả lời rõ chuyện bồi thường và chặng cuối. Đăng lần đầu còn lúng túng thì nhắn Zalo 0707707115 để được chỉ.
+Trên Tìm Hàng Xe Tải, anh chị không phải gọi hỏi từng chỗ. Đăng một tin có đủ các dòng ở mục đăng tin phía trên, nhà xe đang có chuyến ra Bắc sẽ xem và tự báo giá. Cần xe ghép chuyển nhà TPHCM đi Yên Bái thì tải app hoặc đăng ngay trên timhangxetai.com, so vài báo giá, ưu tiên nhà xe trả lời rõ chuyện bồi thường và chặng cuối.
 
 Ai làm nghề có đồ nghề quý sắp về quê thì gửi bài này. Nhớ phần chia ba: mang theo, gửi, để lại.

@@ -153,6 +153,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Hà Nội, điểm trả ở Đắk Lắk. Ghi số kiện, số khối, cân nặng, ngày cần đi, và ghi "hàng máy nông nghiệp, đã xả nhiên liệu". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước lần chuyển hàng Hà Nội đi Đắk Lắk tới, anh chị dán một tờ giấy lên tường kho: "Xả xăng, tháo ắc quy, tháo tay cầm, bắt đế, quay video". Người đóng hàng làm đủ năm chữ đó là máy tới nơi nguyên vẹn.

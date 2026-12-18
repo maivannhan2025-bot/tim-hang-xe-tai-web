@@ -168,6 +168,6 @@ Hỏi trước kho giữ đồ mấy ngày, có tính tiền lưu kho không. B�
 
 ## Tìm nhà xe ghép ra Bắc Giang cũ trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và hai đầu địa chỉ như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Bắc Giang thấy cuốc sẽ tự liên hệ và báo giá, anh chị so vài nơi rồi chọn. Chưa rõ cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và hai đầu địa chỉ như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Bắc Giang thấy cuốc sẽ tự liên hệ và báo giá, anh chị so vài nơi rồi chọn.
 
 Bạn nào quen người đang tính về quê miền núi phía Bắc thì chuyển bài này cho họ, nhất là phần hỏi chặng cuối.

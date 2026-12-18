@@ -150,6 +150,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Tiền Giang. Ghi số kiện, số khối và ngày cần đi của từng đợt. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Nếu cũng có hàng từ Sài Gòn xuống, đọc thêm bài [xe ghép hàng Sài Gòn đi Tiền Giang](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-tien-giang/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Nếu cũng có hàng từ Sài Gòn xuống, đọc thêm bài [xe ghép hàng Sài Gòn đi Tiền Giang](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-tien-giang/).
 
 Hôm nay, anh chị gọi cho người bán ở Tiền Giang và hỏi đúng một câu: "Khách bắt đầu mua hàng Tết từ ngày nào?". Có ngày đó, mới lập được lịch gửi hàng Hà Nội đi Tiền Giang cho kịp.

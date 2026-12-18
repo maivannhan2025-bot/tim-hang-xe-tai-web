@@ -90,7 +90,7 @@ Giữ lời là điều thứ ba. Báo giá sao thì thu vậy, không phát sin
 
 Ba cái giữ này làm tốt thì chủ hàng tự tìm đến. Uy tín chính là nguồn hàng xe tải bền vững nhất, không nền tảng nào thay được.
 
-## Dùng nền tảng để nguồn hàng luôn có sẵn
+## Dùng nền tảng để có thêm nguồn hàng
 
 Thời nay ngồi chờ điện thoại là chậm. Hàng luân chuyển liên tục, ai nhanh tay thì bắt được chuyến tốt.
 

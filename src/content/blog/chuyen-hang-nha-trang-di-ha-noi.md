@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Nha Trang, điểm trả Hà Nội. Ghi số kiện, cân, khối, ngày cần đi, và ghi chú "giao trong phố, cần xe nhỏ chặng cuối". Nhà xe nhận chuyển hàng Nha Trang đi Hà Nội thấy đơn sẽ tự gọi, tự báo giá. Cần xe nhỏ trong phố Hà Nội, anh chị đăng thêm một đơn riêng cho chặng cuối.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước chuyến tới, anh chị gọi cho cửa hàng ở Hà Nội, cùng chốt một điểm hẹn có mái che. Có điểm hẹn đó, chặng cuối sẽ không còn là chặng dễ vỡ nhất.

@@ -153,6 +153,6 @@ Nói rõ trách nhiệm trước khi giao. Hỏi nhà xe có bảo hiểm hàng 
 
 ## Đăng nhu cầu chuyển đồ ra Huế trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Huế, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Huế thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Huế, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Huế thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn.
 
 Có bạn bè sắp ra Huế làm việc thì gửi bài này cho họ. Lưu lại mục chuẩn bị đồ, tới ngày đóng thùng khỏi quên.

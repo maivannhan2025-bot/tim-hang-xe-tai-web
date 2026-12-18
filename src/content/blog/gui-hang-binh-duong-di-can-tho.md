@@ -155,6 +155,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Cần Thơ. Ghi số kiện, số khối, ngày cần đi, và ghi chú "giao định kỳ mỗi tuần". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị chọn ra một nhà xe chính và một nhà xe dự phòng ngay từ lần đăng đầu.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Tối nay, anh chị mở sổ bán hàng, ghi ra mỗi đại lý Cần Thơ lấy bao nhiêu kiện mỗi tuần. Có bảng đó rồi, việc gửi hàng Bình Dương đi Cần Thơ theo lịch chỉ còn là chọn ngày.

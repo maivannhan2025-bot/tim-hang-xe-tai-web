@@ -136,6 +136,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Cần Thơ, điểm trả ở Sài Gòn. Ghi số thùng, số khối, ngày đi, và ghi rõ "hàng lạnh, cần tới trước ... giờ sáng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị chọn nhà xe có giờ chạy khớp nhất.
 
-Có hàng đi xa hơn ra Bắc thì đọc bài [gửi hàng Cần Thơ đi Hà Nội](https://timhangxetai.com/blog/gui-hang-can-tho-di-ha-noi/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có hàng đi xa hơn ra Bắc thì đọc bài [gửi hàng Cần Thơ đi Hà Nội](https://timhangxetai.com/blog/gui-hang-can-tho-di-ha-noi/).
 
 Tối nay, anh chị thử đóng một thùng theo sáu bước trên và ghi giờ đóng lên nắp. Gửi kèm chuyến chuyển hàng Cần Thơ đi Sài Gòn gần nhất, rồi hỏi người nhận đá còn bao nhiêu.

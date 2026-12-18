@@ -145,6 +145,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Nghệ An, điểm trả Sài Gòn. Ghi số thùng, cân nặng, ngày cần đi, và ghi chú loại hàng như "cam tươi, có chất lỏng". Nhà xe chạy chiều vào thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Chuyển cả nhà vào Nam thì đọc bài [xe ghép chuyển nhà TPHCM đi Nghệ An](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-nghe-an/) để hiểu cách xe ghép chạy tuyến này. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà vào Nam thì đọc bài [xe ghép chuyển nhà TPHCM đi Nghệ An](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-nghe-an/) để hiểu cách xe ghép chạy tuyến này.
 
 Trước lần gửi hàng Nghệ An đi Sài Gòn tới, anh chị gọi nhà xe hỏi đúng một câu: "Mấy giờ đóng hàng?". Rồi hẹn hái cam và đóng thùng theo đúng giờ đó.

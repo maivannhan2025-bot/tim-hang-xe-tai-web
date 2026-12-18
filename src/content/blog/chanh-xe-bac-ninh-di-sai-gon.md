@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bắc Ninh, điểm trả Sài Gòn. Ghi số kiện, số khối, cân nặng và ngày cần đi. Nhà xe, chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Mọi nơi cùng đọc một bộ thông tin, nên báo giá dễ so hơn nhiều.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Hôm nay, anh chị mở một bảng tính, kẻ sẵn các cột như Bước 4. Lần tới hỏi chành xe Bắc Ninh đi Sài Gòn, cứ điền vào đó rồi mới chốt.

@@ -148,6 +148,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Huế. Ghi số thùng, số khối, cân nặng, ngày cần đi, và ghi rõ "hàng lỏng, cần xếp đứng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà ra Huế thì đọc bài [xe ghép chuyển nhà TPHCM đi Huế](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hue/). Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Huế thì đọc bài [xe ghép chuyển nhà TPHCM đi Huế](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hue/).
 
 Trước lô vận chuyển hàng Sài Gòn đi Huế kế tiếp, anh chị lấy một thùng ra làm thử năm bước ở trên, rồi nghiêng thùng xem có tiếng chai va nhau không.

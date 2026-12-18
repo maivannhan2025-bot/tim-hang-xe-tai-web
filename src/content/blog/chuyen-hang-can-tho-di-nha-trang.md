@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Cần Thơ, điểm trả Nha Trang. Ghi cân nặng, số thùng, ngày giờ cần đi, và ghi chú "trái cây tươi, cần xe chạy ngay" hoặc "cần xe lạnh". Nhà xe nhận chuyển hàng Cần Thơ đi Nha Trang thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi kỹ giờ chạy rồi mới chọn.
 
-Gửi hàng khô từ Sài Gòn ra Nha Trang thì đọc bài [vận chuyển hàng Sài Gòn đi Nha Trang](https://timhangxetai.com/blog/van-chuyen-hang-sai-gon-di-nha-trang/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Gửi hàng khô từ Sài Gòn ra Nha Trang thì đọc bài [vận chuyển hàng Sài Gòn đi Nha Trang](https://timhangxetai.com/blog/van-chuyen-hang-sai-gon-di-nha-trang/).
 
 Lô tới, anh chị thử bóp một trái xoài trước khi đóng thùng. Còn cứng thì gửi xa, đã mềm thì bán gần. Chỉ một động tác đó đã cứu được cả lô hàng.

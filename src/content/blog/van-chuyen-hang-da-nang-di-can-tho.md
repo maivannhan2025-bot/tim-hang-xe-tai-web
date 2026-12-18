@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đà Nẵng, điểm trả Cần Thơ. Ghi loại hàng, số thùng, số khối, cân nặng và ngày cần đi. Ghi rõ có chất lỏng hay không. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước lô vận chuyển hàng Đà Nẵng đi Cần Thơ tiếp theo, anh chị mua sẵn túi zip dày và gói hút ẩm. Rồi tách nước mắm ra thùng riêng ngay từ lúc đóng hàng.

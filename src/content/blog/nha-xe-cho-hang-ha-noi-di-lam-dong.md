@@ -137,6 +137,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Hà Nội, điểm trả ở Đà Lạt hoặc Bảo Lộc. Ghi số kiện, số khối, món cao nhất, ngày cần đi, và ghi "hàng nhẹ, không đè, cần thùng kín". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Muốn biết thêm cách chọn nhà xe lần đầu, đọc bài [cách chọn nhà xe uy tín khi thuê lần đầu](https://timhangxetai.com/blog/cach-chon-nha-xe-uy-tin-khi-thue-lan-dau/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Muốn biết thêm cách chọn nhà xe lần đầu, đọc bài [cách chọn nhà xe uy tín khi thuê lần đầu](https://timhangxetai.com/blog/cach-chon-nha-xe-uy-tin-khi-thue-lan-dau/).
 
 Hôm nay, anh chị lấy thước đo món hàng cao nhất trong kho. Gọi nhà xe chở hàng Hà Nội đi Lâm Đồng nào cũng hỏi câu đầu tiên: "Lòng thùng xe cao bao nhiêu?".

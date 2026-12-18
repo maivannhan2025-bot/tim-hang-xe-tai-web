@@ -141,6 +141,6 @@ Không có giá chung. Cuốc tính theo cỡ xe, quãng đường tới địa 
 
 Tìm Hàng Xe Tải là sàn nối người cần chở hàng với nhà xe. Người gọi xe đăng cuốc với tên thôn, xã cũ và mới, ảnh đường vào, số món và giờ; nhà xe xem cuốc rồi báo giá nếu nhận, anh chị so và chọn. Sàn không cắt phần trăm cước. Ghi rõ đường vào thì nhà xe đỡ báo nhầm cỡ.
 
-Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội thấy cuốc ở vùng ven phía tây thành phố. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội thấy cuốc ở vùng ven phía tây thành phố. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho người quen đang ở trọ, buôn chợ xã hay làm xưởng quanh vùng Hòa Vang. Lưu lại bảng bảy dòng, lúc gọi xe khỏi phải nghĩ.

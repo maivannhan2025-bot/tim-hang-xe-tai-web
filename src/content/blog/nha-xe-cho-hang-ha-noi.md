@@ -166,6 +166,6 @@ KCN Nội Bài, Quang Minh, Phú Nghĩa và Khu công nghệ cao Hòa Lạc đ�
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng cuốc, nhà xe xem tuyến và cỡ xe rồi báo giá, sàn không cắt phần trăm cước. Nhà xe chở hàng Hà Nội lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy, nhờ vậy bắt được cả hàng chiều về.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang chạy hàng quanh Hà Nội. Biết trước giờ vào được thì đỡ nằm chờ.

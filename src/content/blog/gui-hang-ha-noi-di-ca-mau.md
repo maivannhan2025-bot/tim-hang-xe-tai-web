@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Cà Mau. Ghi số thùng, số khối, cân nặng và ngày cần hàng tới. Hàng Tết thì ghi rõ "hàng Tết, cần tới trước ngày..." để nhà xe biết mà báo đúng.
 
-Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi, hỏi đủ chuyện trung chuyển rồi mới chốt. Muốn biết thêm về gửi ghép từ Sài Gòn xuống, đọc bài [xe ghép hàng Sài Gòn đi Cà Mau](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-ca-mau/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi, hỏi đủ chuyện trung chuyển rồi mới chốt. Muốn biết thêm về gửi ghép từ Sài Gòn xuống, đọc bài [xe ghép hàng Sài Gòn đi Cà Mau](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-ca-mau/).
 
 Ngay hôm nay, anh chị gọi cho người nhận ở Cà Mau và hỏi đúng một câu: "Ngày nào chị cần hàng trong tiệm?" Có ngày đó rồi, việc gửi hàng Hà Nội đi Cà Mau cho kịp Tết chỉ còn là đếm ngược.

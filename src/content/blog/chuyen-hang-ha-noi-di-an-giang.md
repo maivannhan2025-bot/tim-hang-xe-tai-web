@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả An Giang. Ghi số thùng, số khối, ngày cần đi, và ghi chú "hàng Tết, hàng nhẹ cồng kềnh". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Mỗi đợt hàng đăng một đơn, so giá từng đợt.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Ngay hôm nay, anh chị gọi cho từng khách ở An Giang, hỏi đúng một câu: "Ngày nào anh chị cần hàng trên kệ?". Có ngày đó rồi, việc chuyển hàng Hà Nội đi An Giang dịp Tết sẽ có lịch rõ ràng.

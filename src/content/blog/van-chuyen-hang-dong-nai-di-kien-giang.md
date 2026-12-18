@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Kiên Giang cũ. Ghi số thùng, số khối, cân nặng, ngày đi, và ghi rõ "hàng đông lạnh, cần xe lạnh, giữ nhiệt độ theo bao bì". Nhà xe có xe lạnh chạy tuyến sẽ tự gọi, tự báo giá.
 
-Hàng đi từ Sài Gòn xuống thì tham khảo bài [xe ghép hàng Sài Gòn đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-kien-giang/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Hàng đi từ Sài Gòn xuống thì tham khảo bài [xe ghép hàng Sài Gòn đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-kien-giang/).
 
 Lần tới vận chuyển hàng Đồng Nai đi Kiên Giang, trước khi bốc, anh chị chỉ cần làm một việc: nhờ tài xế chụp màn hình nhiệt độ thùng xe. Tấm ảnh đó vừa là bằng chứng, vừa là lời nhắc cho tài xế giữ máy lạnh suốt đường.

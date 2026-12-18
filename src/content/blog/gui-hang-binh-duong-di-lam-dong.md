@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả ở Lâm Đồng. Ghi số bó, số khối, tổng cân, ngày cần đi. Quan trọng nhất: ghi rõ "ống dài 6 m" hoặc chiều dài thật của hàng. Nhà xe có thùng đủ dài sẽ tự gọi, tự báo giá.
 
-Nhờ ghi đủ thông tin, lần gửi hàng Bình Dương đi Lâm Đồng tới anh chị khỏi gặp cảnh xe tới rồi mới biết không chở được. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhờ ghi đủ thông tin, lần gửi hàng Bình Dương đi Lâm Đồng tới anh chị khỏi gặp cảnh xe tới rồi mới biết không chở được.
 
 Ngay hôm nay, lấy thước đo cây ống dài nhất trong xưởng và ghi con số đó vào điện thoại. Đó là con số đầu tiên mọi nhà xe sẽ hỏi.

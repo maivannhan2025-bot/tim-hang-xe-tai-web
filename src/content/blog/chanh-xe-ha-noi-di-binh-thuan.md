@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Hà Nội, điểm trả ở Phan Thiết hoặc La Gi. Ghi số kiện, số khối, ngày cần đi, và ghi rõ "hàng Tết, cần tới trước ngày ...". Nhà xe và chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi, chọn nơi hẹn được ngày chắc nhất.
 
-Muốn hiểu thêm cách gửi qua chành, đọc bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Muốn hiểu thêm cách gửi qua chành, đọc bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/).
 
 Ngay hôm nay, anh chị gọi cho từng shop mối hỏi một câu: "Ngày nào phải có hàng trên kệ?". Có ngày đó rồi mới tính được lịch gửi chành xe Hà Nội đi Bình Thuận cho mùa Tết này.

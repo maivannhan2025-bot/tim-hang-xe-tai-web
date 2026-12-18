@@ -137,6 +137,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Thái Nguyên. Ghi số kiện, cân nặng, số khối, ngày cần đi. Ghi chú thêm "máy móc, cần xe nâng" nếu có. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Trước chuyến chuyển hàng Sài Gòn đi Thái Nguyên tới, anh chị gọi khách hỏi ngay một câu: "Bên anh có xe nâng ở cổng xưởng không?". Câu đó quyết định chọn xe nào.

@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Hà Nội. Ghi số thùng, số khối, cân nặng ước và ngày cần đi. Nhà xe và chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi phải gọi từng chỗ.
 
-Chuyển cả nhà ra Bắc thì đọc bài [xe ghép chuyển nhà TPHCM đi Hà Nội](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ha-noi/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Bắc thì đọc bài [xe ghép chuyển nhà TPHCM đi Hà Nội](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ha-noi/).
 
 Trước đợt hàng tới, anh chị hãy kẻ sẵn tờ bảng kê năm cột. Gửi chành xe Sài Gòn đi Hà Nội lần nào cũng mang theo tờ đó, ký hai bản, chụp gửi bên nhận.

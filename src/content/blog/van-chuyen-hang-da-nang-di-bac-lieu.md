@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Bạc Liêu. Ghi số bó, chiều dài món dài nhất, tổng cân nặng, và ngày cần đi. Nhà xe chạy tuyến có thùng đủ dài thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước chuyến vận chuyển hàng Đà Nẵng đi Bạc Liêu tới, anh chị đo món dài nhất và ghi con số đó lên đầu mọi tin nhắn hỏi xe. Nhà xe nào không đủ dài sẽ tự rút lui, anh chị đỡ mất công đôi bên.

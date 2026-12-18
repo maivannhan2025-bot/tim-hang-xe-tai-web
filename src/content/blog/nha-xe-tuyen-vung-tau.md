@@ -83,7 +83,7 @@ Chặng chỉ hơn một tiếng nên thời gian tìm hàng rất ngắn. Phả
 
 **Bước ba: báo giá thẳng với chủ hàng.** Không qua trung gian.
 
-**Bước bốn: xác minh khuôn mặt một lần.** Chủ hàng hải sản cần giao nhanh nên họ chọn người tin được.
+**Bước bốn: xác thực số điện thoại một lần.** Chủ hàng hải sản cần giao nhanh nên họ chọn người tin được.
 
 **Bước năm: chốt giá và giờ trực tiếp.** Riêng tuyến này, chốt giờ quan trọng ngang chốt giá.
 

@@ -153,6 +153,6 @@ Tuỳ mùa và tuỳ vùng. Nên lưu tuyến và tìm hàng trước khi xe t�
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng cuốc, nhà xe xem tuyến và cỡ xe rồi báo giá, sàn không cắt phần trăm cước. Nhà xe chở hàng Quảng Ninh lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy, nhờ vậy bắt được cả hàng chiều về.
 
-Xem cách đăng ký cho nhà xe tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký cho nhà xe tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang chạy tuyến ra Quảng Ninh. Biết trước vùng nào có hàng thì đỡ nằm bãi chờ cả ngày.

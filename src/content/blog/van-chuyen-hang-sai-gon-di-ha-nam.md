@@ -140,6 +140,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Hà Nam. Ghi số thùng, số khối, loại hàng là đồ điện, và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn vận chuyển hàng Sài Gòn đi Hà Nam, anh chị nhắn Zalo 0707707115.
+
 
 Việc nên làm ngay hôm nay: lấy một cuộn băng keo, một cây bút dạ, và lập danh sách thùng cho lô hàng sắp gửi. Chỉ bước đó thôi đã giúp anh chị đòi được hàng nếu có thiếu.

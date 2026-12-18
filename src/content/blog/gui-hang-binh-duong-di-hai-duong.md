@@ -141,6 +141,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Hải Dương. Ghi số thùng, số khối, ngày gửi. Nếu gửi định kỳ, ghi luôn "hai tuần một lô, có hàng trả về". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá cho cả chiều đi lẫn chiều về.
 
-Chuyển cả nhà ra Hải Dương thì xem bài [xe ghép chuyển nhà TPHCM đi Hải Dương](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hai-duong/). Cần hỏi cách đăng đơn gửi hàng Bình Dương đi Hải Dương thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Hải Dương thì xem bài [xe ghép chuyển nhà TPHCM đi Hải Dương](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hai-duong/).
 
 Việc nên làm ngay: soạn một mẫu phiếu trả hàng gồm năm cột, mã hàng, size, màu, số lượng, lý do. Gửi cho đại lý trước lô hàng tới. Chỉ một tờ phiếu đó đã chặn được phần lớn chuyện cãi nhau.

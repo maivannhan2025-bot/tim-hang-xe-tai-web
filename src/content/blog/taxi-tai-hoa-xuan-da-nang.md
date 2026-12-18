@@ -139,6 +139,6 @@ Không có giá chung. Tùy cỡ xe, quãng đường, số điểm dừng, quã
 
 Tìm Hàng Xe Tải là sàn nối người cần chở hàng với nhà xe. Người gọi xe đăng cuốc với điểm lấy, điểm giao có tên cũ và mới, số món, cầu phải qua và giờ; nhà xe xem cuốc rồi báo giá nếu nhận, anh chị so và chọn. Sàn không cắt phần trăm cước.
 
-Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội thấy cuốc quanh Hòa Xuân, Hòa Châu, Hòa Phước. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội thấy cuốc quanh Hòa Xuân, Hòa Châu, Hòa Phước. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho người quen sắp dọn đồ hay có tiệm ở phường Hòa Xuân. Lưu lại bảng bốn câu hỏi, lúc đăng cuốc khỏi phải nghĩ.

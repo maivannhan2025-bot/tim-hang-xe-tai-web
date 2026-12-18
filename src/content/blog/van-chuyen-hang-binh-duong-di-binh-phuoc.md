@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Đồng Xoài hoặc nơi cần giao. Ghi tổng cân, món dài nhất, có hàng dễ vỡ không, ngày giờ cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so rồi chọn.
 
-Chuyển cả nhà lên Bình Phước thì xem bài [xe ghép chuyển nhà TPHCM đi Bình Phước](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-phuoc/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà lên Bình Phước thì xem bài [xe ghép chuyển nhà TPHCM đi Bình Phước](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-phuoc/).
 
 Chuyến vận chuyển hàng Bình Dương đi Bình Phước sắp tới, anh chị đứng ở chỗ bốc năm phút. Nhìn xem hàng nặng có nằm sát vách đầu xe chưa. Chỉ một việc đó đã giữ được phần lớn hàng dễ vỡ.

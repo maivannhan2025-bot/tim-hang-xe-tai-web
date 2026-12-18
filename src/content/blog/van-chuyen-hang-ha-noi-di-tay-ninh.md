@@ -136,6 +136,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Hà Nội, điểm trả ở Tây Ninh. Ghi số bó, số khối, ngày cần đi, và quan trọng nhất: "hàng dài 6 m, cần lòng thùng trên 6 m". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi, xin ảnh lòng thùng rồi mới chọn.
 
-Có cả nhà chuyển vào Tây Ninh thì đọc bài [xe ghép chuyển nhà TPHCM đi Tây Ninh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-tay-ninh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có cả nhà chuyển vào Tây Ninh thì đọc bài [xe ghép chuyển nhà TPHCM đi Tây Ninh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-tay-ninh/).
 
 Hôm nay, anh chị lấy thước đo lại món hàng dài nhất của lô sắp gửi. Ghi con số đó lên đầu đơn trước khi tìm xe vận chuyển hàng Hà Nội đi Tây Ninh.

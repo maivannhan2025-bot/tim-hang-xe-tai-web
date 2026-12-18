@@ -158,6 +158,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Vĩnh Phúc. Ghi số pallet, cân nặng, số khối và ngày cần đi. Ghi thêm "giao vào khu công nghiệp, kho nhận giờ hành chính" để nhà xe canh giờ. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước chuyến chuyển hàng Sài Gòn đi Vĩnh Phúc tới, anh chị gọi ngay cho kho nhà máy, hỏi đúng một câu: "Kho nhận hàng mấy giờ tới mấy giờ, ai ký nhận?". Câu trả lời đó tiết kiệm cho anh chị cả một đêm xe nằm chờ ngoài cổng.

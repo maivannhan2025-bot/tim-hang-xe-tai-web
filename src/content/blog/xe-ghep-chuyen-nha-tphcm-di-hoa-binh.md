@@ -139,6 +139,6 @@ Có nhà xe trả tận nơi, có nhà xe chỉ tới kho Hà Nội hoặc một
 
 ## Cần xe ghép về Hòa Bình? Đăng nhu cầu lên sàn
 
-Trên Tìm Hàng Xe Tải, người có đồ cần chở đăng nhu cầu, nhà xe đang chạy tuyến đó vào xem và báo giá. Anh chị tải app hoặc đăng tin ngay trên timhangxetai.com với năm dòng ở mục trên, rồi chọn nhà xe hợp giá, hợp ngày. Chưa rõ cách đăng thì hỏi qua Zalo 0707707115.
+Trên Tìm Hàng Xe Tải, người có đồ cần chở đăng nhu cầu, nhà xe đang chạy tuyến đó vào xem và báo giá. Anh chị tải app hoặc đăng tin ngay trên timhangxetai.com với năm dòng ở mục trên, rồi chọn nhà xe hợp giá, hợp ngày.
 
 Ai trong dãy trọ cũng tính về Bắc ăn Tết rồi ở luôn thì gửi họ bài này, nhất là mục chốt lịch.

@@ -148,6 +148,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Bình Thuận. Ghi số kiện, số khối, cân nặng, loại thùng muốn đi và ngày cần chở. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Nếu chuyển cả nhà ra Bình Thuận, xem thêm bài [xe ghép chuyển nhà TPHCM đi Bình Thuận](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-thuan/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nếu chuyển cả nhà ra Bình Thuận, xem thêm bài [xe ghép chuyển nhà TPHCM đi Bình Thuận](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-thuan/).
 
 Trước chuyến chuyển hàng Sài Gòn đi Bình Thuận tới, anh chị lấy thước ra đo một kiện hàng ngay hôm nay. Có số khối và cân nặng trong tay, anh chị sẽ gọi đúng xe ngay lần đầu.

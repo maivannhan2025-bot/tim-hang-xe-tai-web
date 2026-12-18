@@ -148,6 +148,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Vĩnh Long. Ghi số thùng, số khối, ngày muốn đóng hàng của từng đợt. Nhà xe và chành xe Hà Nội đi Vĩnh Long thấy đơn sẽ tự gọi, tự báo giá.
 
-Muốn biết thêm cách chọn chành, đọc [danh sách chành xe, chọn chành nào](https://timhangxetai.com/blog/danh-sach-chanh-xe-chon-chanh-nao/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Muốn biết thêm cách chọn chành, đọc [danh sách chành xe, chọn chành nào](https://timhangxetai.com/blog/danh-sach-chanh-xe-chon-chanh-nao/).
 
 Ngay hôm nay, anh chị gọi khách ở Vĩnh Long hỏi đúng một câu: "Ngày nào shop bắt đầu bán hàng Tết?". Có ngày đó, anh chị lập được cả lịch gửi.

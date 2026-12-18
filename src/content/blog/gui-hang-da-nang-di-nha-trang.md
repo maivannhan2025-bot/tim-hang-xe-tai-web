@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đà Nẵng, điểm trả Nha Trang. Ghi số kiện, tổng cân, kích thước kiện lớn nhất và ngày cần đi. Ghi thêm "hàng đá nặng, đã đóng khung gỗ có đế" để nhà xe biết chuẩn bị. Nhà xe chạy tuyến sẽ tự gọi, tự báo giá.
 
-Lần gửi hàng Đà Nẵng đi Nha Trang tới, hàng đóng kiện đúng cách sẽ tới nơi nguyên vẹn. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Lần gửi hàng Đà Nẵng đi Nha Trang tới, hàng đóng kiện đúng cách sẽ tới nơi nguyên vẹn.
 
 Chiều nay, anh chị ra xưởng xem món đá nào có chi tiết mảnh nhất. Bọc chỗ đó trước tiên, rồi mới tính chuyện đóng khung.

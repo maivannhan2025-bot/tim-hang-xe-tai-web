@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đà Nẵng, điểm trả Hà Nội. Ghi số thùng, số khối, ngày cần đi, ghi chú "đặc sản khô, có hàng lỏng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Tuần này, trước khi gửi hàng Đà Nẵng đi Hà Nội, anh chị mua sẵn một túi gói hút ẩm và một cuộn túi nilon lớn. Thùng nào cũng bọc hai lớp.

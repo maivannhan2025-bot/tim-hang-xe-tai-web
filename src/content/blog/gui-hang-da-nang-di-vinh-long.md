@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Vĩnh Long. Ghi số kiện, kích thước kiện, cân ước tính, có cần xe nâng hay cẩu không, ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so rồi chọn.
 
-Hàng đi tiếp các tỉnh miền Tây khác, xem thêm bài [vận chuyển hàng Đà Nẵng đi Cần Thơ](https://timhangxetai.com/blog/van-chuyen-hang-da-nang-di-can-tho/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Hàng đi tiếp các tỉnh miền Tây khác, xem thêm bài [vận chuyển hàng Đà Nẵng đi Cần Thơ](https://timhangxetai.com/blog/van-chuyen-hang-da-nang-di-can-tho/).
 
 Trước lần gửi hàng Đà Nẵng đi Vĩnh Long tới, anh chị gọi cho người nhận hỏi đúng một câu: "Ở đó có gì để nâng kiện hàng xuống không?" Câu trả lời quyết định cách anh chị đóng kiện và chọn xe.

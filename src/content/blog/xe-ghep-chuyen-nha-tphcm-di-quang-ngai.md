@@ -170,6 +170,6 @@ Nói rõ trước khi giao đồ. Hỏi nhà xe có mua bảo hiểm hàng hóa 
 
 ## Đăng cuốc tìm xe ghép về Quảng Ngãi trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, cân nặng, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Quảng Ngãi thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, cân nặng, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Quảng Ngãi thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn.
 
 Có bạn bè sắp ra Quảng Ngãi làm khu công nghiệp thì gửi bài này cho họ. Lưu lại mục gói đồ, tới ngày đóng thùng khỏi quên.

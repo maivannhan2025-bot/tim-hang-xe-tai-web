@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Đà Nẵng. Ghi số kiện, số khối, ngày cần đi, và ghi rõ "hàng gốm dễ vỡ, xếp trên". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi kỹ từng nơi cách họ xếp hàng gốm rồi mới chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Lô gửi hàng Bình Dương đi Đà Nẵng tới, anh chị thử một việc: đóng xong một thùng gốm, nhấc lên lắc mạnh. Nghe tiếng lục cục thì mở ra chèn thêm. Thùng nào lắc không kêu, thùng đó tới nơi nguyên.

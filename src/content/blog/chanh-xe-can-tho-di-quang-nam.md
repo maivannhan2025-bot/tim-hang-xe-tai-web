@@ -141,6 +141,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Cần Thơ, điểm trả Quảng Nam. Ghi số sọt, số khối, chiều cao cây và ngày cần đi. Ghi rõ "cây giống sống, cần xe thông gió". Chành và nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chọn được chành xe Cần Thơ đi Quảng Nam hiểu hàng sống, anh chị giữ được mối ở miền Trung lâu dài. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chọn được chành xe Cần Thơ đi Quảng Nam hiểu hàng sống, anh chị giữ được mối ở miền Trung lâu dài.
 
 Chiều nay, anh chị in sẵn một tờ hướng dẫn chăm cây mới nhận, năm dòng là đủ. Từ lô sau, bỏ một tờ vào mỗi sọt cây trước khi gửi.

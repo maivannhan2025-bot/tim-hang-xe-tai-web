@@ -141,6 +141,6 @@ Chưa ký nhận vội. Mở kiện máy ngay trước mặt người giao, so v
 
 ## Cần xe ghép về Điện Biên? Đăng nhu cầu lên sàn
 
-Tìm Hàng Xe Tải là nơi chủ hàng đăng nhu cầu chở, còn nhà xe chạy tuyến tự vào xem rồi báo giá. Cần xe ghép chuyển nhà TPHCM đi Điện Biên, anh chị tải app hoặc đăng tin trên timhangxetai.com bằng năm dòng ở trên, so các báo giá rồi chọn nhà xe hợp lịch. Vướng chỗ nào khi đăng thì nhắn Zalo 0707707115 để được chỉ.
+Tìm Hàng Xe Tải là nơi chủ hàng đăng nhu cầu chở, còn nhà xe chạy tuyến tự vào xem rồi báo giá. Cần xe ghép chuyển nhà TPHCM đi Điện Biên, anh chị tải app hoặc đăng tin trên timhangxetai.com bằng năm dòng ở trên, so các báo giá rồi chọn nhà xe hợp lịch.
 
 Có bạn nào làm quán sắp về Tây Bắc thì gửi họ bài này. Nhớ nhất phần gói máy và câu hỏi tính cân hay tính khối.

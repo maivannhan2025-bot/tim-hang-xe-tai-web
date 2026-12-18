@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Pleiku hoặc nơi cần giao. Ghi số bao, tổng cân, cần thùng kín hay thùng bạt, ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Tuyến khác lên Gia Lai, xem thêm bài [chuyển hàng Sài Gòn đi Gia Lai](https://timhangxetai.com/blog/chuyen-hang-sai-gon-di-gia-lai/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Tuyến khác lên Gia Lai, xem thêm bài [chuyển hàng Sài Gòn đi Gia Lai](https://timhangxetai.com/blog/chuyen-hang-sai-gon-di-gia-lai/).
 
 Trước khi gọi nhà xe chở hàng Bình Dương đi Gia Lai lần tới, anh chị viết sẵn năm dòng thông tin hàng ở bước 1. Gửi cùng năm dòng đó cho mọi nhà xe, anh chị sẽ thấy ngay xe nào hợp.

@@ -150,6 +150,6 @@ Không. Cuốc tính theo cỡ xe, quãng đường, số điểm dừng, khiên
 
 Tìm Hàng Xe Tải là sàn nối người cần chở hàng với nhà xe. Anh chị đăng cuốc với địa chỉ hai đầu (tên phường cũ và mới), loại hàng, đường có biển hay không, giờ muốn chạy. Nhà xe xem cuốc rồi báo giá nếu nhận, anh chị so và chọn. Sàn không cắt phần trăm cước.
 
-Anh em nhà xe xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Lưu khu vực hay chạy để có thêm cơ hội thấy cuốc gần mình. Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Lưu khu vực hay chạy để có thêm cơ hội thấy cuốc gần mình.
 
 Bài có ích thì gửi cho người quen đang mở tiệm trên Yên Thế - Bắc Sơn hay sắp dọn đồ ở Hòa An, Hòa Phát. Lưu lại bảng tin nhắn, lúc gọi xe khỏi phải nghĩ.

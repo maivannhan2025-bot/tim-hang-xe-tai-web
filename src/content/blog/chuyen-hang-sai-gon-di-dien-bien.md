@@ -132,6 +132,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Điện Biên. Ghi số kiện, số khối, cân nặng, ngày cần đi, ghi thêm "hàng có hoá đơn, cần nhà xe nhận trọn tuyến". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chặng Sài Gòn ra Hà Nội có thể tham khảo thêm bài [chành xe Sài Gòn đi Hà Nội](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-ha-noi/). Chuyển cả nhà lên Tây Bắc thì xem bài [xe ghép chuyển nhà TPHCM đi Điện Biên](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dien-bien/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Chặng Sài Gòn ra Hà Nội có thể tham khảo thêm bài [chành xe Sài Gòn đi Hà Nội](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-ha-noi/). Chuyển cả nhà lên Tây Bắc thì xem bài [xe ghép chuyển nhà TPHCM đi Điện Biên](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dien-bien/).
 
 Trước lô kế tiếp, anh chị chuẩn bị sẵn một túi nhựa có hoá đơn, danh sách hàng và số điện thoại người giải trình. Có túi đó, việc chuyển hàng Sài Gòn đi Điện Biên bớt hẳn một nỗi lo dọc đường.

@@ -174,6 +174,6 @@ Cỡ xe, quãng đường, số điểm dừng, công khiêng, giờ chờ; cu�
 
 Tìm Hàng Xe Tải là sàn nối người cần chở hàng với nhà xe. Anh chị đăng cuốc tại timhangxetai.com với điểm lấy, điểm giao có cả tên cũ lẫn mới, danh sách đồ và giờ muốn chạy. Nhà xe xem cuốc rồi báo giá nếu nhận, anh chị so và chọn.
 
-Anh em nhà xe xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Lưu khu vực, tuyến hay chạy để có thêm cơ hội thấy cuốc gần mình. Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Lưu khu vực, tuyến hay chạy để có thêm cơ hội thấy cuốc gần mình.
 
 Bài có ích thì gửi cho người quen đang ở trọ hay làm xưởng quanh Hòa Hiệp, Hòa Bắc. Lưu lại bảng sửa tin đăng, lúc gọi xe khỏi ghi nhầm phường.

@@ -148,6 +148,6 @@ So số thứ tự trên nhãn với ảnh chụp lúc giao, báo nhà xe ngay t
 
 ## Đăng nhu cầu xe ghép ra Lạng Sơn trên Tìm Hàng Xe Tải
 
-Đồ đã đếm, nhãn đã ghi đúng xã, thì chỉ còn việc tìm xe. Anh chị tải app hoặc vào timhangxetai.com, đăng tin theo mẫu ở trên. Nhà xe đang chạy xe ghép chuyển nhà TPHCM đi Lạng Sơn đọc tin sẽ tự liên hệ báo giá. So hai ba nơi, hỏi kỹ chỗ trả đồ rồi hãy chốt. Cần hỏi cách đăng, nhắn Zalo 0707707115.
+Đồ đã đếm, nhãn đã ghi đúng xã, thì chỉ còn việc tìm xe. Anh chị tải app hoặc vào timhangxetai.com, đăng tin theo mẫu ở trên. Nhà xe đang chạy xe ghép chuyển nhà TPHCM đi Lạng Sơn đọc tin sẽ tự liên hệ báo giá. So hai ba nơi, hỏi kỹ chỗ trả đồ rồi hãy chốt.
 
 Có bạn cùng phòng, cùng kho sắp ra làm ở Đồng Đăng, Tân Thanh thì gửi bài này cho họ, nhất là phần ghi tên xã.

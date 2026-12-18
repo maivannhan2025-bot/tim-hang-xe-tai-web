@@ -139,6 +139,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Nha Trang, điểm trả ở Sài Gòn. Ghi số thùng, tổng cân, ngày giờ cần đi, và ghi rõ "hàng đông lạnh, cần xe lạnh giữ âm sâu". Nhà xe lạnh chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Muốn hiểu thêm các loại xe, đọc bài [các loại xe chở hàng](https://timhangxetai.com/blog/cac-loai-xe-cho-hang/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Muốn hiểu thêm các loại xe, đọc bài [các loại xe chở hàng](https://timhangxetai.com/blog/cac-loai-xe-cho-hang/).
 
 Chuyến gửi hàng Nha Trang đi Sài Gòn tới, anh chị chỉ cần làm thêm một việc: chụp màn hình nhiệt độ của xe lúc bốc hàng. Một tấm ảnh đó có thể cứu cả lô hàng.

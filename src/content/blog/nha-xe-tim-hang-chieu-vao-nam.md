@@ -77,7 +77,7 @@ Chặng này chạy mất hai tới ba ngày. Đó là hai ba ngày để tìm h
 
 **Bước ba: báo giá thẳng với chủ hàng trong ứng dụng.** Không qua chành, không chia phần.
 
-**Bước bốn: xác minh khuôn mặt một lần.** Chủ hàng ngoài Bắc chưa quen mình thì đây là thứ giúp họ yên tâm giao hàng.
+**Bước bốn: xác thực số điện thoại một lần.** Chủ hàng ngoài Bắc chưa quen mình thì đây là thứ giúp họ yên tâm giao hàng.
 
 **Bước năm: chốt giá và lịch trực tiếp.** Hai bên tự thỏa thuận, nhận tiền sau khi giao.
 

@@ -74,7 +74,7 @@ Tuyến chỉ hai tiếng nên thời gian tìm hàng cực ngắn. Phải biế
 
 **Bước ba: báo giá thẳng với chủ hàng trong ứng dụng.** Không qua trung gian.
 
-**Bước bốn: xác minh khuôn mặt một lần.** Làm một lần, các chuyến sau nhận nhanh.
+**Bước bốn: xác thực số điện thoại một lần.** Làm một lần, các chuyến sau nhận nhanh.
 
 **Bước năm: chốt giá và lịch trực tiếp.** Hai bên tự thỏa thuận, nhận tiền sau khi giao.
 

@@ -141,6 +141,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Hà Nội. Ghi số kiện, số khối sau khi tháo, ngày cần đi, ghi rõ "nội thất gỗ, không đè". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà ra Bắc thì đọc bài [xe ghép chuyển nhà TPHCM đi Hà Nội](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ha-noi/). Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Bắc thì đọc bài [xe ghép chuyển nhà TPHCM đi Hà Nội](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ha-noi/).
 
 Trước lô chành xe Bình Dương đi Hà Nội tới, anh chị lấy một cái tủ ra làm thử: chụp ảnh, tháo, đánh số từng tấm, rồi đo lại số khối để thấy mình đỡ được bao nhiêu.

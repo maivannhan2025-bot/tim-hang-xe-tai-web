@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả Tây Ninh. Ghi số thùng, số khối, ngày đi, và ghi thêm "giao sáu điểm, có danh sách thứ tự". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so giá chành với giá thuê riêng một xe nhỏ rồi chọn.
 
-Chuyển đồ gia đình lên Tây Ninh thì xem bài [xe ghép chuyển nhà TPHCM đi Tây Ninh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-tay-ninh/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Chuyển đồ gia đình lên Tây Ninh thì xem bài [xe ghép chuyển nhà TPHCM đi Tây Ninh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-tay-ninh/).
 
 Tối nay, anh chị mở bản đồ và đánh số thứ tự cho các tiệm ở Tây Ninh. Có danh sách đó, lần gửi chành xe Bình Dương đi Tây Ninh tới, tài xế sẽ biết chính xác phải dừng ở đâu trước.

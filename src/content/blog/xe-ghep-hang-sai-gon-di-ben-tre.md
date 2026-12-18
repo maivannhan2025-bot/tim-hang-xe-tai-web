@@ -152,6 +152,6 @@ Cái này tùy mô hình kinh doanh vận tải của từng nhà xe. Nên hỏi
 
 Nếu anh chạy tuyến này đều, đăng tuyến lên [Tìm Hàng Xe Tải](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Anh lưu tuyến hay chạy, khi có đơn khớp một trong hai đầu tuyến, đơn báo về máy.
 
-Cần hỏi gì thêm thì nhắn Zalo 0707707115.
+
 
 Anh em nào đang chạy miền Tây mà hay xếp nhầm hàng Bến Tre với Trà Vinh, gửi bài này cho họ. Lưu lại bảng xã, lúc gom hàng mở ra tra.

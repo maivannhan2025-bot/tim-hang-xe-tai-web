@@ -141,6 +141,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Gia Nghĩa hoặc nơi cần giao. Ghi số kiện, số khối, ngày cần đi, ghi chú "hàng Tết, có hộp quà dễ móp". Nhà xe và chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so rồi chọn.
 
-Chuyển cả nhà lên Đắk Nông thì xem bài [xe ghép chuyển nhà TPHCM đi Đắk Nông](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dak-nong/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà lên Đắk Nông thì xem bài [xe ghép chuyển nhà TPHCM đi Đắk Nông](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dak-nong/).
 
 Hôm nay, anh chị lấy giấy chia hàng Tết thành ba đợt rồi gọi hỏi chành xe Bình Dương đi Đắk Nông ngày nhận hàng cuối cùng. Có hai thứ đó, Tết này hàng sẽ tới kịp.

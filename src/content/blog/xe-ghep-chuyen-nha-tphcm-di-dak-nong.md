@@ -169,6 +169,6 @@ Cư Jút giáp Đắk Lắk. Hỏi xe tuyến lên Buôn Ma Thuột có dừng t
 
 ## Đăng nhu cầu chuyển đồ về Đắk Nông trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Đắk Nông, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Tây Nguyên thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Đắk Nông, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Tây Nguyên thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn.
 
 Có người quen sắp về Cư Jút, Gia Nghĩa, Đắk Mil thì gửi bài này cho họ. Lưu lại mục chuẩn bị đồ, tới ngày đóng thùng khỏi quên.

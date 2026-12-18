@@ -130,6 +130,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Hà Nội, điểm trả ở Trà Vinh. Ghi số thùng, số khối, ngày cần đi, và ghi rõ "hàng Tết, cần tới trước ngày...". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Mùa Tết càng nên đăng sớm để có nhiều nơi báo.
 
-Hàng đi từ Sài Gòn xuống Trà Vinh thì đọc bài [xe ghép hàng Sài Gòn đi Trà Vinh](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-tra-vinh/). Muốn hiểu thêm hai kiểu gửi, đọc bài [gửi hàng qua nhà xe hay chành xe](https://timhangxetai.com/blog/gui-hang-qua-nha-xe-hay-chanh-xe/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Hàng đi từ Sài Gòn xuống Trà Vinh thì đọc bài [xe ghép hàng Sài Gòn đi Trà Vinh](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-tra-vinh/). Muốn hiểu thêm hai kiểu gửi, đọc bài [gửi hàng qua nhà xe hay chành xe](https://timhangxetai.com/blog/gui-hang-qua-nha-xe-hay-chanh-xe/).
 
 Ngay hôm nay, anh chị lấy tờ lịch, khoanh ngày muốn bày hàng Tết. Rồi gọi một nhà xe chở hàng Hà Nội đi Trà Vinh để hỏi ngày chạy chuyến cuối năm.

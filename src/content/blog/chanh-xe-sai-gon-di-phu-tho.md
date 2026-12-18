@@ -133,6 +133,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả ở Phú Thọ, ghi rõ Việt Trì hay Vĩnh Yên. Ghi số thùng, số khối, ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà ra Phú Thọ thì đọc bài [xe ghép chuyển nhà TPHCM đi Phú Thọ](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-phu-tho/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Phú Thọ thì đọc bài [xe ghép chuyển nhà TPHCM đi Phú Thọ](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-phu-tho/).
 
 Ngay hôm nay, anh chị hãy lấy lịch, đánh dấu ngày khách cần hàng Tết. Tính ngược theo bước 2, rồi gọi chành xe Sài Gòn đi Phú Thọ đặt chỗ trước.

@@ -135,6 +135,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Cần Thơ, điểm trả Bình Dương. Ghi số thùng, tổng cân, ngày giờ cần đi và ghi rõ "cần xe đông lạnh" hoặc "xe mát". Nhà xe có xe lạnh chạy tuyến sẽ tự gọi, tự báo giá.
 
-Có sẵn nhà xe lạnh quen, mỗi lần chuyển hàng Cần Thơ đi Bình Dương sẽ yên tâm hơn nhiều. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có sẵn nhà xe lạnh quen, mỗi lần chuyển hàng Cần Thơ đi Bình Dương sẽ yên tâm hơn nhiều.
 
 Ngay hôm nay, anh chị gọi cho bếp nhận hàng, hỏi đúng một câu: "Bếp nhận hàng ở mức nhiệt nào, đo bằng cách nào?" Có câu trả lời đó, anh chị biết phải thuê xe gì.

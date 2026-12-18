@@ -144,6 +144,6 @@ Nên có. Không có thì nhờ người quen, và gửi danh sách kiện kèm 
 
 Đồ ít, chờ được vài ngày thì xe ghép chuyển nhà TPHCM đi Vũng Tàu là cách dọn nhà nhẹ tiền. Đồ nhiều, gấp ngày thì so thêm giá bao xe.
 
-Tải app hoặc đăng nhu cầu trên timhangxetai.com. Ghi rõ lượng đồ, địa chỉ hai đầu kèm tên xã phường mới, ngày muốn chuyển. Nhà xe chạy hướng đó thấy cuốc sẽ báo giá, anh chị chọn nơi phù hợp thay vì gọi hỏi khắp nơi. Cần hỏi thêm, nhắn Zalo 0707707115.
+Tải app hoặc đăng nhu cầu trên timhangxetai.com. Ghi rõ lượng đồ, địa chỉ hai đầu kèm tên xã phường mới, ngày muốn chuyển. Nhà xe chạy hướng đó thấy cuốc sẽ báo giá, anh chị chọn nơi phù hợp thay vì gọi hỏi khắp nơi.
 
 Bài có ích thì gửi cho bạn bè, người quen sắp ra Vũng Tàu, Bà Rịa, Phú Mỹ làm việc.

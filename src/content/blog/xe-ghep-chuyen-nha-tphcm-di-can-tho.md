@@ -155,6 +155,6 @@ Nhà xe thường tính theo lượng đồ, số kiện, món lớn, quãng t�
 
 ## Cần xe ghép đi Cần Thơ, đăng cuốc trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc vào timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Cần Thơ với đủ thông tin như trên. Nhà xe chạy tuyến TP.HCM - Cần Thơ thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn. Cần hỏi thêm, nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc vào timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Cần Thơ với đủ thông tin như trên. Nhà xe chạy tuyến TP.HCM - Cần Thơ thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn.
 
 Bạn bè nào sắp về Cần Thơ làm việc, gửi bài này cho họ. Lưu lại danh sách chuẩn bị đồ, tới ngày dọn khỏi quên.

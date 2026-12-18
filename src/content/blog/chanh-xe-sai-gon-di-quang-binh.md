@@ -139,6 +139,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Quảng Bình. Ghi số kiện, số khối, loại hàng và ngày cần đi. Nhà xe và chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Chuyển cả nhà về quê thì xem bài [xe ghép chuyển nhà TPHCM đi Quảng Bình](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-quang-binh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà về quê thì xem bài [xe ghép chuyển nhà TPHCM đi Quảng Bình](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-quang-binh/).
 
 Lần tới gửi chành xe Sài Gòn đi Quảng Bình, trước khi dán thùng đầu tiên, anh chị bật điện thoại quay video. Chỉ một việc đó thôi đã đỡ được phần lớn rắc rối.

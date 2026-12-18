@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Cần Thơ. Ghi số thùng, số khối, ngày cần đi, và ghi rõ "gốm sứ dễ vỡ". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi luôn ai chạy thẳng, ai qua kho.
 
-Chuyển nhà xuống Cần Thơ thì đọc bài [xe ghép chuyển nhà TPHCM đi Cần Thơ](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-can-tho/). Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Chuyển nhà xuống Cần Thơ thì đọc bài [xe ghép chuyển nhà TPHCM đi Cần Thơ](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-can-tho/).
 
 Lô chành xe Hà Nội đi Cần Thơ tới, anh chị dựng điện thoại quay lúc đóng thùng và lập sẵn nhóm chat ba bên trước khi giao hàng.

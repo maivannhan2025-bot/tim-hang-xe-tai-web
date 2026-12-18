@@ -146,6 +146,6 @@ Theo ký, khối hoặc kiện, bên nào lớn tính bên đó, cộng tiền �
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Anh em lưu tuyến hay chạy, ví dụ Sài Gòn - Long Xuyên - Châu Đốc. Có đơn khớp một trong hai đầu tuyến, sàn báo về máy. Anh em tự xem đơn, tự gọi chủ hàng, tự báo giá.
 
-Cách đăng ký xem ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Hỏi thêm qua Zalo số 0707707115.
+Cách đăng ký xem ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước.
 
 Bài có ích thì gửi cho anh em đang chạy ghép miền Tây. Lưu lại bảng bốn cụm, lúc xếp chuyến khỏi phải nhớ.

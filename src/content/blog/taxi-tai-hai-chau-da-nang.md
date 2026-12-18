@@ -130,6 +130,6 @@ Không nên nếu nước đang lên ở điểm lấy hoặc giao. Xem trang th
 
 Tìm Hàng Xe Tải là sàn nối người cần chở hàng với nhà xe. Người gọi xe đăng cuốc với địa chỉ hai đầu, cỡ hàng, ảnh kiệt; nhà xe xem cuốc rồi báo giá, anh chị so và chọn. Sàn không cắt phần trăm cước. Đăng càng rõ thì báo giá càng sát.
 
-Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội gặp cuốc trong trung tâm. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội gặp cuốc trong trung tâm. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho người quen đang buôn bán ở chợ Cồn, chợ Hàn hoặc sắp dọn phòng trọ trong trung tâm.

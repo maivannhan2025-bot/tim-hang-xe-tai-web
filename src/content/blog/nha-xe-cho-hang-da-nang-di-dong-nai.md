@@ -139,6 +139,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đà Nẵng, điểm trả Đồng Nai. Ghi số thùng, số ký, ghi rõ "hàng lạnh" và ngày cần đi. Nhà xe chạy tuyến có xe lạnh thấy đơn sẽ tự gọi, tự báo giá.
 
-Gửi hàng khô từ Đà Nẵng vào phía Nam thì xem bài [chành xe Đà Nẵng đi Sài Gòn](https://timhangxetai.com/blog/chanh-xe-da-nang-di-sai-gon/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Gửi hàng khô từ Đà Nẵng vào phía Nam thì xem bài [chành xe Đà Nẵng đi Sài Gòn](https://timhangxetai.com/blog/chanh-xe-da-nang-di-sai-gon/).
 
 Việc nên làm ngay: mua thử một bộ đá gel và một thùng xốp dày. Đóng thử một thùng theo năm bước, để qua đêm, sáng mở ra xem còn lạnh không.

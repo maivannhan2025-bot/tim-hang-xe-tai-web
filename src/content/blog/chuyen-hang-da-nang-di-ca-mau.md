@@ -149,6 +149,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đà Nẵng, điểm trả Cà Mau. Ghi số kiện, số khối, ngày đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Hỏi luôn nhà xe có nhận hàng trả chiều về không.
 
-Gửi từ Sài Gòn xuống thì xem bài [xe ghép hàng Sài Gòn đi Cà Mau](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-ca-mau/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Gửi từ Sài Gòn xuống thì xem bài [xe ghép hàng Sài Gòn đi Cà Mau](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-ca-mau/).
 
 Hôm nay, anh chị soạn một tin nhắn điều kiện đổi trả và gửi cho khách quen ở Cà Mau. Có tin đó rồi, việc chuyển hàng Đà Nẵng đi Cà Mau cả chiều đi lẫn chiều về sẽ gọn hơn nhiều.

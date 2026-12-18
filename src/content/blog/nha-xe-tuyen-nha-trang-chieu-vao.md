@@ -74,7 +74,7 @@ Chặng chạy 8 tới 10 giờ, tức chưa tới một ngày. Thời gian tìm
 
 **Bước ba: báo giá thẳng với chủ hàng trong ứng dụng.** Không qua chành, không chia phần.
 
-**Bước bốn: xác minh khuôn mặt một lần.** Chủ hàng chưa quen mình thì đây là thứ giúp họ yên tâm.
+**Bước bốn: xác thực số điện thoại một lần.** Chủ hàng chưa quen mình thì đây là thứ giúp họ yên tâm.
 
 **Bước năm: chốt giá và lịch trực tiếp.** Hai bên tự thỏa thuận, nhận tiền sau khi giao.
 

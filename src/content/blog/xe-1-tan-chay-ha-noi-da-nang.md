@@ -129,6 +129,6 @@ Không thuộc diện. Mốc 40 km/h áp cho xe có khối lượng chuyên ch�
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng cuốc, nhà xe xem tuyến và cỡ xe rồi báo giá, sàn không cắt phần trăm cước. Nhà xe lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Lưu tuyến từ lúc xe còn đang chạy để có thêm cơ hội gặp cuốc chiều về.
 
-Với xe 1 tấn chạy Hà Nội Đà Nẵng, ghi rõ số khối thùng, tải trên giấy và khối lượng toàn bộ, để chủ hàng có điểm trong phố biết trước giờ xe vào được. Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115. Lô vượt thùng xe nhỏ thì xem bài [xe 2 tấn cùng tuyến Hà Nội - Đà Nẵng](https://timhangxetai.com/blog/xe-2-tan-chay-ha-noi-da-nang/).
+Với xe 1 tấn chạy Hà Nội Đà Nẵng, ghi rõ số khối thùng, tải trên giấy và khối lượng toàn bộ, để chủ hàng có điểm trong phố biết trước giờ xe vào được. Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Lô vượt thùng xe nhỏ thì xem bài [xe 2 tấn cùng tuyến Hà Nội - Đà Nẵng](https://timhangxetai.com/blog/xe-2-tan-chay-ha-noi-da-nang/).
 
 Bài có ích thì gửi cho anh em chạy xe nhỏ ở Hà Nội đang tính nhận cuốc miền Trung.

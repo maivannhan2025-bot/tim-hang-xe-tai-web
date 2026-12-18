@@ -117,10 +117,10 @@ Tôi không rành điện thoại thì sao? Cách dùng rất đơn giản, làm
 
 ## Kết luận
 
-Chạy rỗng là mất tiền, mà mất tiền thì ai cũng xót. Có công cụ chủ động tìm chuyến thì đỡ hơn nhiều. App tìm hàng xe tải giúp anh em xem chuyến gần tuyến, chọn hàng hợp xe, biết trước cước vận chuyển và bớt nằm bãi chờ mối.
+Chạy rỗng là mất tiền, mà mất tiền thì ai cũng xót. Có công cụ chủ động tìm chuyến thì đỡ hơn nhiều. App tìm hàng xe tải giúp anh em xem chuyến gần tuyến, chọn hàng hợp xe, tự thoả thuận cước vận chuyển và bớt nằm bãi chờ mối.
 
 Quan trọng là dùng cho khôn ngoan và an toàn: hồ sơ đầy đủ, phản hồi nhanh, giữ đánh giá tốt. Luôn kiểm tra kỹ chủ hàng và không chuyển cọc cho người lạ, làm đúng vậy thì mỗi chuyến đều yên tâm.
 
-Anh em tài xế hãy tải và đăng ký app miễn phí tại timhangxetai.com. Bắt đầu xem chuyến và nhận hàng ngay hôm nay. Chúc bác tài đường dài bình an, xe luôn đầy hàng.
+Anh em tài xế hãy tải và đăng ký app miễn phí tại timhangxetai.com. Bắt đầu xem chuyến ngay hôm nay. Chúc bác tài đường dài bình an, xe luôn đầy hàng.
 
 *Quy định nhắc trong bài tra tại [Cổng Thông tin điện tử Chính phủ](https://chinhphu.vn).*

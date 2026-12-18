@@ -139,6 +139,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Nghệ An. Ghi số thùng, tổng cân nặng, số pallet, ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Trước lô chuyển hàng Bình Dương đi Nghệ An tới, anh chị lấy máy tính, cộng cân nặng ghi trên từng loại thùng. Làm tròn lên rồi mới gọi xe.

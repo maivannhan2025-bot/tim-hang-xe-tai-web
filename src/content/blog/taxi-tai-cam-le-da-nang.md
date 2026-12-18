@@ -154,6 +154,6 @@ Không. Tiền cuốc tùy cỡ xe, quãng đường, số điểm dừng, bốc
 
 Tìm Hàng Xe Tải là sàn trung gian giữa người có hàng và nhà xe. Người gọi xe đăng cuốc với địa chỉ hai đầu, tên phường cũ và mới, loại hàng, đường có biển cấm hay không; nhà xe xem cuốc rồi báo giá, anh chị so và chọn. Sàn không cắt phần trăm cước.
 
-Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội gặp cuốc quanh Hòa Cầm, Hòa Thọ, Khuê Trung. Cách đăng ký nằm ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội gặp cuốc quanh Hòa Cầm, Hòa Thọ, Khuê Trung. Cách đăng ký nằm ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho người quen có xưởng ở KCN Hòa Cầm hoặc sắp dọn đồ ở Cẩm Lệ.

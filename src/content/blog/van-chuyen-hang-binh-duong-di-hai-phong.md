@@ -152,6 +152,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Hải Phòng. Ghi số pallet, số khối, cân nặng, ngày cần đi, và hai đầu có xe nâng hay không. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Có hàng lẻ từ Sài Gòn đi Hải Dương cũ thì đọc thêm bài [chành xe Sài Gòn đi Hải Dương](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-hai-duong/). Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Có hàng lẻ từ Sài Gòn đi Hải Dương cũ thì đọc thêm bài [chành xe Sài Gòn đi Hải Dương](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-hai-duong/).
 
 Lô vận chuyển hàng Bình Dương đi Hải Phòng tới, anh chị in sẵn tem pallet theo mẫu ở bước 4 và gọi kho Hải Phòng hỏi giờ nhận hàng trước một ngày.

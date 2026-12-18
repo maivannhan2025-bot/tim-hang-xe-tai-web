@@ -148,6 +148,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Vĩnh Long. Ghi số kiện, số khối, ngày đi, và ghi rõ "giao 8 điểm". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Tối nay, anh chị mở bản đồ và đánh số các điểm giao theo đường chạy. Có bảng số thứ tự, nhà xe chở hàng Bình Dương đi Vĩnh Long nào cũng xếp hàng đúng ngay từ chuyến đầu.

@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Lâm Đồng. Ghi số kiện, số khối, ngày cần đi và số điểm giao. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Chuyến gửi hàng Sài Gòn đi Lâm Đồng tới, anh chị mua ba, bốn cuộn băng keo khác màu trước đã. Mỗi khách một màu, xếp lô cuối vào trước. Chỉ vậy thôi là tài xế giao nhanh, khách nhận đúng hàng.

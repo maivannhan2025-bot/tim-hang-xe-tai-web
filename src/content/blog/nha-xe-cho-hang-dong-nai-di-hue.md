@@ -148,6 +148,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Huế. Ghi số sọt, số khối, ngày đi, và ghi rõ "cây giống, cần xe thoáng, xếp đứng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Trước lô tới, anh chị hãy thử tưới đẫm từ hôm trước và tỉa bớt lá già cho cả lô. Hai việc nhỏ đó giúp cây đi cùng nhà xe chở hàng Đồng Nai đi Huế tới nơi còn xanh.

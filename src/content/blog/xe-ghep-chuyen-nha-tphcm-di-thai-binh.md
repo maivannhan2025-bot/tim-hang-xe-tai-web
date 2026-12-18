@@ -159,6 +159,6 @@ Ghi tên xã mới, rồi trong ngoặc ghi xã cũ kèm huyện cũ. Đọc l�
 
 ## Đăng cuốc tìm xe ghép về Thái Bình trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và địa chỉ hai đầu như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Thái Bình thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và địa chỉ hai đầu như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Thái Bình thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi.
 
 Có bạn cùng quê sắp về Quỳnh Phụ, Thái Thụy, Tiền Hải thì gửi bài này cho họ. Lưu lại mục ghi nhãn, tới ngày đóng thùng khỏi quên.

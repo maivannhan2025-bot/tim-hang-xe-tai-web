@@ -157,6 +157,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Bắc Ninh. Ghi số kiện, số khối, ngày cần đi, và ghi "đồ gỗ nội thất, cho mở kiểm khi nhận". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước chuyến chuyển hàng Bình Dương đi Bắc Ninh tới, anh chị chép năm bước kiểm hàng ở trên, gửi cho người nhận. Dặn đúng một câu: "Chưa đếm, chưa kiểm thì chưa ký". Câu đó giữ cho anh chị khỏi phải làm lại một cánh tủ.

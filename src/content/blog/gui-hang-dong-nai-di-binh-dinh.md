@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đồng Nai, điểm trả ở Bình Định. Ghi tổng cân, tổng khối, loại hàng, kiểu thùng cần, ngày đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá, đề xuất xe hợp.
 
-Có hàng từ Bình Dương ra cùng hướng thì đọc bài [gửi hàng Bình Dương đi Bình Định](https://timhangxetai.com/blog/gui-hang-binh-duong-di-binh-dinh/). Muốn hiểu thêm các cỡ xe, đọc bài [các loại xe chở hàng](https://timhangxetai.com/blog/cac-loai-xe-cho-hang/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có hàng từ Bình Dương ra cùng hướng thì đọc bài [gửi hàng Bình Dương đi Bình Định](https://timhangxetai.com/blog/gui-hang-binh-duong-di-binh-dinh/). Muốn hiểu thêm các cỡ xe, đọc bài [các loại xe chở hàng](https://timhangxetai.com/blog/cac-loai-xe-cho-hang/).
 
 Hôm nay, anh chị lập bảng thông số cho lô hàng tới: cân, khối, hàng sợ gì, đường vào nơi nhận. Gửi bảng đó cho nhà xe trước khi gửi hàng Đồng Nai đi Bình Định.

@@ -150,6 +150,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Đà Nẵng, ghi số kiện, số khối và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi phải gọi hỏi từng chỗ.
 
-Chuyển cả nhà ra Đà Nẵng thì đọc bài [xe ghép chuyển nhà TPHCM đi Đà Nẵng](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-da-nang/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Đà Nẵng thì đọc bài [xe ghép chuyển nhà TPHCM đi Đà Nẵng](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-da-nang/).
 
 Lưu lại năm câu hỏi ở phần cẩm nang. Lần tới gọi chành nào, anh chị đọc đúng năm câu đó là biết ngay họ có đáng gửi hay không.

@@ -152,6 +152,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Cần Thơ, điểm trả ở Bình Định. Ghi số sọt, tổng cân, ngày cần đi, và ghi thêm "trái cây tươi, cần chạy thẳng" hoặc "cần xe lạnh". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển nhà ra miền Trung thì xem bài [xe ghép chuyển nhà TPHCM đi Bình Định](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-dinh/). Cần hỏi cách đăng đơn gửi hàng Cần Thơ đi Bình Định thì nhắn Zalo 0707707115.
+Chuyển nhà ra miền Trung thì xem bài [xe ghép chuyển nhà TPHCM đi Bình Định](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-dinh/).
 
 Việc nên làm ngay: hỏi nhà xe đúng một câu, "hàng đi mấy ngày tới Quy Nhơn". Lấy con số đó ra vườn, chọn trái già đúng độ cho số ngày đó.

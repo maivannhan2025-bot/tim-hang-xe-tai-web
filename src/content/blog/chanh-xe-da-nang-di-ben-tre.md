@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Bến Tre. Ghi số thùng, số khối, ghi rõ "hàng nhẹ dễ móp, cần xếp trên cùng" và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi họ có qua kho Sài Gòn không trước khi chốt.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước lô gửi chành xe Đà Nẵng đi Bến Tre tới, anh chị thử gấp hết hàng gấp được vào một thùng mẫu và đo lại. Thấy số khối giảm bao nhiêu, anh chị sẽ không bao giờ gửi hàng dựng sẵn nữa.

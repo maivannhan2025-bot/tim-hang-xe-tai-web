@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Long An. Ghi loại hàng, số kiện hoặc số máy, kích thước, cân nặng và ngày cần đi. Ghi rõ hai đầu có xe nâng hay không. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển nhà vào Long An thì đọc bài [xe ghép chuyển nhà TPHCM đi Long An](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-long-an/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển nhà vào Long An thì đọc bài [xe ghép chuyển nhà TPHCM đi Long An](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-long-an/).
 
 Hôm nay, anh chị ra xưởng đo và chụp tem nhãn từng máy như Bước 1. Có đủ thông số rồi hãy đăng đơn vận chuyển hàng Hà Nội đi Long An.

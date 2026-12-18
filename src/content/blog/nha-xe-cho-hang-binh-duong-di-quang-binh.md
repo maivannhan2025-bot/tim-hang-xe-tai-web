@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả Quảng Bình cũ thuộc Quảng Trị. Ghi tổng cân, số khối, món dài nhất, ngày cần hàng tới. Nhà xe có xe hợp với lô hàng sẽ tự gọi, tự báo giá. Anh chị so tải trọng, kiểu thùng rồi mới chốt.
 
-Gửi hàng lẻ từ Sài Gòn ra thì xem bài [chành xe Sài Gòn đi Quảng Bình](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-quang-binh/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Gửi hàng lẻ từ Sài Gòn ra thì xem bài [chành xe Sài Gòn đi Quảng Bình](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-quang-binh/).
 
 Tối nay, anh chị lấy một tờ giấy, chia ba cột: hàng nặng, hàng to, hàng dài. Điền xong ba cột đó rồi hãy gọi nhà xe chở hàng Bình Dương đi Quảng Bình, anh chị sẽ hỏi đúng loại xe mình cần.

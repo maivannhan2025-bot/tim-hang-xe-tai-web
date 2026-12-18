@@ -130,6 +130,6 @@ Không có giá chung. Cuốc tính theo cỡ xe, quãng đường, số điểm
 
 Tìm Hàng Xe Tải là sàn nối người cần chở hàng với nhà xe. Người gọi xe đăng cuốc với địa chỉ hai đầu, có qua sông Hàn hay không, số món và tổng cân; nhà xe xem cuốc rồi báo giá nếu nhận, anh chị so và chọn. Sàn không cắt phần trăm cước. Ghi rõ cân nặng thì nhà xe đỡ báo nhầm cỡ.
 
-Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội thấy cuốc ở bờ đông sông Hàn. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội thấy cuốc ở bờ đông sông Hàn. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho người quen đang ở trọ, mở tiệm hay làm hàng đá quanh Ngũ Hành Sơn. Lưu lại năm câu trả lời sẵn, lúc gọi xe khỏi phải nghĩ.

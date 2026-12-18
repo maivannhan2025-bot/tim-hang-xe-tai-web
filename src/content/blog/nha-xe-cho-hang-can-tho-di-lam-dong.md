@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Cần Thơ, điểm trả ở Lâm Đồng. Ghi số cây, cỡ bầu, ngày cần đi, và ghi rõ "cây giống, cần thùng thoáng, chạy giờ mát". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Có vật tư nhà vườn đi từ Sài Gòn lên thì đọc bài [gửi hàng Sài Gòn đi Lâm Đồng](https://timhangxetai.com/blog/gui-hang-sai-gon-di-lam-dong/). Hàng nông sản miền Tây đi miền Trung có bài [vận chuyển hàng Cần Thơ đi Đà Nẵng](https://timhangxetai.com/blog/van-chuyen-hang-can-tho-di-da-nang/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có vật tư nhà vườn đi từ Sài Gòn lên thì đọc bài [gửi hàng Sài Gòn đi Lâm Đồng](https://timhangxetai.com/blog/gui-hang-sai-gon-di-lam-dong/). Hàng nông sản miền Tây đi miền Trung có bài [vận chuyển hàng Cần Thơ đi Đà Nẵng](https://timhangxetai.com/blog/van-chuyen-hang-can-tho-di-da-nang/).
 
 Chiều nay, anh chị đo bầu cây và đếm số cây của lô tới. Nhân ra số mét vuông sàn cần có, rồi mới gọi nhà xe chở hàng Cần Thơ đi Lâm Đồng.

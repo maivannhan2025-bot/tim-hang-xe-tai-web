@@ -147,6 +147,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Kiên Giang. Ghi số kiện, cân từng kiện, ngày cần đi, và ghi thêm "hàng đá, cần xe nâng" hoặc "giao ra Phú Quốc". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển nhà hay gửi đồ từ phía Sài Gòn xuống thì xem bài [xe ghép chuyển nhà TPHCM đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kien-giang/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển nhà hay gửi đồ từ phía Sài Gòn xuống thì xem bài [xe ghép chuyển nhà TPHCM đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kien-giang/).
 
 Việc nên làm ngay: cân hoặc ước cân từng kiện đá trong đơn sắp gửi, ghi lên một tờ giấy. Con số kiện nặng nhất sẽ quyết định anh chị cần xe gì, máy gì ở hai đầu.

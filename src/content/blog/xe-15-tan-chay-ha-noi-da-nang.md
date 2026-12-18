@@ -151,6 +151,6 @@ Không. C1 chỉ tới 7.500 kg khối lượng toàn bộ.
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe, sàn không cắt phần trăm cước. Anh em lưu tuyến Hà Nội - Đà Nẵng hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Ghi rõ số trục, dòng tải chở, và lưu từ lúc xe còn đang chạy để có thêm cơ hội xem đơn chiều về.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang tính cho xe 15 tấn chạy Hà Nội Đà Nẵng. Biết trước hai khung giờ ở hai đầu, đỡ một lần xe đứng chờ.

@@ -141,6 +141,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Kon Tum. Ghi số kiện, số khối, cân nặng kiện lớn nhất, ngày cần đi, và ghi chú "thiết bị giá trị cao, cần thùng kín, có bửng nâng". Nhà xe chở hàng Hà Nội đi Kon Tum thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi kỹ chuyện đền bù và bảo hiểm rồi mới chọn.
 
-Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Kon Tum](https://timhangxetai.com/blog/nha-xe-tuyen-kon-tum/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Kon Tum](https://timhangxetai.com/blog/nha-xe-tuyen-kon-tum/).
 
 Trước khi gọi nhà xe, anh chị mở hoá đơn ra, lập một tờ danh sách giá trị từng kiện. Có tờ giấy đó, mọi cuộc nói chuyện về đền bù sẽ rõ ràng ngay từ đầu.

@@ -140,6 +140,6 @@ Theo cỡ xe, quãng đường, số điểm dừng, khiêng vác và giờ ch�
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Anh chị đăng cuốc tại timhangxetai.com, ghi điểm lấy, điểm giao, cỡ hàng và giờ muốn chạy. Nhà xe đang chạy gần đó xem được cuốc và báo giá nếu nhận.
 
-Anh em nhà xe xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Lưu khu vực, tuyến hay chạy để có thêm cơ hội thấy cuốc gần mình. Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Lưu khu vực, tuyến hay chạy để có thêm cơ hội thấy cuốc gần mình.
 
 Bài có ích thì gửi cho người quen đang ở trọ hay mở cửa hàng quanh Liên Chiểu. Lưu lại bảng phường, lúc gọi xe khỏi báo nhầm.

@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Quảng Bình. Ghi số thùng, số bao, tổng cân nặng, ngày cần đi. Ghi chú loại hàng, ví dụ "sơn nước, keo dán gạch". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước chuyến vận chuyển hàng Đồng Nai đi Quảng Bình kế tiếp, anh chị đếm lại số kiện thực xếp trên xe và so với phiếu xuất kho. Hai con số khớp nhau là chuyến xe đã bớt một nửa rủi ro dọc đường.

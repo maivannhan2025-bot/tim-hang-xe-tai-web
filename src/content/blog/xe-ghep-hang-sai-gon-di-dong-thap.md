@@ -163,6 +163,6 @@ Theo ký, theo khối hoặc theo kiện, bên nào lớn hơn tính bên đó, 
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Anh em lưu tuyến hay chạy, ví dụ Sài Gòn - Sa Đéc - Cao Lãnh hay Sài Gòn - Hồng Ngự. Có đơn khớp một trong hai đầu tuyến, sàn báo về máy. Anh em tự xem đơn, gọi chủ hàng, tự báo giá.
 
-Cách đăng ký xem ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Hỏi thêm qua Zalo số 0707707115.
+Cách đăng ký xem ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước.
 
 Bài có ích thì gửi cho anh em đang chạy ghép miền Tây. Lưu lại bảng ba cụm, lúc xếp chuyến khỏi phải nhớ.

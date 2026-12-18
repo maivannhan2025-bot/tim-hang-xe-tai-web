@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Hà Tĩnh. Ghi số bó, số khối, ngày đi, và ghi rõ "hàng dài 6 mét". Nhà xe chạy tuyến có xe đủ dài sẽ tự gọi, tự báo giá.
 
-Hàng đi từ Sài Gòn ra thì xem thêm bài [chuyển hàng Sài Gòn đi Hà Tĩnh](https://timhangxetai.com/blog/chuyen-hang-sai-gon-di-ha-tinh/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Hàng đi từ Sài Gòn ra thì xem thêm bài [chuyển hàng Sài Gòn đi Hà Tĩnh](https://timhangxetai.com/blog/chuyen-hang-sai-gon-di-ha-tinh/).
 
 Trước khi gọi xe, anh chị cầm thước đo thanh dài nhất trong lô và ghi lại. Con số đó là thứ đầu tiên cần nói khi chuyển hàng Bình Dương đi Hà Tĩnh.

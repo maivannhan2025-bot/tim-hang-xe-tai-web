@@ -154,6 +154,6 @@ Nhận phần tới bến tàu, nói rõ phần tàu. Mùa gió thì báo trư�
 
 Anh chạy tuyến này đều thì đăng tuyến lên [Tìm Hàng Xe Tải](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Anh lưu tuyến hay chạy, khi có đơn khớp một trong hai đầu tuyến, đơn báo về máy.
 
-Cần hỏi thêm thì nhắn Zalo 0707707115.
+
 
 Anh em nào chạy miền Tây mà vẫn nhận kiện ghi "tỉnh An Giang" không hỏi lại, gửi bài này cho họ. Lưu bảng xã lại, lúc gom hàng mở ra tra.

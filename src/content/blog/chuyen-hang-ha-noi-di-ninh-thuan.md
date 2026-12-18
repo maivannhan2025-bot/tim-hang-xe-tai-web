@@ -136,6 +136,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Ninh Thuận, ghi số thùng, số khối, cân nặng và ngày cần đi. Ghi thêm "hàng điện tử, cần chèn kỹ" để nhà xe biết. Nhà xe chạy tuyến sẽ tự gọi, tự báo giá.
 
-So vài nhà xe, ưu tiên nơi trả lời rõ chuyện chuyển kho và đền bù. Như vậy lần chuyển hàng Hà Nội đi Ninh Thuận sau sẽ yên tâm hơn. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+So vài nhà xe, ưu tiên nơi trả lời rõ chuyện chuyển kho và đền bù. Như vậy lần chuyển hàng Hà Nội đi Ninh Thuận sau sẽ yên tâm hơn.
 
 Trước lô hàng tới, anh chị mở máy tính, lập ngay bảng số serial cho từng thùng. Mười phút đó đáng giá hơn mọi lời hứa của nhà xe.

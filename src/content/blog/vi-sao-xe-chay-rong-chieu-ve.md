@@ -46,7 +46,7 @@ Bước hai là mở ứng dụng Tìm Hàng Xe Tải để xem chuyến. Ứng 
 
 Bước ba là báo giá hoặc liên hệ thẳng với chủ hàng ngay trong ứng dụng khi thấy chuyến hợp. Không cần qua trung gian, không cần chờ ai giới thiệu.
 
-Bước bốn là xác minh khuôn mặt trước khi nhận chuyến, để chủ hàng yên tâm làm việc với người thật. Bước này chỉ làm một lần. Nhờ vậy các chuyến sau nhận nhanh hơn nhiều.
+Bước bốn là xác thực số điện thoại trước khi nhận chuyến, để chủ hàng yên tâm làm việc với người thật. Bước này chỉ làm một lần. Nhờ vậy các chuyến sau nhận nhanh hơn nhiều.
 
 Bước năm là thống nhất giá và lịch trình trực tiếp với chủ hàng trước khi chạy. Giá cả hai bên tự thoả thuận, không qua trung gian giữ tiền.
 
@@ -64,7 +64,7 @@ Không phải chuyến nào cũng có hàng đúng ý ngay lập tức. Nhưng c
 
 Giá cả hai bên tự thoả thuận trực tiếp với nhau, không qua trung gian giữ tiền. Nhà xe chủ động báo giá theo đúng tính toán của mình, không bị ép giá.
 
-Trước khi báo giá hay nhận chuyến, nhà xe cần xác minh khuôn mặt một lần. Việc này giúp chủ hàng yên tâm hơn khi làm việc với người thật, không phải tài khoản ảo.
+Trước khi báo giá hay nhận chuyến, nhà xe cần xác thực số điện thoại một lần. Việc này giúp chủ hàng yên tâm hơn khi làm việc với người thật, không phải tài khoản ảo.
 
 <figure><img src="/anh/taxi-tai-1-25-tan-boc-xep-tan-noi-tai-ca-nuoc.jpg" alt="Nhân viên bốc xếp hàng hoá lên nhiều xe tải tại bãi"><figcaption>Chủ động tìm hàng chiều về giúp nhà xe đỡ những chuyến chạy không, đỡ lỗ tiền dầu.</figcaption></figure>
 

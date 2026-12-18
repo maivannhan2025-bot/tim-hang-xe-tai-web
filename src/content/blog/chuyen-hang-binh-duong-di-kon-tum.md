@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Kon Tum. Ghi tổng cân, món dài nhất bao nhiêu mét, có cần xe cẩu không, ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so rồi chọn.
 
-Chuyển cả nhà lên Kon Tum thì xem bài [xe ghép chuyển nhà TPHCM đi Kon Tum](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kon-tum/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà lên Kon Tum thì xem bài [xe ghép chuyển nhà TPHCM đi Kon Tum](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kon-tum/).
 
 Trước khi chuyển hàng Bình Dương đi Kon Tum, anh chị cầm thước ra đo món dài nhất trong lô hàng. Con số đó là câu đầu tiên nói với nhà xe.

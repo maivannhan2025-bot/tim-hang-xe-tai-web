@@ -135,6 +135,6 @@ Nước đang lên ở điểm lấy hoặc điểm giao thì dời giờ. Báo 
 
 Tìm Hàng Xe Tải là sàn nối người cần chở hàng với nhà xe. Người gọi xe đăng cuốc với địa chỉ hai đầu, loại hàng, có qua cầu Thuận Phước hay không; nhà xe xem cuốc rồi báo giá, anh chị so và chọn. Sàn không cắt phần trăm cước. Ghi rõ loại hàng và cầu phải qua thì nhà xe đỡ báo giá lệch.
 
-Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội gặp cuốc phía đông sông Hàn. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội gặp cuốc phía đông sông Hàn. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho người quen đang buôn hải sản ở Thọ Quang hoặc sắp dọn đồ ở Sơn Trà.

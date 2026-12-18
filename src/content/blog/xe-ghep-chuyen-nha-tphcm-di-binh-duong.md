@@ -164,6 +164,6 @@ Tuỳ thoả thuận. Ghi rõ trong tin đăng là cần khiêng lên tầng m�
 
 Đồ ít, không gấp ngày thì xe ghép chuyển nhà TPHCM đi Bình Dương là cách dọn nhà nhẹ tiền. Gấp ngày hoặc đồ nhiều thì so thêm giá bao xe nhỏ.
 
-Tải app hoặc đăng nhu cầu trên timhangxetai.com. Ghi rõ lượng đồ, địa chỉ hai đầu kèm tên phường mới, ngày muốn chuyển. Nhà xe chạy tuyến đó thấy cuốc sẽ báo giá, anh chị chọn nơi phù hợp thay vì gọi hỏi khắp nơi. Cần hỏi thêm, nhắn Zalo 0707707115.
+Tải app hoặc đăng nhu cầu trên timhangxetai.com. Ghi rõ lượng đồ, địa chỉ hai đầu kèm tên phường mới, ngày muốn chuyển. Nhà xe chạy tuyến đó thấy cuốc sẽ báo giá, anh chị chọn nơi phù hợp thay vì gọi hỏi khắp nơi.
 
 Bài có ích thì gửi cho bạn cùng phòng trọ, cho người quen sắp lên khu công nghiệp làm việc.

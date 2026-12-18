@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Tam Kỳ, Điện Bàn hay Hội An. Ghi số kiện, số khối, ngày cần đi, và ghi rõ "hàng điện tử, có tivi đặt đứng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá, anh chị so vài nơi rồi chọn.
 
-Hàng đi trung tâm Đà Nẵng thì xem thêm bài [chành xe Sài Gòn đi Đà Nẵng](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-da-nang/). Chuyển cả nhà về quê thì đọc bài [xe ghép chuyển nhà TPHCM đi Quảng Nam](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-quang-nam/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Hàng đi trung tâm Đà Nẵng thì xem thêm bài [chành xe Sài Gòn đi Đà Nẵng](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-da-nang/). Chuyển cả nhà về quê thì đọc bài [xe ghép chuyển nhà TPHCM đi Quảng Nam](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-quang-nam/).
 
 Trước lần gửi hàng Sài Gòn đi Quảng Nam tới, anh chị làm ngay một việc: thử máy và quay video từng món trước khi đóng thùng. Chỉ mất vài phút mà giữ được cả lô hàng.

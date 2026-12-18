@@ -147,6 +147,6 @@ Theo ký, theo khối hoặc theo kiện, bên nào lớn hơn tính bên đó, 
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Anh em chạy xe ghép hàng Sài Gòn đi Tiền Giang lưu tuyến hay chạy, ví dụ Sài Gòn - Mỹ Tho - Cái Bè hay Sài Gòn - Gò Công. Có đơn khớp một trong hai đầu tuyến, sàn báo về máy. Anh em xem đơn, gọi chủ hàng, tự báo giá.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước.
 
 Bài có ích thì gửi cho anh em đang chạy ghép miền Tây. Lưu lại bảng chia cụm, lúc xếp chuyến khỏi phải nhớ.

@@ -129,6 +129,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả ở Quảng Nam cũ. Ghi tổng cân, số kiện, ngày đi, và ghi chú "trả 4 điểm: Núi Thành, Tam Kỳ, Hội An, Điện Bàn". Nhà xe chở hàng Bình Dương đi Quảng Nam thấy đơn sẽ tự gọi, báo giá cho cả chuyến. Anh chị so vài nơi, hỏi rõ tiền mỗi điểm dừng rồi mới chọn.
 
-Muốn biết thêm về nhà xe tuyến này, đọc bài [nhà xe tuyến Quảng Nam](https://timhangxetai.com/blog/nha-xe-tuyen-quang-nam/). Lần đầu thuê thì đọc thêm [cách chọn nhà xe uy tín khi thuê lần đầu](https://timhangxetai.com/blog/cach-chon-nha-xe-uy-tin-khi-thue-lan-dau/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Muốn biết thêm về nhà xe tuyến này, đọc bài [nhà xe tuyến Quảng Nam](https://timhangxetai.com/blog/nha-xe-tuyen-quang-nam/). Lần đầu thuê thì đọc thêm [cách chọn nhà xe uy tín khi thuê lần đầu](https://timhangxetai.com/blog/cach-chon-nha-xe-uy-tin-khi-thue-lan-dau/).
 
 Trước chuyến tới, anh chị mua bốn cuộn băng keo bốn màu và in sẵn bốn phiếu giao. Chỉ vậy thôi, một xe trả bốn điểm sẽ gọn như trả một điểm.

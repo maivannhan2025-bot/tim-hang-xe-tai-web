@@ -147,6 +147,6 @@ Chưa. Đoạn qua Nam Định mới khởi công năm 2025, dự kiến khai th
 
 Tìm Hàng Xe Tải là sàn nơi chủ hàng đăng cuốc và nhà xe tự báo giá, sàn không cắt phần trăm cước. Nhà xe chở hàng Nam Định lưu sẵn tuyến hay chạy, ví dụ Hà Nội - Nam Định. Có đơn khớp một trong hai đầu tuyến là máy báo, nên chiều về cũng có cơ hội kiếm hàng.
 
-Xem cách đăng ký cho nhà xe tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký cho nhà xe tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em nhà xe chở hàng Nam Định, nhất là ai chạy tuyến Hà Nội. Biết trước chỗ có hàng thì đỡ quay đầu rỗng.

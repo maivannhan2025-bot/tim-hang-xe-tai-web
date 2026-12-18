@@ -134,6 +134,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả Quảng Ngãi. Ghi số bó, số khối, ngày cần đi, và ghi rõ "hàng dài 6 m, cần xe thùng dài". Nhà xe có xe phù hợp sẽ tự gọi, tự báo giá. Anh chị khỏi phải gọi từng chành hỏi thùng xe.
 
-Hàng nào chành thường từ chối nhận, anh chị xem bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/). Đã từng gửi tuyến Sài Gòn ra thì xem thêm bài [chuyển hàng Sài Gòn đi Quảng Ngãi](https://timhangxetai.com/blog/chuyen-hang-sai-gon-di-quang-ngai/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Hàng nào chành thường từ chối nhận, anh chị xem bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/). Đã từng gửi tuyến Sài Gòn ra thì xem thêm bài [chuyển hàng Sài Gòn đi Quảng Ngãi](https://timhangxetai.com/blog/chuyen-hang-sai-gon-di-quang-ngai/).
 
 Việc đầu tiên nên làm: lấy thước đo thanh dài nhất trong kho, ghi con số đó ra giấy. Lần tới hỏi chành xe Bình Dương đi Quảng Ngãi, đọc con số đó trước rồi mới hỏi giá.

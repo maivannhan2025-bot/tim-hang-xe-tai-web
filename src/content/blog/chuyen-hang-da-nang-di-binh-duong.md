@@ -145,6 +145,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Bình Dương. Ghi số kiện, tổng cân nặng, cân nặng món lớn nhất, ghi rõ "hàng đá, đã đóng khung pallet" và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước chuyến chuyển hàng Đà Nẵng đi Bình Dương tới, anh chị cân món nặng nhất và hỏi khách một câu: "Chỗ dỡ hàng có xe nâng vào được không?". Hai thông tin đó quyết định gần hết việc chọn xe.

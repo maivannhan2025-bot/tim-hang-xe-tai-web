@@ -159,6 +159,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Thanh Hóa, điểm trả Sài Gòn. Ghi số thùng, số khối, ngày cần đi, ghi rõ "hàng lạnh" và có cần xe lạnh không. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà giữa Sài Gòn và Thanh Hóa thì đọc bài [xe ghép chuyển nhà TPHCM đi Thanh Hóa](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-thanh-hoa/). Hàng lẻ đi nhiều tỉnh thì xem bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/). Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Chuyển cả nhà giữa Sài Gòn và Thanh Hóa thì đọc bài [xe ghép chuyển nhà TPHCM đi Thanh Hóa](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-thanh-hoa/). Hàng lẻ đi nhiều tỉnh thì xem bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/).
 
 Lần vận chuyển hàng Thanh Hóa đi Sài Gòn tới, anh chị làm lạnh hàng qua đêm trước khi đóng thùng và ghi giờ đóng lên nắp. Hai việc nhỏ đó giúp anh chị biết chắc hàng hỏng ở khâu nào nếu có chuyện.

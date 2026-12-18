@@ -134,6 +134,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả Sóc Trăng. Ghi số thùng, số khối, cân nặng, ngày đi, và ghi thêm "giao định kỳ hằng tuần, nhiều điểm trả". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị tìm được nhà xe chính và cả nhà xe dự phòng trong một lần đăng.
 
-Hàng đi từ Sài Gòn thì xem thêm bài [xe ghép hàng Sài Gòn đi Sóc Trăng](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-soc-trang/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Hàng đi từ Sài Gòn thì xem thêm bài [xe ghép hàng Sài Gòn đi Sóc Trăng](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-soc-trang/).
 
 Tuần này, anh chị nhắn cho tất cả đại lý một tin: "Từ tuần sau, hàng giao vào thứ... , chốt đơn trước... giờ hôm trước." Chỉ một tin nhắn đó là việc vận chuyển hàng Bình Dương đi Sóc Trăng đã gọn đi một nửa.

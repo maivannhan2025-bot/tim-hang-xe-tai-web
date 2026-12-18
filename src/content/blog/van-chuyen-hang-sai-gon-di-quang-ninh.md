@@ -129,6 +129,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả ở Quảng Ninh. Ghi số kiện, số khối, ngày cần đi, và ghi rõ có mấy điểm giao. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Chuyển cả nhà ra Quảng Ninh thì đọc bài [xe ghép chuyển nhà TPHCM đi Quảng Ninh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-quang-ninh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Quảng Ninh thì đọc bài [xe ghép chuyển nhà TPHCM đi Quảng Ninh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-quang-ninh/).
 
 Trước chuyến vận chuyển hàng Sài Gòn đi Quảng Ninh sắp tới, anh chị hãy mua vài cuộn băng keo màu. Mỗi khách một màu, kèm tờ lộ trình, hàng sẽ tới đúng người.

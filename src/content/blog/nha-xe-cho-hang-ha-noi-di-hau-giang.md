@@ -158,6 +158,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Hậu Giang (nay thuộc Cần Thơ). Ghi số thùng, số khối, ngày cần đi, và ghi chú "hàng điện tử, cần thùng kín". Nhà xe chở hàng Hà Nội đi Hậu Giang thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Hôm nay, anh chị lấy một thùng hàng sắp gửi, làm thử bước 4: dán giấy niêm ngang mép nắp và ký đè lên. Chỉ mất hai phút, mà lô sau có chuyện là biết ngay thùng có bị mở hay không.

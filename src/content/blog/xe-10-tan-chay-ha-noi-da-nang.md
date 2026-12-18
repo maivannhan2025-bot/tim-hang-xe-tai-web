@@ -146,6 +146,6 @@ Luật 118/2025/QH15 chỉ cho vượt 4 giờ trong trường hợp bất khả
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe, sàn không cắt phần trăm cước. Anh em lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Lưu từ lúc xe còn đang chạy để có thêm cơ hội xem đơn chiều về.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang tính cho xe 10 tấn chạy Hà Nội Đà Nẵng. Đọc đúng số trục và dòng tải chở trước khi nhận cuốc.

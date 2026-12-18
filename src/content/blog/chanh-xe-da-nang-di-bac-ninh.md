@@ -139,6 +139,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Bắc Ninh. Ghi số kiện, cân nặng từng thùng, ngày cần đi, và ghi "đồ đá, thùng gỗ có pallet, cần khai giá". Nhà xe và chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Trước lần gửi chành xe Đà Nẵng đi Bắc Ninh tới, anh chị lập ngay bảng giá trị từng món. Có bảng đó trong tay, hỏi chành chuyện khai giá chỉ mất một phút.

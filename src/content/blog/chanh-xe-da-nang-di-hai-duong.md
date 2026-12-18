@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Hải Dương. Ghi số thùng, số khối, ngày cần đi, và ghi thêm "hàng thủ công, muốn khai giá trị". Nhà xe, chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá, và nói luôn cách đền của họ.
 
-Cần hỏi cách đăng đơn tìm chành xe Đà Nẵng đi Hải Dương thì nhắn Zalo 0707707115.
+
 
 Việc nên làm ngay: gọi chành anh chị đang gửi, hỏi đúng một câu, "hàng hỏng thì đền theo cách nào". Nghe xong câu trả lời, anh chị sẽ biết lô sau có cần khai giá hay không.

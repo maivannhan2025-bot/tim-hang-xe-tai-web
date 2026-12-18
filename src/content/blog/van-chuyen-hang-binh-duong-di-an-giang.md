@@ -140,6 +140,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả ở An Giang. Ghi tổng cân, số bao, ngày đi, số điểm trả, và ghi chú điểm nào trả ở bến để chuyển ghe. Nhà xe nhận vận chuyển hàng Bình Dương đi An Giang thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi rõ tiền chờ ở bến rồi mới chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115. Muốn hiểu thêm chành và nhà xe khác nhau thế nào, đọc bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/).
+ Muốn hiểu thêm chành và nhà xe khác nhau thế nào, đọc bài [chành xe gửi hàng đi tỉnh](https://timhangxetai.com/blog/chanh-xe-gui-hang-di-tinh/).
 
 Trước chuyến tới, anh chị bỏ sẵn hai tấm bạt lên xe và lưu số điện thoại chủ ghe vào máy tài xế. Hai việc nhỏ đó giữ cho cả chuyến hàng khô và đủ bao.

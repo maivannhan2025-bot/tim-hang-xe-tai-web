@@ -145,6 +145,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Vị Thanh hay Ngã Bảy. Ghi số kiện, số khối, ngày cần đi. Có hàng trả thì đăng thêm một đơn chiều ngược lại, ghi rõ "hàng đổi trả, vỏ thu hồi". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Ngay tuần này, anh chị in sẵn một tập phiếu đổi trả đánh số, gửi cho mỗi vựa một tập. Mỗi lần vận chuyển hàng Đà Nẵng đi Hậu Giang và chở hàng trả về, chỉ cần điền và chụp lại.

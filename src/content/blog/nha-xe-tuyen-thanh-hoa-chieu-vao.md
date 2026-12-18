@@ -84,7 +84,7 @@ Chặng chạy một tới hai ngày. Thời gian đủ để tìm hàng nếu b
 
 **Bước ba: báo giá thẳng với chủ hàng.** Không qua chành, không chia phần.
 
-**Bước bốn: xác minh khuôn mặt một lần.** Với hàng cá nhân, chủ hàng càng cần thấy người thật vì họ gửi đồ có giá trị tình cảm.
+**Bước bốn: xác thực số điện thoại một lần.** Với hàng cá nhân, chủ hàng càng cần thấy người thật vì họ gửi đồ có giá trị tình cảm.
 
 **Bước năm: chốt giá và lịch trực tiếp.** Hai bên tự thỏa thuận, nhận tiền sau khi giao.
 

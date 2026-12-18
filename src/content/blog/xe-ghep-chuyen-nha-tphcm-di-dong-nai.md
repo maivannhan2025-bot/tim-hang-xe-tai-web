@@ -149,6 +149,6 @@ Tuỳ nhà xe. Báo trước để nhà xe dành chỗ dựng đứng và không
 
 ## Đăng cuốc xe ghép đi Đồng Nai trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Đồng Nai với đủ thông tin như trên. Nhà xe chạy tuyến thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn. Cần hỏi thêm, nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Đồng Nai với đủ thông tin như trên. Nhà xe chạy tuyến thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn.
 
 Có đồng nghiệp sắp chuyển sang làm ở Biên Hòa, Nhơn Trạch hay Long Thành, gửi bài này cho họ. Lưu lại danh sách chuẩn bị đồ để tới ngày dọn khỏi sót.

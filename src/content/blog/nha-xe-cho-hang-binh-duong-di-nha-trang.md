@@ -151,6 +151,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Nha Trang. Ghi số kiện, số khối, ngày cần đi, và ghi thêm chiều dài kiện dài nhất. Nhà xe chở hàng Bình Dương đi Nha Trang thấy đơn sẽ tự gọi, tự báo giá, và nói luôn thùng xe của họ dài bao nhiêu.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Việc nên làm ngay: cầm thước dây ra kho, đo kiện dài nhất của lô hàng sắp gửi và ghi lại. Có con số đó trong tay, anh chị sẽ không bao giờ gọi nhầm xe nữa.

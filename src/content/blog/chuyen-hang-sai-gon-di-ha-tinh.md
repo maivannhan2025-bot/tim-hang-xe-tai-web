@@ -147,6 +147,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Hà Tĩnh. Ghi số kiện, số khối hoặc số ký, ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi báo giá. Anh chị chọn nơi hợp nhất.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Lần tới chuyển hàng Sài Gòn đi Hà Tĩnh, trước khi giao hàng, anh chị lấy bút lông đánh số từng khối. Rồi chụp đủ hai góc mỗi khối, gửi ngay vào nhóm Zalo.

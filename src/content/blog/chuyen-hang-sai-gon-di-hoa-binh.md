@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Hòa Bình. Ghi số kiện, số khối, ngày cần đi, ghi chú nếu cần giao lên tận Mai Châu. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so rồi chọn.
 
-Chuyển cả nhà về quê thì xem bài [xe ghép chuyển nhà TPHCM đi Hòa Bình](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hoa-binh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà về quê thì xem bài [xe ghép chuyển nhà TPHCM đi Hòa Bình](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hoa-binh/).
 
 Trước chuyến chuyển hàng Sài Gòn đi Hòa Bình, anh chị lấy một túi nilon, bỏ vào bản sao hoá đơn và danh sách hàng. Đưa túi đó tận tay tài xế, rồi hãy cho xe chạy.

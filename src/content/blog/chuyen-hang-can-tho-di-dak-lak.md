@@ -148,6 +148,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Cần Thơ, điểm trả Đắk Lắk. Ghi số cây, chiều cao cây, cần xe thoáng và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Có hàng từ Đắk Lắk gửi ngược về phía Nam thì xem bài [gửi hàng Đắk Lắk đi Sài Gòn](https://timhangxetai.com/blog/gui-hang-dak-lak-di-sai-gon/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có hàng từ Đắk Lắk gửi ngược về phía Nam thì xem bài [gửi hàng Đắk Lắk đi Sài Gòn](https://timhangxetai.com/blog/gui-hang-dak-lak-di-sai-gon/).
 
 Việc nên làm ngay: đo cây cao nhất và bầu to nhất trong lô sắp gửi. Hai con số đó quyết định anh chị cần xe nào.

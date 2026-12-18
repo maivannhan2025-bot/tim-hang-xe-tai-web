@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe, chành xe c
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả Việt Trì, Vĩnh Yên hay nơi cần giao. Ghi số kiện, số khối, ngày đi. Có hàng đổi trả chiều về thì đăng thêm một đơn chiều ngược. Chành xe Bình Dương đi Phú Thọ và nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá cả hai chiều.
 
-Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Phú Thọ](https://timhangxetai.com/blog/nha-xe-tuyen-phu-tho/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Phú Thọ](https://timhangxetai.com/blog/nha-xe-tuyen-phu-tho/).
 
 Hôm nay anh chị soạn một tin nhắn luật đổi trả, gửi cho từng khách ở Phú Thọ. Năm dòng chữ đó sẽ tiết kiệm cho anh chị nhiều lần cãi nhau và nhiều lần cước lẻ.

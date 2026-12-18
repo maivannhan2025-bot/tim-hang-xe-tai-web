@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Cà Mau, điểm trả ở Sài Gòn. Ghi số thùng, tổng cân, ngày và giờ cần tới, và ghi thêm "hàng tươi sống, cần chạy đêm". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn chuyển hàng Cà Mau đi Sài Gòn thì nhắn Zalo 0707707115.
+
 
 Việc nên làm ngay tối nay: mua một cuộn túi nilon dày đủ lót trong thùng xốp. Chuyến tôm tới, lót túi, buộc kín rồi mới đóng nắp. Chỉ một việc đó đã khiến nhà xe sẵn lòng nhận hàng của anh chị hơn.

@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Ninh Bình. Ghi số thùng, số khối, ngày cần đi, và ghi thêm "hàng Tết, cần tới trước ngày...". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi, hỏi luôn lịch nghỉ Tết của từng nơi.
 
-Chuyển cả nhà về quê ăn Tết thì xem bài [xe ghép chuyển nhà TPHCM đi Ninh Bình](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ninh-binh/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà về quê ăn Tết thì xem bài [xe ghép chuyển nhà TPHCM đi Ninh Bình](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ninh-binh/).
 
 Việc nên làm ngay hôm nay: gọi chành xe Bình Dương đi Ninh Bình mà anh chị định gửi, hỏi đúng một câu: "Ngày nào nhận hàng chuyến cuối trước Tết?" Ghi ngày đó lên lịch, rồi lùi lại hai tuần.

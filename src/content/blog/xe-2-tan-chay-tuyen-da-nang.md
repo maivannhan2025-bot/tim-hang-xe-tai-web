@@ -154,6 +154,6 @@ Lưu tuyến Đà Nẵng về TPHCM trên sàn, kèm các điểm dọc đườn
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng cuốc, nhà xe xem tuyến và cỡ xe rồi báo giá, sàn không cắt phần trăm cước. Nhà xe lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy, nên lưu tuyến từ lúc xe còn đang chạy ra để có thêm cơ hội bắt hàng chiều về.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang chạy xe nhỏ tuyến miền Trung. Tính kỹ trước khi xuất bến thì đỡ về không.

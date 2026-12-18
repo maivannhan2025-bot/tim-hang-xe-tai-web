@@ -141,6 +141,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả ở Bắc Giang cũ. Ghi số thùng, số khối, ngày cần đi. Ghi chú "giao vào khu công nghiệp, giờ nhận hàng..." để nhà xe biết. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Ngay hôm nay, anh chị nhắn xưởng ở Bắc Giang hỏi đúng bốn điều ở bước 1. Lưu câu trả lời lại. Lần gửi hàng Sài Gòn đi Bắc Giang tới, chỉ việc chuyển nguyên tin đó cho nhà xe.

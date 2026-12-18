@@ -143,6 +143,6 @@ Tuỳ nhà xe gom đủ hàng lúc nào, có đổi xe không, và đường sá
 
 ## Tìm nhà xe chạy tuyến Cao Bằng trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn: người có đồ đăng nhu cầu, nhà xe chạy tuyến đó đọc tin rồi tự báo giá. Cần xe ghép chuyển nhà TPHCM đi Cao Bằng thì tải app hoặc vào timhangxetai.com, dán sáu dòng ở trên thành một tin, đợi nhà xe báo, chọn bên hợp giá và hợp ngày. Vướng chỗ nào khi đăng, nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn: người có đồ đăng nhu cầu, nhà xe chạy tuyến đó đọc tin rồi tự báo giá. Cần xe ghép chuyển nhà TPHCM đi Cao Bằng thì tải app hoặc vào timhangxetai.com, dán sáu dòng ở trên thành một tin, đợi nhà xe báo, chọn bên hợp giá và hợp ngày.
 
 Có bạn cùng xưởng sắp về Cao Bằng thì gửi họ bài này. Nhớ nhất bốn bước đếm kiện.

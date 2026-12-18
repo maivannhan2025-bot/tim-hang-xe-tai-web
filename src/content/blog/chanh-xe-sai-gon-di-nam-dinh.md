@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Nam Định. Ghi số xe máy, số kiện đồ, số khối ước tính và ngày cần đi. Nhà xe, chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước khi mang xe máy ra kho chành xe Sài Gòn đi Nam Định, anh chị bỏ sẵn giấy đăng ký xe và căn cước vào túi. Rồi chụp đủ bốn tấm ảnh xe ngay tại cửa nhà.

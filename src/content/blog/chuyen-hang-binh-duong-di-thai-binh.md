@@ -154,6 +154,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Thái Bình (tỉnh Hưng Yên mới). Ghi số thùng, số khối, ngày cần đi. Thêm dòng "hàng tạp hoá hỗn hợp, có hàng dễ bẹp".
 
-Nhà xe chạy tuyến chuyển hàng Bình Dương đi Thái Bình thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến chuyển hàng Bình Dương đi Thái Bình thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
 Trước chuyến tới, anh chị chỉ cần chuẩn bị một cây bút dầu. Viết "N", "V", "Đ" lên từng thùng. Ba chữ đó đủ để ai xếp hàng cũng xếp đúng.

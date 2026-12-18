@@ -153,6 +153,6 @@ Sàn không có bảng giá chung. Nhà xe báo theo cỡ xe, quãng đường, 
 
 Tìm Hàng Xe Tải là sàn nối người cần chở hàng với nhà xe. Người gọi xe đăng cuốc với điểm lấy, điểm giao có tên cũ và mới, loại hàng, giờ gom xong và cầu phải qua; nhà xe xem cuốc rồi báo giá nếu nhận, anh chị so và chọn. Sàn không cắt phần trăm cước.
 
-Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội thấy cuốc taxi tải Hòa Cường Đà Nẵng quanh chợ đầu mối và các trục văn phòng. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe lưu khu vực hay chạy để có thêm cơ hội thấy cuốc taxi tải Hòa Cường Đà Nẵng quanh chợ đầu mối và các trục văn phòng. Xem cách đăng ký ở [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho người quen có sạp ở chợ đầu mối hay đang lo dời văn phòng trong phường Hòa Cường. Lưu tin điền sẵn ở trên, lúc đăng cuốc khỏi phải nghĩ.

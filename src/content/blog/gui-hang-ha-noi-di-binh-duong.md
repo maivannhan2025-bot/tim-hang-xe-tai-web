@@ -155,6 +155,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Hà Nội, điểm trả ở Bình Dương. Ghi số bao, số khối, ngày cần đi, số điểm giao, và ghi "có thu hộ" nếu cần. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước chuyến gửi hàng Hà Nội đi Bình Dương tới, anh chị kẻ sẵn một trang sổ năm cột: ngày gửi, shop, tiền thu hộ, ngày tiền về, đủ chưa. Ghi từng chuyến. Cuối tháng cộng sổ, đồng nào cũng có chỗ.

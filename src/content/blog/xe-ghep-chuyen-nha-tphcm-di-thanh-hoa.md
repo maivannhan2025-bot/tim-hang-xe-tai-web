@@ -165,6 +165,6 @@ Hỏi nhà xe trước có đền đồ hư do nước không, đền thế nào
 
 ## Đăng cuốc tìm xe ghép về Thanh Hóa trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh, địa chỉ hai đầu và người nhận ở quê. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Thanh Hóa thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh, địa chỉ hai đầu và người nhận ở quê. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Thanh Hóa thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn.
 
 Nhà có ông bà sắp về quê thì gửi bài này cho con cháu cùng đọc. Lưu lại danh sách dặn người nhận, tới ngày khỏi quên.

@@ -158,6 +158,6 @@ Quy Nhơn là vùng Bình Định cũ, tuyến khác. Đăng cuốc ghi rõ "Quy
 
 ## Đăng nhu cầu chuyển đồ về Gia Lai trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Gia Lai, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Tây Nguyên thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Gia Lai, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Tây Nguyên thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn.
 
 Có bạn bè sắp về Pleiku, Ayun Pa, Chư Sê thì gửi bài này cho họ. Lưu lại mục gói đồ nghề, tới ngày đóng thùng khỏi quên.

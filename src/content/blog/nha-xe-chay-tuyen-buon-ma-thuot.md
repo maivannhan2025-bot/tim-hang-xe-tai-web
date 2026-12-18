@@ -81,7 +81,7 @@ Cách chủ động hơn là xem trước ngay khi vừa nhận chuyến đi.
 
 **Bước ba: báo giá thẳng với chủ hàng trong ứng dụng.** Không qua trung gian.
 
-**Bước bốn: xác minh khuôn mặt một lần** để chủ hàng yên tâm. Các chuyến sau nhận nhanh hơn.
+**Bước bốn: xác thực số điện thoại một lần** để chủ hàng yên tâm. Các chuyến sau nhận nhanh hơn.
 
 **Bước năm: chốt giá và lịch trực tiếp.** Hai bên tự thỏa thuận, tiền về thẳng túi sau khi giao.
 

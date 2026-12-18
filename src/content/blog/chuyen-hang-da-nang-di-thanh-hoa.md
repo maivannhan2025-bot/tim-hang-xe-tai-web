@@ -147,6 +147,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Thanh Hóa. Ghi số kiện, số khối, ngày cần đi, ghi rõ "thiết bị inox, đóng khung gỗ". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Hàng trả về thì đăng thêm một đơn chiều ngược lại.
 
-Có hàng từ Sài Gòn ra Thanh Hóa thì đọc bài [gửi hàng Sài Gòn đi Thanh Hóa](https://timhangxetai.com/blog/gui-hang-sai-gon-di-thanh-hoa/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có hàng từ Sài Gòn ra Thanh Hóa thì đọc bài [gửi hàng Sài Gòn đi Thanh Hóa](https://timhangxetai.com/blog/gui-hang-sai-gon-di-thanh-hoa/).
 
 Trước chuyến tới, anh chị in sẵn một mẫu biên bản nhận hàng có ô ghi lỗi và ô chữ ký. Gửi kèm mỗi lần chuyển hàng Đà Nẵng đi Thanh Hóa.

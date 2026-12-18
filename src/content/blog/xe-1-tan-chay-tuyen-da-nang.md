@@ -147,6 +147,6 @@ Xe chở từ 1 tấn trở xuống vẫn gom hàng trong phố ban ngày đư�
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng cuốc, nhà xe xem tuyến và cỡ xe rồi báo giá, sàn không cắt phần trăm cước. Nhà xe lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Lưu tuyến từ lúc xe còn đang chạy ra để có thêm cơ hội.
 
-Với xe 1 tấn chạy tuyến Đà Nẵng, ghi rõ số khối thùng, tải trên đăng kiểm và việc nhận cuốc gấp một điểm giao. Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Với xe 1 tấn chạy tuyến Đà Nẵng, ghi rõ số khối thùng, tải trên đăng kiểm và việc nhận cuốc gấp một điểm giao. Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang chạy xe nhỏ mà tính nhận cuốc miền Trung.

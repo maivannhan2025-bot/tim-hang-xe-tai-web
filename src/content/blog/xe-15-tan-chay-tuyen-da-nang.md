@@ -144,6 +144,6 @@ Theo ngành các khu công nghiệp: vật liệu xây dựng, cơ khí, nhựa,
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng cuốc, nhà xe xem tuyến và cỡ xe rồi báo giá, sàn không cắt phần trăm cước. Nhà xe lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Với xe 3 chân cần lô lớn, lưu tuyến từ lúc xe còn đang chạy ra để có thêm cơ hội tìm hàng chiều về.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang tính cho xe 3 chân chạy tuyến Đà Nẵng. Biết trước đoạn cấm ở Hòa Khánh, đỡ mất một ngày xe.

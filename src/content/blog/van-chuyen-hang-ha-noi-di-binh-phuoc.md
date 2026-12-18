@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Bình Phước. Ghi số kiện, số khối, ngày đi, và ghi rõ "hàng điện tử". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Có hàng máy móc đi Đông Nam Bộ thì xem thêm bài [vận chuyển hàng Hà Nội đi Đồng Nai](https://timhangxetai.com/blog/van-chuyen-hang-ha-noi-di-dong-nai/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Có hàng máy móc đi Đông Nam Bộ thì xem thêm bài [vận chuyển hàng Hà Nội đi Đồng Nai](https://timhangxetai.com/blog/van-chuyen-hang-ha-noi-di-dong-nai/).
 
 Trước lô hàng tới, anh chị hãy in một tờ ghi số máy và dán băng keo có chữ ký lên từng thùng. Hai việc nhỏ đó giúp việc vận chuyển hàng Hà Nội đi Bình Phước có chỗ dựa khi lỡ có sự cố.

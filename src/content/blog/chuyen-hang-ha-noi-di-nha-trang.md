@@ -146,6 +146,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Nha Trang. Ghi số thùng, số khối, ngày cần đi, ghi chú "hàng gốm sứ dễ vỡ". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Trước chuyến chuyển hàng Hà Nội đi Nha Trang tới, anh chị gói thử một thùng theo năm bước trên. Nhấc lên lắc. Không nghe tiếng gì thì gói cả lô như vậy.

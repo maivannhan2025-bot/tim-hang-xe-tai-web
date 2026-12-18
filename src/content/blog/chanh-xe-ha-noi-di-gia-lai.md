@@ -131,6 +131,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Pleiku hoặc nơi cần giao. Ghi số kiện, số khối, chiều dài hàng dài nếu có, và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà lên Gia Lai thì đọc bài [xe ghép chuyển nhà TPHCM đi Gia Lai](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-gia-lai/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà lên Gia Lai thì đọc bài [xe ghép chuyển nhà TPHCM đi Gia Lai](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-gia-lai/).
 
 Lần tới chành xe Hà Nội đi Gia Lai giao hàng, anh chị đừng ký ngay. Đếm kiện, nhìn kỹ từng thùng, ghi chú vào phiếu, rồi mới đặt bút.

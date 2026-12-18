@@ -146,6 +146,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Cần Thơ, điểm trả ở Bình Thuận. Ghi số bao, tổng cân nặng, loại hàng, có cần xếp riêng không, và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước lô gửi hàng Cần Thơ đi Bình Thuận tới, anh chị đặt ba tờ giấy cạnh nhau: hoá đơn, phiếu xuất kho, phiếu gửi. Số bao giống nhau, địa chỉ giống nhau là chuyến đó đã an toàn một nửa.

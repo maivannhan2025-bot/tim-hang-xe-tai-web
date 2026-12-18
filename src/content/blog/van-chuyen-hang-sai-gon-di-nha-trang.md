@@ -147,6 +147,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Nha Trang. Ghi số kiện, số khối, số điểm trả và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Có lịch giao định kỳ thì ghi luôn để nhà xe tính giá theo tháng.
 
-Chuyển cả nhà ra Khánh Hòa thì đọc bài [xe ghép chuyển nhà TPHCM đi Khánh Hòa](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-khanh-hoa/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Khánh Hòa thì đọc bài [xe ghép chuyển nhà TPHCM đi Khánh Hòa](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-khanh-hoa/).
 
 Tuần này, anh chị lập bảng khách theo Bước 1 và chọn một ngày giao cố định. Từ tuần sau, việc vận chuyển hàng Sài Gòn đi Nha Trang sẽ gọn hơn hẳn.

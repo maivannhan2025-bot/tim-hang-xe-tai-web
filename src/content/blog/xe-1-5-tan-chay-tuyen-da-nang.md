@@ -153,6 +153,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng
 
 Xe cỡ nhỏ khác, như xe 1,25 tấn, có bài riêng về [chuyện kiếm hàng của xe 1,25 tấn](https://timhangxetai.com/blog/xe-tai-1-25-tan-de-kiem-hang-khong/).
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang chạy xe 1,5 tấn trong phố. Dự thảo mà ký thì ai tính trước người đó đỡ bị động.

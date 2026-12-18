@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Quảng Trị. Ghi số thùng, số khối, ngày cần đi, và ghi chú "hàng kỵ nước". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Chuyển cả nhà ra Quảng Trị thì đọc bài [xe ghép chuyển nhà TPHCM đi Quảng Trị](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-quang-tri/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Quảng Trị thì đọc bài [xe ghép chuyển nhà TPHCM đi Quảng Trị](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-quang-tri/).
 
 Trước lần gửi hàng Sài Gòn đi Quảng Trị tới, anh chị ra chợ mua sẵn một cuộn túi nilon dày và một cây băng keo. Hai món đó rẻ hơn rất nhiều so với một thùng hàng mốc.

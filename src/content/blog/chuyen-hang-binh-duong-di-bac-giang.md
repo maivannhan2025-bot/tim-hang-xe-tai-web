@@ -151,6 +151,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Bắc Giang. Ghi số pallet, số khối, loại thùng xe cần và ngày cần đi. Nhà xe chạy tuyến Bắc Nam thấy đơn sẽ tự gọi, tự báo giá.
 
-Gửi hàng lẻ vài thùng ra phía Bắc thì xem bài [chành xe Bình Dương đi Hà Nội](https://timhangxetai.com/blog/chanh-xe-binh-duong-di-ha-noi/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Gửi hàng lẻ vài thùng ra phía Bắc thì xem bài [chành xe Bình Dương đi Hà Nội](https://timhangxetai.com/blog/chanh-xe-binh-duong-di-ha-noi/).
 
 Việc nên làm ngay: gọi kho nhà máy ở Bắc Giang, xin tờ yêu cầu nhận hàng. Đóng pallet theo đúng tờ đó là bớt được phần lớn chuyện bị trả hàng.

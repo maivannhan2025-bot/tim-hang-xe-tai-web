@@ -139,6 +139,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả là địa chỉ ở Phú Yên cũ. Ghi số kiện, số khối, ngày đi, và ghi chú "có thu hộ" nếu cần. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà ra Phú Yên thì đọc bài [xe ghép chuyển nhà TPHCM đi Phú Yên](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-phu-yen/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Chuyển cả nhà ra Phú Yên thì đọc bài [xe ghép chuyển nhà TPHCM đi Phú Yên](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-phu-yen/).
 
 Hôm nay anh chị mở một cuốn sổ thu hộ năm cột. Chuyến gửi hàng Sài Gòn đi Phú Yên tới, ghi đủ từng dòng trước khi xe lăn bánh.

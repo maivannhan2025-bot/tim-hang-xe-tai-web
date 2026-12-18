@@ -137,6 +137,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Tuyên Quang. Ghi số sọt, số khối, ngày cần đi. Thêm ghi chú "cây giống, hàng sống, không xếp chồng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi luôn hàng có đổi xe không.
 
-Gửi lẻ, chưa biết nên gửi nhà xe hay chành thì đọc bài [gửi hàng qua nhà xe hay chành xe](https://timhangxetai.com/blog/gui-hang-qua-nha-xe-hay-chanh-xe/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Gửi lẻ, chưa biết nên gửi nhà xe hay chành thì đọc bài [gửi hàng qua nhà xe hay chành xe](https://timhangxetai.com/blog/gui-hang-qua-nha-xe-hay-chanh-xe/).
 
 Trước chuyến chuyển hàng Sài Gòn đi Tuyên Quang kế tiếp, anh chị tưới đẫm cây trước một ngày và tỉa bớt lá già. Hai việc nhỏ đó giữ cho cây đủ sức qua cả chặng đường dài.

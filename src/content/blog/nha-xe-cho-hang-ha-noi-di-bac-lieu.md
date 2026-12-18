@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Bạc Liêu, ghi số thùng, số khối và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi, hỏi ai chạy thẳng, ai chuyển kho, rồi mới chọn.
 
-Mùa Tết, đăng đơn sớm thì nhiều nhà xe chở hàng Hà Nội đi Bạc Liêu còn chỗ để báo giá. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Mùa Tết, đăng đơn sớm thì nhiều nhà xe chở hàng Hà Nội đi Bạc Liêu còn chỗ để báo giá.
 
 Hôm nay anh chị gọi cho khách ở Bạc Liêu, hỏi đúng một câu: "Ngày nào anh chị bắt đầu bày hàng Tết?" Có ngày đó rồi, lịch gửi hàng sẽ tự ra.

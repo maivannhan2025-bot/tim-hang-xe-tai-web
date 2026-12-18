@@ -132,6 +132,6 @@ Mốc 40 km/h áp cho xe có khối lượng chuyên chở trên giấy lớn h�
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng cuốc, nhà xe xem tuyến, cỡ xe rồi báo giá, sàn không cắt phần trăm cước. Nhà xe lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Lưu tuyến từ lúc xe còn đang chạy vào để có thêm cơ hội tìm hàng chiều ra.
 
-Khi đăng xe, ghi kiểu thùng, lòng thùng và tải trên giấy 3.490 hay 4.050 kg để chủ hàng lọc đúng xe. Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Khi đăng xe, ghi kiểu thùng, lòng thùng và tải trên giấy 3.490 hay 4.050 kg để chủ hàng lọc đúng xe. Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang chạy xe 3,5 tấn tuyến Bắc - Trung. Mở giấy xe ra xem dòng tải chở trước khi báo giá, đỡ báo sai nhóm phí cả chuyến.

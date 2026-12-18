@@ -147,6 +147,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Cần Thơ, điểm trả ở Hà Nội. Ghi số thùng, số khối, cân nặng, ngày cần đi, và ghi "hàng khô, tránh ẩm". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước lần gửi hàng Cần Thơ đi Hà Nội tới, anh chị bẻ thử một miếng khô cá trong lô sắp gói. Gãy giòn thì gói. Còn dẻo thì phơi thêm một nắng. Một nắng đó rẻ hơn rất nhiều so với một thùng hàng bị mốc.

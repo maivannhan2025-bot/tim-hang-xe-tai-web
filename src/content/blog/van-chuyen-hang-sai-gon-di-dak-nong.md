@@ -148,6 +148,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả là xã ở Đắk Nông cũ. Ghi số kiện, số khối, cân nặng hàng máy và ngày cần đi. Thêm ghi chú về đường vào kho, ví dụ "đường đất, dốc, xe dưới 5 m mới vào được". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, báo giá đúng với loại xe phù hợp. Đơn vận chuyển hàng Sài Gòn đi Đắk Nông có ghi chú rõ thường được báo giá sát hơn.
 
-Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Đắk Nông](https://timhangxetai.com/blog/nha-xe-tuyen-dak-nong/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Đắk Nông](https://timhangxetai.com/blog/nha-xe-tuyen-dak-nong/).
 
 Hôm nay anh chị gọi cho khách ở Đắk Nông, nhờ họ chụp con đường vào kho. Chỉ một tấm ảnh đó đã giúp anh chị chọn đúng xe cho chuyến tới.

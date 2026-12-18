@@ -156,6 +156,6 @@ Thoả thuận trước khi giao. Hỏi bảo hiểm hàng. Ảnh chụp từng 
 
 ## Đăng nhu cầu chuyển đồ về Hải Dương trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Hải Dương, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Bắc Nam thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Hải Dương, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Bắc Nam thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn.
 
 Có người quen sắp về Hải Dương cũ thì gửi bài này cho họ. Lưu lại mục ba câu hỏi điểm trả, tới ngày đặt xe khỏi quên.

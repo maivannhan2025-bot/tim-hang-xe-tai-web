@@ -149,6 +149,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Hưng Yên. Ghi số kiện, số khối, cân nặng và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Nếu là chuyển cả đồ đạc gia đình ra Hưng Yên, đọc bài [xe ghép chuyển nhà TPHCM đi Hưng Yên](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hung-yen/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nếu là chuyển cả đồ đạc gia đình ra Hưng Yên, đọc bài [xe ghép chuyển nhà TPHCM đi Hưng Yên](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hung-yen/).
 
 Lần chuyển hàng Sài Gòn đi Hưng Yên tới, trước khi gọi xe, anh chị mở bảng tính và lập bảng kê từng kiện. Mười lăm phút đó có thể giữ lại cả một lô hàng.

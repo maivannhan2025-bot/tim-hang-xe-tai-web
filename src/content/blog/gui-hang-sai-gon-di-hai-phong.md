@@ -149,6 +149,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Hải Phòng. Ghi số kiện, số khối, ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Nếu có hàng chiều ngược, đọc thêm bài [chuyển hàng Hải Phòng đi Sài Gòn](https://timhangxetai.com/blog/chuyen-hang-hai-phong-di-sai-gon/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Nếu có hàng chiều ngược, đọc thêm bài [chuyển hàng Hải Phòng đi Sài Gòn](https://timhangxetai.com/blog/chuyen-hang-hai-phong-di-sai-gon/).
 
 Trước chuyến gửi hàng Sài Gòn đi Hải Phòng sắp tới, anh chị in sẵn một tờ phiếu hai liên theo mẫu trên. Lần này, tài xế ký đúng từng mã hàng.

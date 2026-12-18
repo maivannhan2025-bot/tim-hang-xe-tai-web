@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả Quảng Trị, ghi số kiện, số khối và ngày cần đi. Các chành và nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Khi họ gọi, hỏi thêm một câu: "Anh cần giấy tờ gì đi kèm hàng?" Chành xe Bình Dương đi Quảng Trị nào trả lời rõ ràng là dấu hiệu làm ăn bài bản. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Khi họ gọi, hỏi thêm một câu: "Anh cần giấy tờ gì đi kèm hàng?" Chành xe Bình Dương đi Quảng Trị nào trả lời rõ ràng là dấu hiệu làm ăn bài bản.
 
 Lô hàng tới, anh chị chuẩn bị sẵn một túi nilon và một bảng kê. Dán túi giấy tờ lên kiện số 1 trước khi chành tới lấy hàng.

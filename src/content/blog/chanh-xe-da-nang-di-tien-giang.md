@@ -151,6 +151,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đà Nẵng, điểm trả Tiền Giang (tỉnh Đồng Tháp mới). Ghi số kiện, số khối, ngày cần đi. Thêm dòng "có hàng đổi trả chiều về hằng tháng".
 
-Nhà xe và chành xe Đà Nẵng đi Tiền Giang thấy đơn sẽ tự gọi, tự báo giá. Chiều về, anh chị đăng thêm một đơn với điểm bốc ở Tiền Giang. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe và chành xe Đà Nẵng đi Tiền Giang thấy đơn sẽ tự gọi, tự báo giá. Chiều về, anh chị đăng thêm một đơn với điểm bốc ở Tiền Giang.
 
 Việc làm ngay: in một xấp phiếu đổi trả, gửi kèm chuyến hàng tới cho từng cửa hàng. Từ tháng sau, hàng trả về sẽ có tên, có lý do, có số lượng.

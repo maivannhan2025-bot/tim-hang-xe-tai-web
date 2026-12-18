@@ -123,6 +123,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả Huế. Ghi số kiện, số khối, loại đồ gỗ, có cần xe nhỏ vào ngõ không, và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà ra Huế thì đọc bài [xe ghép chuyển nhà TPHCM đi Huế](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hue/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Huế thì đọc bài [xe ghép chuyển nhà TPHCM đi Huế](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hue/).
 
 Trước khi xưởng đóng hàng, anh chị hãy gửi xưởng năm bước ở phần cẩm nang. Vận chuyển hàng Bình Dương đi Huế mà hàng gói đúng ba lớp, bọc góc kỹ, quán của anh chị sẽ khai trương đúng hẹn.

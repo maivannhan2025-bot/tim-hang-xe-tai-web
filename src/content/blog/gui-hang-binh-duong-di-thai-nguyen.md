@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Thái Nguyên. Ghi số kiện, số khối, ghi rõ "hàng điện tử, cần khai giá trị" và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi luôn họ câu ở bước 2 trước khi chốt.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước lô gửi hàng Bình Dương đi Thái Nguyên tới, anh chị mở một tờ giấy, lập danh sách hàng có số máy như bước 1. Có tờ đó, mọi chuyện sau đều dễ nói.

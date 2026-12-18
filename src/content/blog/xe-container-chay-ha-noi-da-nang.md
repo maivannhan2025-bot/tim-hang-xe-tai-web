@@ -141,6 +141,6 @@ Chưa. Bến container Liên Chiểu mới khởi công tháng 4/2026. Hàng con
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe, sàn không cắt phần trăm cước. Nhà xe lưu tuyến hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Với đầu kéo, ghi rõ cỡ vỏ kéo được và lưu tuyến từ lúc xe còn ở Hà Nội để có thêm thời gian xem đơn chiều về.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang tính cho xe container chạy Hà Nội Đà Nẵng. Tính đủ ba cửa trước khi nhận cuốc.

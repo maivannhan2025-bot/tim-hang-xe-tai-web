@@ -151,6 +151,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Thanh Hóa. Ghi loại hàng, số kiện, số khối đã bọc và ngày cần đi. Nhà xe, chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Chuyển nhà về Thanh Hóa thì đọc bài [xe ghép chuyển nhà TPHCM đi Thanh Hóa](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-thanh-hoa/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển nhà về Thanh Hóa thì đọc bài [xe ghép chuyển nhà TPHCM đi Thanh Hóa](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-thanh-hoa/).
 
 Lô hàng tới, trước khi xưởng giao cho chành xe Bình Dương đi Thanh Hóa, anh chị nhắn xưởng gửi ảnh bốn góc đã bọc ke. Chưa thấy ke góc thì chưa cho gửi.

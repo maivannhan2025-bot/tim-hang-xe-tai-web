@@ -151,6 +151,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả ở Đà Nẵng (ghi rõ khu Quảng Nam cũ). Ghi số thùng, số khối, ngày cần đi, và dặn thêm "hàng điện tử, cần xe thùng kín".
 
-Nhà xe chạy tuyến chuyển hàng Hà Nội đi Quảng Nam thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến chuyển hàng Hà Nội đi Quảng Nam thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
 Trước lô hàng tới, anh chị chỉ cần làm một việc: mua một cái cân treo và một cây bút dầu. Cân từng thùng, ký lên băng keo. Hai việc nhỏ đó giữ cho anh chị khỏi mất tiền oan.

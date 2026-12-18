@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Hậu Giang. Ghi số bao, tổng cân, tổng khối, ngày cần đi, và ghi thêm "đường vào đại lý có cầu nhỏ" nếu có. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển cả nhà về quê thì xem bài [xe ghép chuyển nhà TPHCM đi Hậu Giang](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hau-giang/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà về quê thì xem bài [xe ghép chuyển nhà TPHCM đi Hậu Giang](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-hau-giang/).
 
 Việc nên làm ngay: gọi cho đại lý ở Hậu Giang, hỏi ngày dự kiến xuống giống vụ tới. Ghi vào lịch, lùi lại một tuần. Đó là ngày anh chị nên đăng đơn chuyển hàng.

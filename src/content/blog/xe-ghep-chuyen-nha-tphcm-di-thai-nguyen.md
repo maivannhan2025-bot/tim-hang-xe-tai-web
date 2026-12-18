@@ -130,6 +130,6 @@ Thoả thuận trách nhiệm trước khi giao. Hỏi nhà xe có bảo hiểm 
 
 ## Cần xe ra Thái Nguyên? Đăng nhu cầu lên sàn
 
-Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Thái Nguyên, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi đủ các ý ở mục viết tin phía trên. Nhà xe chạy tuyến ra Bắc thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Thái Nguyên, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi đủ các ý ở mục viết tin phía trên. Nhà xe chạy tuyến ra Bắc thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi.
 
 Bạn bè ai sắp về Đại Từ, Phổ Yên hay Bắc Kạn cũ thì gửi họ bài này. Nhớ nhất mục địa chỉ: Hùng Sơn cũ là xã Đại Phúc.

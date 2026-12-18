@@ -134,6 +134,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Cần Thơ, điểm trả Phú Yên. Ghi số bao, tổng cân, số điểm trả và ngày cần đi. Ghi thêm "hàng sợ ẩm, ưu tiên thùng kín" nếu đang mùa mưa. Nhà xe chạy tuyến sẽ tự gọi, tự báo giá.
 
-So vài nơi, ưu tiên nhà xe nói rõ cách xếp và chuyện đền bù. Như vậy mỗi lần vận chuyển hàng Cần Thơ đi Phú Yên, anh chị yên tâm hơn. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+So vài nơi, ưu tiên nhà xe nói rõ cách xếp và chuyện đền bù. Như vậy mỗi lần vận chuyển hàng Cần Thơ đi Phú Yên, anh chị yên tâm hơn.
 
 Lô hàng tới, anh chị chuẩn bị sẵn pallet hoặc tấm lót sàn trước khi xe tới. Đó là việc nhỏ nhất mà giữ được nhiều bao nhất.

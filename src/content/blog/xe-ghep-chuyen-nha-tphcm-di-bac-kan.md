@@ -142,6 +142,6 @@ Thường nằm ở kho nhà xe. Hỏi rõ ai giữ, có tính thêm không, và
 
 ## Cần xe ghép về Bắc Kạn cũ? Đăng nhu cầu lên sàn
 
-Trên Tìm Hàng Xe Tải, người có đồ cần chở đăng nhu cầu, nhà xe đang chạy tuyến đó vào xem và báo giá. Anh chị tải app hoặc đăng tin ngay trên timhangxetai.com: điểm lấy, điểm trả ghi đủ tên xã mới và tên cũ, số kiện, tổng khối, kiện nào nặng, có xe máy không, ngày giao được và hạn cuối cần có đồ. Rồi chọn nhà xe hợp giá, hợp ngày. Chưa rõ cách đăng thì hỏi qua Zalo 0707707115.
+Trên Tìm Hàng Xe Tải, người có đồ cần chở đăng nhu cầu, nhà xe đang chạy tuyến đó vào xem và báo giá. Anh chị tải app hoặc đăng tin ngay trên timhangxetai.com: điểm lấy, điểm trả ghi đủ tên xã mới và tên cũ, số kiện, tổng khối, kiện nào nặng, có xe máy không, ngày giao được và hạn cuối cần có đồ. Rồi chọn nhà xe hợp giá, hợp ngày.
 
 Có bạn nào sắp về Ngân Sơn, Ba Bể hay Na Rì thì gửi họ bài này, nhất là mục ghi nhãn.

@@ -145,6 +145,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Sài Gòn, điểm trả ở Bắc Ninh. Ghi số pallet hoặc số kiện, số khối, ngày cần đi và giờ kho nhận hàng. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Chuyển cả nhà ra Bắc Ninh thì đọc bài [xe ghép chuyển nhà TPHCM đi Bắc Ninh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-bac-ninh/). Chưa rõ cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà ra Bắc Ninh thì đọc bài [xe ghép chuyển nhà TPHCM đi Bắc Ninh](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-bac-ninh/).
 
 Trước khi vận chuyển hàng Sài Gòn đi Bắc Ninh lần tới, anh chị nhắn ngay cho kho nhà máy ba câu hỏi ở Bước 1. Có câu trả lời rồi mới gọi xe.

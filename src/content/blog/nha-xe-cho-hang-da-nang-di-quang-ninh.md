@@ -139,6 +139,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Quảng Ninh. Ghi số kiện, cân, kích thước kiện lớn nhất, ngày cần đi, và ghi thêm "hàng công trình, có biên bản giao nhận". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Việc nên làm ngay: lấy hoá đơn, phiếu xuất kho và bảng kê của chuyến sắp đi, đặt cạnh nhau, dò từng dòng. Lệch chỗ nào sửa ngay hôm nay, đừng để tài xế phải chờ ở công trình.

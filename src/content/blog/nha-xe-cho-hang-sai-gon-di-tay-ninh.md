@@ -137,6 +137,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Tây Ninh, ghi tổng số thùng, số khối, số điểm giao và ngày đi. Ghi thêm "giao định kỳ mỗi tuần, có hàng đổi trả chiều về". Nhà xe chạy tuyến sẽ tự gọi, tự báo giá.
 
-Chọn được một nhà xe chở hàng Sài Gòn đi Tây Ninh chạy đều, anh chị bớt hẳn việc gọi xe mỗi tuần. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chọn được một nhà xe chở hàng Sài Gòn đi Tây Ninh chạy đều, anh chị bớt hẳn việc gọi xe mỗi tuần.
 
 Tối nay, anh chị lấy danh sách tiệm, chia thành hai cụm theo đường đi. Đó là bước đầu của một lịch giao hàng chạy được cả năm.

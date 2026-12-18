@@ -139,6 +139,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đà Nẵng, điểm trả Đắk Lắk. Ghi số kiện, tổng cân, tổng khối, ngày đi, và một dòng mô tả đường vào điểm trả. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá đúng loại xe.
 
-Hàng đi từ Sài Gòn lên thì xem bài [chành xe Sài Gòn đi Đắk Lắk](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-dak-lak/). Muốn hiểu thêm các loại thùng xe, đọc bài [các loại xe chở hàng](https://timhangxetai.com/blog/cac-loai-xe-cho-hang/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Hàng đi từ Sài Gòn lên thì xem bài [chành xe Sài Gòn đi Đắk Lắk](https://timhangxetai.com/blog/chanh-xe-sai-gon-di-dak-lak/). Muốn hiểu thêm các loại thùng xe, đọc bài [các loại xe chở hàng](https://timhangxetai.com/blog/cac-loai-xe-cho-hang/).
 
 Ngay hôm nay, anh chị lập thẻ hàng với bốn con số: tổng cân, tổng khối, kiện dài nhất, kiện nặng nhất. Có thẻ đó, vận chuyển hàng Đà Nẵng đi Đắk Lắk sẽ chọn đúng xe ngay lần đầu.

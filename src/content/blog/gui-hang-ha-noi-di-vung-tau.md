@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Vũng Tàu. Ghi số kiện, số khối, ngày cần đi, ghi chú "nội thất gỗ, cần đi thẳng". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Trước chuyến gửi hàng Hà Nội đi Vũng Tàu tới, anh chị chuẩn bị một xấp nhãn mã và một nắm túi zip. Tháo tới đâu, dán mã và cho ốc vào túi tới đó.

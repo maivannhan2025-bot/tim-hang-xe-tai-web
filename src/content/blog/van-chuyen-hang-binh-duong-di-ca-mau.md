@@ -149,6 +149,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Cà Mau. Ghi tổng cân, món dài nhất, số khối, ngày cần đi. Thêm một dòng mô tả đường vào nơi nhận.
 
-Nhà xe chạy tuyến vận chuyển hàng Bình Dương đi Cà Mau thấy đơn sẽ tự gọi, tự báo giá, và nói luôn xe của họ vào được hay không. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến vận chuyển hàng Bình Dương đi Cà Mau thấy đơn sẽ tự gọi, tự báo giá, và nói luôn xe của họ vào được hay không.
 
 Trước khi gọi xe, anh chị nhắn khách một câu: "Anh chụp giúp em đầu đường vào cửa hàng". Một tấm ảnh đó tránh được cả một chuyến chuyển tải giữa đường.

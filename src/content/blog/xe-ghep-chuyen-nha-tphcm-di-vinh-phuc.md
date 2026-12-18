@@ -150,6 +150,6 @@ Không có con số chung. Tuỳ ngày xe chạy, số điểm trả, có qua kh
 
 ## Đưa cuốc lên sàn, để nhà xe tuyến Bắc tự tìm tới
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Vĩnh Phúc, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi đủ địa chỉ ba lớp, danh sách đồ và ảnh. Nhà xe chạy tuyến ra Bắc thấy cuốc sẽ liên hệ, báo giá. Anh chị so vài nơi, hỏi kỹ điểm trả rồi mới chọn. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Cần xe ghép chuyển nhà TPHCM đi Vĩnh Phúc, anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi đủ địa chỉ ba lớp, danh sách đồ và ảnh. Nhà xe chạy tuyến ra Bắc thấy cuốc sẽ liên hệ, báo giá. Anh chị so vài nơi, hỏi kỹ điểm trả rồi mới chọn.
 
 Bạn nào sắp ra Bình Xuyên, Phúc Yên nhận việc thì gửi bài này cho họ. Nhớ ghi "Vĩnh Phúc cũ" trên nhãn.

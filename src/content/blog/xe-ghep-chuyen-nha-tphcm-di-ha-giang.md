@@ -134,6 +134,6 @@ Ghi người nhận là người nhà ở quê, gửi họ danh sách kiện và
 
 ## Tìm nhà xe chạy hướng Hà Giang trên sàn
 
-Tìm Hàng Xe Tải là sàn: anh chị đăng việc cần chở, các nhà xe đang chạy hướng Hà Giang xem tin rồi tự báo giá. Để tìm xe ghép chuyển nhà TPHCM đi Hà Giang, tải app hoặc vào timhangxetai.com đăng tin với năm dòng ở trên, rồi chọn nhà xe hợp lịch cưới, hợp túi tiền. Vướng chỗ nào khi đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn: anh chị đăng việc cần chở, các nhà xe đang chạy hướng Hà Giang xem tin rồi tự báo giá. Để tìm xe ghép chuyển nhà TPHCM đi Hà Giang, tải app hoặc vào timhangxetai.com đăng tin với năm dòng ở trên, rồi chọn nhà xe hợp lịch cưới, hợp túi tiền.
 
 Có bạn bè sắp về quê cưới vợ, cưới chồng ở vùng Hà Giang thì gửi họ bài này. Nhớ nhất mục gộp hai điểm lấy thành một đơn.

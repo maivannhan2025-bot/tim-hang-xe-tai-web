@@ -152,6 +152,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Đắk Lắk. Ghi số kiện, số tấn, số khối và ngày cần đi. Nhà xe chạy tuyến Tây Nguyên thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Việc nên làm ngay: tạo một nhóm Zalo gồm anh chị, người nhận ở Đắk Lắk và kế toán. Lần gửi hàng tới, mọi giấy tờ đều nằm sẵn trong nhóm đó.

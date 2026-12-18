@@ -147,6 +147,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Bạc Liêu. Ghi số kiện, số cân hoặc số khối, ngày gửi trong tuần. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn chành chính và chành dự phòng.
 
-Muốn so thêm cách chọn chành, đọc bài [danh sách chành xe, chọn chành nào](https://timhangxetai.com/blog/danh-sach-chanh-xe-chon-chanh-nao/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Muốn so thêm cách chọn chành, đọc bài [danh sách chành xe, chọn chành nào](https://timhangxetai.com/blog/danh-sach-chanh-xe-chon-chanh-nao/).
 
 Ngay tuần này, anh chị chọn một ngày chốt đơn và nhắn cho tất cả đại lý. Đó là bước đầu để chành xe Bình Dương đi Bạc Liêu chạy đều theo lịch của mình.

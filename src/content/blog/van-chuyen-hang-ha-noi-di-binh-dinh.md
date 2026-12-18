@@ -152,6 +152,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Quy Nhơn. Ghi số kiện, số khối, cân nặng, ngày cần đi. Có thu hộ thì ghi luôn để nhà xe báo phí. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển nhà vào Bình Định thì đọc bài [xe ghép chuyển nhà TPHCM đi Bình Định](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-dinh/). Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Chuyển nhà vào Bình Định thì đọc bài [xe ghép chuyển nhà TPHCM đi Bình Định](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-dinh/).
 
 Trước lô vận chuyển hàng Hà Nội đi Bình Định có thu hộ kế tiếp, anh chị kẻ sẵn bảng đối chiếu năm cột và ghi số tiền bằng chữ lên phiếu gửi.

@@ -143,6 +143,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Sài Gòn. Ghi số kiện, số khối, loại hàng, ghi rõ "hàng dễ vỡ", và ngày cần đi. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Muốn biết thêm về tuyến Bắc Nam, đọc bài [vận chuyển hàng Bắc Nam](https://timhangxetai.com/blog/van-chuyen-hang-bac-nam/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Muốn biết thêm về tuyến Bắc Nam, đọc bài [vận chuyển hàng Bắc Nam](https://timhangxetai.com/blog/van-chuyen-hang-bac-nam/).
 
 Trước khi vận chuyển hàng Hà Nội đi Sài Gòn lần tới, anh chị gửi năm bước kiểm hàng ở trên cho người nhận. Dặn họ: chưa kiểm xong thì chưa ký.

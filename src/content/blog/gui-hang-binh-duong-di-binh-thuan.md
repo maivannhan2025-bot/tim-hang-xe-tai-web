@@ -134,6 +134,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Bình Thuận. Ghi số kiện, số khối, ngày cần đi, và ghi thêm "hàng giao định kỳ mỗi tuần". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Chọn được nhà xe chính và nhà xe dự phòng ngay từ đợt báo giá này.
 
-Chuyển cả nhà xuống Bình Thuận thì đọc bài [xe ghép chuyển nhà TPHCM đi Bình Thuận](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-thuan/). Cách bọc kiện kỹ hơn có trong bài [cách đóng gói hàng hoá khi gửi xe tải](https://timhangxetai.com/blog/cach-dong-goi-hang-hoa-khi-gui-xe-tai/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà xuống Bình Thuận thì đọc bài [xe ghép chuyển nhà TPHCM đi Bình Thuận](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-binh-thuan/). Cách bọc kiện kỹ hơn có trong bài [cách đóng gói hàng hoá khi gửi xe tải](https://timhangxetai.com/blog/cach-dong-goi-hang-hoa-khi-gui-xe-tai/).
 
 Tối nay, anh chị soạn sẵn một tin nhắn mẫu gồm ngày đóng, số kiện, số khối, điểm trả, người nhận. Lần gửi hàng Bình Dương đi Bình Thuận tới, chỉ cần đổi con số rồi gửi.

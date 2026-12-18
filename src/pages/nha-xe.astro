@@ -3,8 +3,6 @@ import Layout from '../layouts/Layout.astro';
 import t from '../data/trangchu.json';
 
 const appUrl = t.appUrl || 'https://app.timhangxetai.com/';
-const hotline = '0707707115';
-const hotlineDep = '0707 707 115';
 ---
 <Layout
   title="Nhà xe tìm hàng — hết cảnh đi xin hàng, bớt chạy rỗng chiều về"
@@ -24,7 +22,7 @@ const hotlineDep = '0707 707 115';
     <p class="nx-lede">Chở được một chuyến đi, rồi ngồi bãi gọi khắp nơi xin hàng chiều về. Xin không ra thì chạy rỗng, đốt dầu bằng tiền túi. Nằm chờ thì mỗi ngày đứng yên vẫn tốn.</p>
     <p class="nx-lede"><b>Tìm Hàng Xe Tải</b> làm đúng một việc: đem đơn của chủ hàng tới trước mặt anh, để anh <b>chọn</b> — thay vì đi xin.</p>
     <div class="nx-hang-nut">
-      <a class="nx-nut" href={appUrl}>Trải nghiệm miễn phí — nhận đơn ngay</a>
+      <a class="nx-nut" href={appUrl}>Trải nghiệm miễn phí — xem đơn ngay</a>
       <a class="nx-nut nx-phu" href="#tinh-dau">Tính thử tiền dầu chiều về</a>
     </div>
   </div>
@@ -152,7 +150,6 @@ const hotlineDep = '0707 707 115';
     <h2>Chuyến xong, sàn vẫn còn việc phải làm</h2>
     <p><b>Đánh giá hai chiều.</b> Chạy xong, chủ hàng đánh giá anh, anh cũng đánh giá chủ hàng. Nhà xe làm ăn đàng hoàng thì sao tích lại thành cái tên — lần sau chủ hàng nhìn vào đó mà chọn.</p>
     <p><b>Đơn ảo thì báo cáo.</b> Gặp tin rác, tin ma, người đăng cho vui — anh bấm báo cáo ngay trên đơn đó. Người bị báo cáo nhiều lần sẽ bị sàn xử lý, không để làm phiền anh em mãi.</p>
-    <p><b>Có người nghe máy.</b> Kẹt chỗ nào, app lỗi chỗ nào, gọi hoặc nhắn Zalo vào số cuối trang. Gọi là gặp người, không phải tổng đài bấm phím.</p>
   </div>
 </section>
 
@@ -207,7 +204,7 @@ const hotlineDep = '0707 707 115';
       <li><b>Chọn “Tôi có XE” rồi đăng nhập bằng Google</b><span>Không phải nghĩ mật khẩu mới.</span></li>
       <li><b>Khai tuyến hay chạy và bật thông báo</b><span>Từ lúc này, có đơn hợp tuyến là máy anh kêu.</span></li>
     </ol>
-    <a class="nx-nut" href={appUrl}>Trải nghiệm miễn phí — nhận đơn ngay</a>
+    <a class="nx-nut" href={appUrl}>Trải nghiệm miễn phí — xem đơn ngay</a>
     <p class="nx-nho">Chưa muốn đăng nhập cũng vào xem đơn đang mở được trước, thấy hợp rồi hãy tính.</p>
   </div>
 </section>
@@ -217,13 +214,11 @@ const hotlineDep = '0707 707 115';
   <div class="nx-cot">
     <p class="nx-nhan">Kiểm chứng trước khi tin</p>
     <h2>Anh cứ kiểm rồi hãy dùng</h2>
-    <p class="nx-lede">Đừng tin vì trang này viết hay. Gọi thử số dưới đây, hoặc mở app xem đơn thật đang chạy — mất vài phút thôi.</p>
+    <p class="nx-lede">Đừng tin vì trang này viết hay. Mở app xem đơn thật đang chạy — mất vài phút thôi.</p>
     <div class="nx-kiem">
       <dl>
         <dt>App nhà xe</dt><dd><a href={appUrl}>app.timhangxetai.com</a></dd>
-        <dt>Gọi trực tiếp</dt><dd><a href={`tel:${hotline}`}>{hotlineDep}</a></dd>
-        <dt>Nhắn Zalo</dt><dd><a href={`https://zalo.me/${hotline}`} target="_blank" rel="noopener">zalo.me/{hotline}</a></dd>
-        <dt>Phạm vi</dt><dd>63 tỉnh thành</dd>
+        <dt>Phạm vi</dt><dd>Khắp cả nước</dd>
       </dl>
     </div>
   </div>
@@ -242,7 +237,7 @@ const hotlineDep = '0707 707 115';
 
 <footer class="nx-chan">
   <div class="nx-cot">
-    <p><b>Tìm Hàng Xe Tải</b> — sàn kết nối chủ hàng và nhà xe tải, hoạt động trên cả 63 tỉnh thành.</p>
+    <p><b>Tìm Hàng Xe Tải</b> — sàn kết nối chủ hàng và nhà xe tải, hoạt động khắp cả nước.</p>
     <p>Sàn trung lập: không sở hữu xe, không nhận chở hàng, không ăn phần trăm cước.</p>
     <p><a href="/">Trang chủ</a> · <a href="/blog/">Bài viết</a> · <a href={appUrl}>Mở app</a></p>
   </div>

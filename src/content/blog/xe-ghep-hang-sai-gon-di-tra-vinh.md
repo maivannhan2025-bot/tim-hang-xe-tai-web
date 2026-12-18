@@ -151,6 +151,6 @@ Tùy mô hình kinh doanh vận tải của từng nhà xe. Hỏi cơ quan quả
 
 Nếu anh chạy tuyến này đều, đăng tuyến lên [Tìm Hàng Xe Tải](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Anh lưu tuyến hay chạy, khi có đơn khớp một trong hai đầu tuyến, đơn báo về máy.
 
-Cần hỏi thêm thì nhắn Zalo 0707707115.
+
 
 Anh em nào hay chạy miền Tây mà vẫn xếp hàng Trà Vinh theo phường số, gửi bài này cho họ. Lưu lại bảng xã, lúc gom hàng mở ra tra.

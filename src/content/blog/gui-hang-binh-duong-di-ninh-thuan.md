@@ -141,6 +141,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả Ninh Thuận cũ. Ghi số kiện, số khối, ngày cần đi. Có hàng trả về thì đăng thêm một đơn chiều ngược lại. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Chuyển đồ gia đình về vùng này thì xem bài [xe ghép chuyển nhà TPHCM đi Ninh Thuận](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ninh-thuan/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Chuyển đồ gia đình về vùng này thì xem bài [xe ghép chuyển nhà TPHCM đi Ninh Thuận](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-ninh-thuan/).
 
 Hôm nay, anh chị soạn sẵn một mẫu phiếu trả hàng năm dòng và gửi cho tất cả khách ở Ninh Thuận. Lần sau có hàng lỗi, việc gửi hàng Bình Dương đi Ninh Thuận chiều về sẽ không còn là chuyện đoán mò.

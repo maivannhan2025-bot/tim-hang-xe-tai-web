@@ -140,6 +140,6 @@ Hỏi trước nhà xe có đền đồ hư do nước không, đền thế nào
 
 ## Đăng cuốc tìm xe ghép về Quảng Bình trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và địa chỉ hai đầu như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Quảng Bình thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và địa chỉ hai đầu như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Quảng Bình thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi.
 
 Có bạn cùng quê sắp về Đồng Hới, Ba Đồn, Phong Nha thì gửi bài này cho họ. Lưu lại cách ghi nhãn, tới ngày đóng thùng khỏi quên.

@@ -167,6 +167,6 @@ Nếu nhà ở xã Yên Châu thì ghi đúng xã Yên Châu. Yên Sơn là xã 
 
 ## Có tủ lạnh, máy giặt cần gửi lên Sơn La? Để nhà xe tìm tới mình
 
-Tìm Hàng Xe Tải là sàn: anh chị đăng đồ cần chở, các nhà xe đang có chuyến lên Tây Bắc đọc tin và gửi giá. Để tìm xe ghép chuyển nhà TPHCM đi Sơn La, tải app hoặc vào timhangxetai.com, dán năm dòng ở mục trên kèm video chạy thử, rồi chọn nhà xe hợp lịch, hợp giá. Vướng chỗ nào khi đăng, nhắn Zalo 0707707115 để được chỉ.
+Tìm Hàng Xe Tải là sàn: anh chị đăng đồ cần chở, các nhà xe đang có chuyến lên Tây Bắc đọc tin và gửi giá. Để tìm xe ghép chuyển nhà TPHCM đi Sơn La, tải app hoặc vào timhangxetai.com, dán năm dòng ở mục trên kèm video chạy thử, rồi chọn nhà xe hợp lịch, hợp giá.
 
 Bạn nào đang trọ ở Sài Gòn mà quê ở Yên Châu, Mai Sơn hay Mộc Châu thì gửi họ bài này. Nhớ nhất phần quay video chạy thử trước khi giao máy.

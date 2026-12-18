@@ -166,6 +166,6 @@ Theo cỡ xe, quãng đường, số điểm dừng, số tầng, công khiêng 
 
 Tìm Hàng Xe Tải là sàn nối người cần chở hàng với nhà xe. Anh chị đăng cuốc tại timhangxetai.com với điểm lấy, điểm giao có cả tên cũ lẫn mới, số món và giờ muốn chạy. Nhà xe đang chạy gần đó xem cuốc và báo giá nếu nhận, anh chị so rồi chọn.
 
-Anh em nhà xe xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Lưu khu vực hay chạy để có thêm cơ hội thấy cuốc gần mình. Hỏi thêm qua Zalo số 0707707115.
+Anh em nhà xe xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Lưu khu vực hay chạy để có thêm cơ hội thấy cuốc gần mình.
 
 Bài có ích thì gửi cho người quen đang ở trọ hay mở tiệm quanh Hòa Minh, Hòa Khánh Nam, Hòa Sơn. Lưu lại bảng sửa tin đăng, lúc gọi xe khỏi ghi nhầm phường.

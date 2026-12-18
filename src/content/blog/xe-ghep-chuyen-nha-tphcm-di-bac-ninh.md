@@ -156,6 +156,6 @@ Có nhà xe nhận. Ghi thành dòng riêng trong cuốc, hỏi cách chằng. G
 
 ## Đăng cuốc tìm xe ghép ra Bắc Ninh trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và địa chỉ hai đầu như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Bắc Ninh thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi danh sách kiện, ảnh và địa chỉ hai đầu như trên. Nhà xe nhận xe ghép chuyển nhà TPHCM đi Bắc Ninh thấy cuốc sẽ tự liên hệ, tự báo giá. Anh chị so vài nơi rồi chọn, khỏi gọi hỏi khắp nơi.
 
 Có bạn cùng quê sắp ra Bắc Ninh thì gửi bài này cho họ. Lưu lại danh sách gói đồ, tới ngày đóng thùng khỏi quên.

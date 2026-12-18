@@ -167,6 +167,6 @@ Thoả thuận trước khi giao đồ, hỏi nhà xe có mua bảo hiểm hàng
 
 ## Đăng nhu cầu chuyển đồ về Bình Định trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Quy Nhơn thấy cuốc sẽ tự liên hệ và báo giá, anh chị so rồi chọn. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở với nhà xe. Anh chị tải app hoặc đăng nhu cầu trên timhangxetai.com, ghi lượng đồ, ảnh, địa chỉ hai đầu như trên. Nhà xe chạy tuyến Sài Gòn - Quy Nhơn thấy cuốc sẽ tự liên hệ và báo giá, anh chị so rồi chọn.
 
 Nhà ai có ông bà, cha mẹ sắp về lại Quy Nhơn, An Nhơn, Tuy Phước thì gửi bài này cho họ. Lưu lại mục gói đồ mùa mưa, tới ngày đóng thùng khỏi quên.

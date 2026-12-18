@@ -152,6 +152,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Hà Nam (tỉnh Ninh Bình mới). Ghi số bao, tổng cân, ngày đóng hàng. Thêm dòng "gửi định kỳ mỗi tuần" để nhà xe biết đây là mối lâu dài.
 
-Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị chọn một nhà xe chính, giữ thêm một nhà xe dự phòng cho tuyến gửi hàng Bình Dương đi Hà Nam. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị chọn một nhà xe chính, giữ thêm một nhà xe dự phòng cho tuyến gửi hàng Bình Dương đi Hà Nam.
 
 Việc làm ngay: mở sổ bán hàng sáu tháng qua, tính xem đại lý ở Hà Nam lấy trung bình mỗi tuần bao nhiêu. Có con số đó là có lịch gửi.

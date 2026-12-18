@@ -139,6 +139,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Nam Định. Ghi số kiện, số khối, ngày cần đi và ghi rõ "hàng Tết, cần tới trước ngày..." Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Mỗi đợt hàng đăng một đơn để dễ theo dõi.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Hôm nay anh chị hỏi người bán ở Nam Định một câu: "Khách bắt đầu mua Tết từ ngày nào?". Có ngày đó, anh chị đếm lùi và đặt chỗ vận chuyển hàng Bình Dương đi Nam Định cho đợt một ngay trong tuần này.

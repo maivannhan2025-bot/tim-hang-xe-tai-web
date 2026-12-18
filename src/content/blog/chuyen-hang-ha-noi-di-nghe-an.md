@@ -145,6 +145,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Nghệ An. Ghi số kiện, cân nặng, số khối, ngày cần đi, và giờ có người nhận. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước lô chuyển hàng Hà Nội đi Nghệ An tới, anh chị in năm bước kiểm hàng ở trên, dán ngay chỗ nhận hàng của cửa hàng. Ai ra nhận cũng làm đúng từng bước trước khi ký.

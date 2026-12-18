@@ -145,6 +145,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hải Phòng, điểm trả Sài Gòn. Ghi số bao, số khối, ngày cần đi. Đơn lớn thì đăng từng lô một, mỗi lô một ngày. Nhà xe chạy tuyến, nhất là xe đang cần hàng chiều vào, sẽ tự gọi báo giá.
 
-Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+
 
 Ngay khi chốt đơn lớn tiếp theo, anh chị ngồi với khách mười phút. Hỏi ngày cần bán và mã bán chạy. Rồi chia lô cho chuyến chuyển hàng Hải Phòng đi Sài Gòn từ hôm đó.

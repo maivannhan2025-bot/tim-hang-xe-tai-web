@@ -90,7 +90,7 @@ Tuyến ngắn nên không tìm "chuyến về" mà tìm **đủ chuyến lấp 
 
 **Bước ba: báo giá thẳng với chủ hàng.** Không qua trung gian.
 
-**Bước bốn: xác minh khuôn mặt một lần.** Chủ hàng doanh nghiệp cần thấy người thật.
+**Bước bốn: xác thực số điện thoại một lần.** Chủ hàng doanh nghiệp cần thấy người thật.
 
 **Bước năm: chốt giá và giờ trực tiếp.** Ở tuyến này chốt giờ quan trọng ngang chốt giá.
 

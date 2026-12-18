@@ -170,6 +170,6 @@ Không. Đó là Kiên Giang cũ, nay cùng tỉnh An Giang nhưng đi hướng 
 
 ## Đăng nhu cầu chuyển đồ về An Giang trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Anh chị tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi An Giang với đủ thông tin như trên. Nhà xe chạy tuyến thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn. Cần hỏi cách đăng, nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Anh chị tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi An Giang với đủ thông tin như trên. Nhà xe chạy tuyến thấy cuốc sẽ liên hệ báo giá, anh chị tự so và chọn.
 
 Có người quen sắp về Long Xuyên, Châu Đốc hay Tân Châu, gửi bài này cho họ. Lưu lại danh sách gói đồ để tới ngày dọn khỏi sót.

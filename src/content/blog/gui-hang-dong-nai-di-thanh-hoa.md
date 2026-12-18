@@ -155,6 +155,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đồng Nai, điểm trả Thanh Hóa. Ghi số bao, tổng cân, ngày cần đi. Thêm dòng "hàng sợ nước, có hoá đơn đi kèm".
 
-Nhà xe chạy tuyến gửi hàng Đồng Nai đi Thanh Hóa thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi luôn mức đền bù của từng nơi rồi mới chọn. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến gửi hàng Đồng Nai đi Thanh Hóa thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi luôn mức đền bù của từng nơi rồi mới chọn.
 
 Việc làm ngay: tạo một thư mục trên điện thoại tên "Giấy tờ chuyến hàng". Chuyến tới, chụp hoá đơn, biên bản, ảnh hàng bỏ hết vào đó. Có chuyện, anh chị có đủ bằng chứng trong một chỗ.

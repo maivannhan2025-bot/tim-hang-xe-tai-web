@@ -141,6 +141,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Kiên Giang, điểm trả ở Sài Gòn. Ghi số thùng, tổng cân, ngày cần đi, ghi rõ "nước mắm, đã đóng kín, có hoá đơn". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Có hàng từ Sài Gòn về Kiên Giang thì đọc bài [xe ghép hàng Sài Gòn đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-kien-giang/). Chuyển cả nhà thì xem bài [xe ghép chuyển nhà TPHCM đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kien-giang/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Có hàng từ Sài Gòn về Kiên Giang thì đọc bài [xe ghép hàng Sài Gòn đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-kien-giang/). Chuyển cả nhà thì xem bài [xe ghép chuyển nhà TPHCM đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kien-giang/).
 
 Hôm nay, anh chị mua một xấp bìa nhựa và soạn sẵn bộ giấy tờ cho lô tới. Có bộ giấy đó trong tay rồi hãy gọi xe vận chuyển hàng Kiên Giang đi Sài Gòn.

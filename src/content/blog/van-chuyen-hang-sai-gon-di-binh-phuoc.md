@@ -150,6 +150,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Sài Gòn, điểm trả Bình Phước, ghi số kiện, số khối, cân nặng, ngày giờ cần đi. Ghi thêm "thùng kín" hay "bửng nâng" nếu cần. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Nhờ đăng đủ thông tin, lần vận chuyển hàng Sài Gòn đi Bình Phước tới anh chị chọn đúng xe ngay từ cuộc gọi đầu. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhờ đăng đủ thông tin, lần vận chuyển hàng Sài Gòn đi Bình Phước tới anh chị chọn đúng xe ngay từ cuộc gọi đầu.
 
 Ngay hôm nay, anh chị cân thử một kiện hàng và đo kích thước. Ghi hai con số đó ra giấy, đó là nửa câu trả lời cho câu hỏi "thuê xe nào".

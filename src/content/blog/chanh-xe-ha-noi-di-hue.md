@@ -149,6 +149,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Huế. Ghi số kiện, số khối, ngày cần đi, và ghi rõ có cần thu hộ không. Nhà xe, chành chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Tối nay, anh chị lập bảng đối chiếu thu hộ như Bước 4 và điền các lô đã gửi trong tháng. Lần tới gửi chành xe Hà Nội đi Huế, cứ điền tiếp vào đó.

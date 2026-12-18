@@ -147,6 +147,6 @@ Cuốc hợp thùng xe và có điểm giao mà mình vào được đúng giờ
 
 Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe. Chủ hàng đăng cuốc, nhà xe xem tuyến, xem cỡ xe rồi báo giá, sàn không cắt phần trăm cước. Anh em lưu tuyến Hà Nội - Đà Nẵng hay chạy, đơn khớp một trong hai đầu tuyến sẽ báo về máy. Lưu từ lúc xe còn đang chạy để có thêm cơ hội nhận hàng chiều về.
 
-Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/). Hỏi thêm qua Zalo số 0707707115.
+Xem cách đăng ký tại [trang dành cho nhà xe](https://timhangxetai.com/nha-xe/).
 
 Bài có ích thì gửi cho anh em đang tính cho xe 8 tấn vào tuyến Bắc - Trung. Biết thùng mình ăn hàng gì và còn dư bao nhiêu ký trên giấy, đỡ chạy nửa thùng, đỡ nằm cân.

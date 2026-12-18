@@ -130,6 +130,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương cũ, điểm trả ở Tuy Hòa hoặc Sông Cầu. Ghi số khối, số kiện, ngày cần đi. Nếu trả hai điểm thì ghi rõ. Nhà xe nhận gửi hàng Bình Dương đi Phú Yên thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi rồi chọn.
 
-Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Phú Yên](https://timhangxetai.com/blog/nha-xe-tuyen-phu-yen/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến này có thể đọc thêm bài [nhà xe tuyến Phú Yên](https://timhangxetai.com/blog/nha-xe-tuyen-phu-yen/).
 
 Trước chuyến hàng tới, anh chị in sẵn một mẫu biên bản giao nhận và để cạnh cửa kho. Xe tới là điền, ký, chụp, gửi. Năm phút đó đủ để xe chạy một mạch tới Phú Yên.

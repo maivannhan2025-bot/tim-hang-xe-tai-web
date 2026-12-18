@@ -138,6 +138,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Rạch Giá hoặc Phú Quốc. Ghi số thùng, số cân, ngày cần đi, và ghi chú "cần giao ra đảo" nếu có. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị so rồi chọn.
 
-Chuyển cả nhà về Kiên Giang thì xem bài [xe ghép chuyển nhà TPHCM đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kien-giang/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Chuyển cả nhà về Kiên Giang thì xem bài [xe ghép chuyển nhà TPHCM đi Kiên Giang](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-kien-giang/).
 
 Trước chuyến vận chuyển hàng Bình Dương đi Kiên Giang sắp tới, anh chị gọi trước cho người sẽ nhận hàng ở bến. Có tên, có số điện thoại của người đó rồi hãy cho xe lăn bánh.

@@ -132,6 +132,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Bình Dương, điểm trả ở Điện Biên. Ghi số kiện, số khối, ngày cần đi, và ghi rõ "bồn nước, hàng cồng kềnh". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá. Anh chị có thể đăng thêm một đơn Hà Nội lên Điện Biên để so giá chặng hai.
 
-Chuyển cả nhà lên Tây Bắc thì đọc bài [xe ghép chuyển nhà TPHCM đi Điện Biên](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dien-bien/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Chuyển cả nhà lên Tây Bắc thì đọc bài [xe ghép chuyển nhà TPHCM đi Điện Biên](https://timhangxetai.com/blog/xe-ghep-chuyen-nha-tphcm-di-dien-bien/).
 
 Trước chuyến chuyển hàng Bình Dương đi Điện Biên tới, anh chị lập ngay bảng kê một trang và in hai bản. Một tờ giấy đó đi theo hàng qua hàng nghìn cây số cũng không lạc.

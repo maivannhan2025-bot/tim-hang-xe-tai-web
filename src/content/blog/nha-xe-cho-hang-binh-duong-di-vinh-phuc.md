@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Vĩnh Phúc. Ghi số kiện, kiện to nhất, kiện nặng nhất, ngày cần đi. Ghi chú loại xe cần: "thùng kín", "bửng nâng" hay "cẩu". Nhà xe chở hàng Bình Dương đi Vĩnh Phúc có đúng loại xe đó sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước chuyến hàng tới, anh chị gọi người nhận ở Vĩnh Phúc và hỏi một câu: "Bên mình có xe nâng không?". Câu trả lời đó quyết định nửa việc chọn xe.

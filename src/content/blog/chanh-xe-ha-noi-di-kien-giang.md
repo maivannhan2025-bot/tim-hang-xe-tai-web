@@ -142,6 +142,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe, chành xe c
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Rạch Giá hoặc Hà Tiên. Ghi số kiện, số khối, ngày cần đi, và ghi chú "hàng điện tử, cần thùng kín". Chành xe Hà Nội đi Kiên Giang và nhà xe chạy hướng miền Tây thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi, hỏi đủ chuyện thùng kín, qua kho, đền bù rồi mới chọn.
 
-Nhà xe chạy tuyến Rạch Giá có thể xem thêm trong bài [nhà xe tuyến Rạch Giá](https://timhangxetai.com/blog/nha-xe-tuyen-rach-gia/). Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến Rạch Giá có thể xem thêm trong bài [nhà xe tuyến Rạch Giá](https://timhangxetai.com/blog/nha-xe-tuyen-rach-gia/).
 
 Trước lô hàng tới, anh chị chụp lại tem seri và dán niêm phong có chữ ký. Chỉ hai việc đó thôi đã đủ để lần sau không phải chịu oan như anh Tuấn.

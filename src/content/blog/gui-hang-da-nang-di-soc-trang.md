@@ -153,6 +153,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Ch�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Đà Nẵng, điểm trả Sóc Trăng. Ghi số thùng, số khối, ngày đi, và ghi rõ "hàng đông lạnh, cần xe lạnh" nếu cần. Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Có hàng khô đi miền Tây, đọc thêm bài [vận chuyển hàng Đà Nẵng đi Cần Thơ](https://timhangxetai.com/blog/van-chuyen-hang-da-nang-di-can-tho/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Có hàng khô đi miền Tây, đọc thêm bài [vận chuyển hàng Đà Nẵng đi Cần Thơ](https://timhangxetai.com/blog/van-chuyen-hang-da-nang-di-can-tho/).
 
 Trước lô tới, anh chị hãy cấp đông hàng sớm một ngày và mua sẵn đá gel. Hai việc đó quyết định phần lớn chuyện gửi hàng Đà Nẵng đi Sóc Trăng thành hay hỏng.

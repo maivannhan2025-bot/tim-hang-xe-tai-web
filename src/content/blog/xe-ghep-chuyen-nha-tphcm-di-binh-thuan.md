@@ -159,6 +159,6 @@ Bọc kín từ đầu là cách chắc nhất. Lúc nhận, mở kiểm các m�
 
 ## Đăng nhu cầu chuyển đồ về Bình Thuận trên Tìm Hàng Xe Tải
 
-Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Anh chị tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Bình Thuận với đủ thông tin như trên. Nhà xe chạy tuyến Sài Gòn - Phan Thiết hay đi ngang ra miền Trung thấy cuốc sẽ liên hệ, báo giá. Anh chị so vài nơi rồi chọn. Cần hỏi cách đăng thì nhắn Zalo 0707707115.
+Tìm Hàng Xe Tải là sàn nối người cần chở đồ với nhà xe. Anh chị tải app hoặc mở timhangxetai.com, đăng cuốc xe ghép chuyển nhà TPHCM đi Bình Thuận với đủ thông tin như trên. Nhà xe chạy tuyến Sài Gòn - Phan Thiết hay đi ngang ra miền Trung thấy cuốc sẽ liên hệ, báo giá. Anh chị so vài nơi rồi chọn.
 
 Có bạn bè sắp ra Phan Thiết, Mũi Né hay La Gi làm việc, gửi bài này cho họ. Lưu lại mục gói đồ vùng biển, tới ngày đóng thùng khỏi quên.

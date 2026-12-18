@@ -157,6 +157,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Cần Thơ, điểm trả Quảng Ngãi. Ghi số cây, số mét vuông sàn cần, ngày muốn đóng hàng. Thêm dòng "cây giống sống, cần xe mui bạt thoáng".
 
-Nhà xe chạy tuyến vận chuyển hàng Cần Thơ đi Quảng Ngãi thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi họ đã từng chở cây chưa rồi mới chọn. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+Nhà xe chạy tuyến vận chuyển hàng Cần Thơ đi Quảng Ngãi thấy đơn sẽ tự gọi, tự báo giá. Anh chị hỏi họ đã từng chở cây chưa rồi mới chọn.
 
 Việc làm ngay: chuẩn bị một cuộn nilon và vài chục khay nhựa ở vườn. Lô cây tới, bọc bầu, xếp khay, đóng hàng chiều tối. Cây sẽ tới Quảng Ngãi vẫn xanh lá.

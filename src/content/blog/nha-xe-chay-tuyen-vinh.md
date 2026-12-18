@@ -72,7 +72,7 @@ Thay vì giao xong mới đi tìm hàng về, cách hiệu quả hơn là xem tr
 
 **Bước ba: báo giá thẳng với chủ hàng trong ứng dụng.** Không qua trung gian, không chờ ai giới thiệu.
 
-**Bước bốn: xác minh khuôn mặt một lần** để chủ hàng yên tâm làm việc với người thật. Làm một lần, các chuyến sau nhận nhanh hơn.
+**Bước bốn: xác thực số điện thoại một lần** để chủ hàng yên tâm làm việc với người thật. Làm một lần, các chuyến sau nhận nhanh hơn.
 
 **Bước năm: chốt giá và lịch trực tiếp với chủ hàng.** Hai bên tự thỏa thuận, tiền về thẳng túi sau khi giao.
 
@@ -120,7 +120,7 @@ Khoảng tháng 9 tới tháng 11, mùa mưa bão miền Trung. Đoạn quốc l
 
 ### Làm sao biết chủ hàng có thật không?
 
-Trên ứng dụng Tìm Hàng Xe Tải, mọi người dùng đều đã xác minh khuôn mặt và có đánh giá công khai sau mỗi chuyến. Xem điểm đánh giá trước khi nhận là cách nhanh nhất.
+Trên ứng dụng Tìm Hàng Xe Tải, có đánh giá công khai sau mỗi chuyến. Xem điểm đánh giá trước khi nhận là cách nhanh nhất.
 
 ### Tìm hàng trên ứng dụng có mất phí không?
 

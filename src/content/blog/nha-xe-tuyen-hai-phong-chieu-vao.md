@@ -77,7 +77,7 @@ Chặng chạy hai tới bốn ngày. Đó là thời gian dài để chuẩn b�
 
 **Bước ba: báo giá thẳng với chủ hàng trong ứng dụng.** Không qua chành, không chia phần.
 
-**Bước bốn: xác minh khuôn mặt một lần.** Chủ hàng doanh nghiệp càng cần thấy người thật.
+**Bước bốn: xác thực số điện thoại một lần.** Chủ hàng doanh nghiệp càng cần thấy người thật.
 
 **Bước năm: chốt giá và lịch trực tiếp.** Hai bên tự thỏa thuận, nhận tiền sau khi giao.
 

@@ -130,6 +130,6 @@ Tìm Hàng Xe Tải là sàn nối chủ hàng với nhà xe chạy tuyến. Đ�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Hà Nội, điểm trả Đồng Tháp. Ghi số thùng, số khối, ngày cần đi, và ghi rõ "hàng điện tử, cần xe thùng kín". Nhà xe chạy tuyến thấy đơn sẽ tự gọi, tự báo giá, anh chị so rồi chọn.
 
-Chở hàng từ Sài Gòn xuống thì tham khảo bài [xe ghép hàng Sài Gòn đi Đồng Tháp](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-dong-thap/). Cần hỏi cách đăng đơn, nhắn Zalo 0707707115.
+Chở hàng từ Sài Gòn xuống thì tham khảo bài [xe ghép hàng Sài Gòn đi Đồng Tháp](https://timhangxetai.com/blog/xe-ghep-hang-sai-gon-di-dong-thap/).
 
 Trước lô hàng tới, anh chị in sẵn một tờ danh sách số seri và một cuộn tem niêm phong. Chỉ hai thứ đó thôi đã đủ để lần chuyển hàng Hà Nội đi Đồng Tháp sau không còn cảnh cãi nhau ai làm hỏng.

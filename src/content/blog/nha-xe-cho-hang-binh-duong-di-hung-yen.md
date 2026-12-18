@@ -151,6 +151,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc Bình Dương, điểm trả Hưng Yên. Ghi số bó, chiều dài, tổng cân, ngày cần đi. Thêm dòng "hàng dài 6 m, cần thùng đủ dài".
 
-Nhà xe chở hàng Bình Dương đi Hưng Yên thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi, hỏi lòng thùng từng xe rồi chọn. Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115. Muốn hiểu thêm cách đăng, đọc [cách đăng tin tìm hàng](https://timhangxetai.com/blog/cach-dang-tin-tim-hang/).
+Nhà xe chở hàng Bình Dương đi Hưng Yên thấy đơn sẽ tự gọi, tự báo giá. Anh chị so vài nơi, hỏi lòng thùng từng xe rồi chọn. Muốn hiểu thêm cách đăng, đọc [cách đăng tin tìm hàng](https://timhangxetai.com/blog/cach-dang-tin-tim-hang/).
 
 Việc làm ngay hôm nay: mua một cuộn dây đai và ít bìa carton cũ. Lô hàng dài tới, anh chị bó ba điểm, bịt hai đầu. Thế là đủ để hàng tới Hưng Yên còn thẳng.

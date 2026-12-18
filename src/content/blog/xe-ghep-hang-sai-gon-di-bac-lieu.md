@@ -154,6 +154,6 @@ Tùy mô hình kinh doanh vận tải của từng nhà xe. Hỏi cơ quan quả
 
 Anh chạy tuyến này đều thì đăng tuyến lên [Tìm Hàng Xe Tải](https://timhangxetai.com/nha-xe/). Sàn không cắt phần trăm cước. Anh lưu tuyến hay chạy, ví dụ Sài Gòn - Bạc Liêu - Giá Rai; có đơn khớp một trong hai đầu tuyến, đơn báo về máy. Anh tự xem đơn, tự gọi chủ hàng, tự báo giá.
 
-Cần hỏi thêm thì nhắn Zalo 0707707115.
+
 
 Anh em nào còn nhận kiện ghi "tỉnh Cà Mau" mà không hỏi lại, gửi bài này cho họ. Lưu bảng xã lại, lúc gom hàng mở ra tra.

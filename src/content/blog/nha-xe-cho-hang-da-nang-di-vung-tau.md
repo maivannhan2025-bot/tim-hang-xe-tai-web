@@ -144,6 +144,6 @@ Tìm Hàng Xe Tải là sàn nối người có hàng với nhà xe chạy tuy�
 
 Anh chị vào [app.timhangxetai.com](https://app.timhangxetai.com/), chọn điểm bốc ở Đà Nẵng, điểm trả ở Vũng Tàu. Ghi số thùng, số khối, ghi rõ "hàng mát" hoặc "hàng đông, cần xe lạnh" và ngày cần đi. Nhà xe có thùng lạnh chạy tuyến thấy đơn sẽ tự gọi, tự báo giá.
 
-Cần hỏi cách đăng đơn thì nhắn Zalo 0707707115.
+
 
 Trước chuyến hàng tới, anh chị mua một cây nhiệt kế que và tập đo một thùng mẫu. Có con số đó trong tay, việc làm với nhà xe chở hàng Đà Nẵng đi Vũng Tàu sẽ rõ ràng hơn rất nhiều.
